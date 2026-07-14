@@ -704,7 +704,7 @@
             "formatString": "0.0"
           },
           {
-            "name": "Deployments",
+            "name": "Total Deployments",
             "expression": "SUM(Fact_SDLC_Flow[Deployments])",
             "lineageTag": "ac1b06da-5223-4b01-98fd-0a47999c5340",
             "formatString": "#,0"
@@ -1022,7 +1022,7 @@
             "formatString": "0.0"
           },
           {
-            "name": "Incidents",
+            "name": "Total Incidents",
             "expression": "SUM(Fact_Incidents[Incidents])",
             "lineageTag": "0204b35d-2bb5-40c4-98a2-947f993f6988",
             "formatString": "#,0"

@@ -378,7 +378,7 @@
         ],
         "measures": [
           {
-            "name": "Suggestions",
+            "name": "Total Suggestions",
             "expression": "SUM(Fact_Copilot_Usage[Suggestions])",
             "lineageTag": "ebac2580-5dd1-42c4-94c7-c06469a93730",
             "formatString": "#,0"

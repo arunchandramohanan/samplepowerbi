@@ -12,13 +12,13 @@
     "tables": [
       {
         "name": "Dim_Date",
-        "lineageTag": "c4d5e77d-50d1-4701-8c44-fe2e1ae7dae4",
+        "lineageTag": "e2a1a91e-a033-4ada-9ec4-e0776252d7cc",
         "columns": [
           {
             "name": "DateKey",
             "dataType": "int64",
             "sourceColumn": "DateKey",
-            "lineageTag": "4e704083-7593-4fea-bc9f-4d04d8c9d9db",
+            "lineageTag": "138b8fba-1c0c-40e6-86bf-12843946da40",
             "summarizeBy": "none",
             "isHidden": true
           },
@@ -26,7 +26,7 @@
             "name": "Date",
             "dataType": "dateTime",
             "sourceColumn": "Date",
-            "lineageTag": "90764ae4-fa40-4db5-b6e2-6b1bc92dfb2e",
+            "lineageTag": "0cc11592-ac90-44fc-9c5a-bc996f58b608",
             "summarizeBy": "none",
             "formatString": "dd-mmm-yy"
           },
@@ -34,15 +34,15 @@
             "name": "Week",
             "dataType": "string",
             "sourceColumn": "Week",
-            "lineageTag": "6d709685-73be-4cb3-bd19-bb2e42d8c0c8",
+            "lineageTag": "2dddc75f-5943-49cf-9c4c-1e782175c894",
             "summarizeBy": "none",
-            "sortByColumnName": "WeekNum"
+            "sortByColumn": "WeekNum"
           },
           {
             "name": "WeekStart",
             "dataType": "dateTime",
             "sourceColumn": "WeekStart",
-            "lineageTag": "629f2f43-cbdf-4aec-b718-eebcf5db9d50",
+            "lineageTag": "3fa20cd0-a24b-4b77-ba53-43776b06fe29",
             "summarizeBy": "none",
             "formatString": "dd-mmm-yy"
           },
@@ -50,7 +50,7 @@
             "name": "WeekNum",
             "dataType": "int64",
             "sourceColumn": "WeekNum",
-            "lineageTag": "b9c83120-20db-45e8-bcd0-b4cac7e351b6",
+            "lineageTag": "c4fcbc7c-d021-4f1e-b87d-80282f5acd7e",
             "summarizeBy": "none",
             "isHidden": true
           },
@@ -58,15 +58,15 @@
             "name": "Sprint",
             "dataType": "string",
             "sourceColumn": "Sprint",
-            "lineageTag": "e5631d33-bf95-4877-a844-c7e6d5bd5343",
+            "lineageTag": "42845012-0653-448e-93d9-cc0be53af423",
             "summarizeBy": "none",
-            "sortByColumnName": "SprintNum"
+            "sortByColumn": "SprintNum"
           },
           {
             "name": "SprintNum",
             "dataType": "int64",
             "sourceColumn": "SprintNum",
-            "lineageTag": "a2b41c81-7397-40b0-a293-94c44e80a423",
+            "lineageTag": "9ca311f8-07c9-4959-baa6-27c3fc9a80ec",
             "summarizeBy": "none",
             "isHidden": true
           },
@@ -74,15 +74,15 @@
             "name": "Month",
             "dataType": "string",
             "sourceColumn": "Month",
-            "lineageTag": "55f076ca-94d3-4fcc-b5a4-f8fc3b540aad",
+            "lineageTag": "c7ffbf5b-1319-4065-944e-79904b9c32ac",
             "summarizeBy": "none",
-            "sortByColumnName": "MonthNum"
+            "sortByColumn": "MonthNum"
           },
           {
             "name": "MonthNum",
             "dataType": "int64",
             "sourceColumn": "MonthNum",
-            "lineageTag": "020f28f1-e246-4420-99be-8e8b919919a8",
+            "lineageTag": "f0c42d3e-ed59-46ab-9f10-a1b19e0d2919",
             "summarizeBy": "none",
             "isHidden": true
           },
@@ -90,7 +90,7 @@
             "name": "Quarter",
             "dataType": "string",
             "sourceColumn": "Quarter",
-            "lineageTag": "db5dbcfb-a32b-4d8f-ae75-e0fd47e5213e",
+            "lineageTag": "9e65c80c-e950-40e5-ba8b-64a271afa447",
             "summarizeBy": "none"
           }
         ],
@@ -108,27 +108,27 @@
       },
       {
         "name": "Dim_Team_POD",
-        "lineageTag": "ebd8f9a8-f5bd-4b1c-b43c-56acc8e921a9",
+        "lineageTag": "8bbda230-cd44-4de6-92fc-89a92720a279",
         "columns": [
           {
             "name": "POD",
             "dataType": "string",
             "sourceColumn": "POD",
-            "lineageTag": "b78416da-7f59-43c7-8d73-1b2182a886fe",
+            "lineageTag": "957800a5-4882-491a-8c26-07682f4ce4ba",
             "summarizeBy": "none"
           },
           {
             "name": "Segment",
             "dataType": "string",
             "sourceColumn": "Segment",
-            "lineageTag": "e5190c9e-33c8-477f-a22f-c598513f89b5",
+            "lineageTag": "cd100dcb-49c4-4806-9037-a65620c4d278",
             "summarizeBy": "none"
           },
           {
             "name": "Manager",
             "dataType": "string",
             "sourceColumn": "Manager",
-            "lineageTag": "276654fa-8ed2-47b4-9528-f02886039027",
+            "lineageTag": "ce145bab-7dc2-4dd7-af40-734e3bc02955",
             "summarizeBy": "none"
           }
         ],
@@ -145,13 +145,13 @@
       },
       {
         "name": "Dim_Persona",
-        "lineageTag": "81ea6b5c-e334-4591-a5f3-9020c82500a9",
+        "lineageTag": "37d5461d-c4c9-4d54-a877-811ad105fcb7",
         "columns": [
           {
             "name": "Persona",
             "dataType": "string",
             "sourceColumn": "Persona",
-            "lineageTag": "6f364768-36ba-4e2e-ac5c-91af10820ea7",
+            "lineageTag": "63ae6933-335a-4902-ae46-61e127df0443",
             "summarizeBy": "none"
           }
         ],
@@ -168,48 +168,48 @@
       },
       {
         "name": "Dim_User",
-        "lineageTag": "72875256-f89b-48f4-acb3-01fcb8ba1f88",
+        "lineageTag": "e10aebe4-9399-4636-ace2-922b16c214e2",
         "columns": [
           {
             "name": "UserKey",
             "dataType": "string",
             "sourceColumn": "UserKey",
-            "lineageTag": "f11e3c02-8b56-42b7-91c0-46bf2d54d37e",
+            "lineageTag": "36f6f1e6-ba69-4a1a-9470-e9e5b4eb49b6",
             "summarizeBy": "none"
           },
           {
             "name": "User",
             "dataType": "string",
             "sourceColumn": "User",
-            "lineageTag": "8e777dcf-e107-415a-a854-390264c40482",
+            "lineageTag": "f314b0e6-21e2-4a91-a60f-b9ff3b5e5498",
             "summarizeBy": "none"
           },
           {
             "name": "Manager",
             "dataType": "string",
             "sourceColumn": "Manager",
-            "lineageTag": "60aed938-b2bd-4a6c-b8cc-c059c24545cc",
+            "lineageTag": "eb1119a6-6a28-43e1-8765-eabf85b76750",
             "summarizeBy": "none"
           },
           {
             "name": "POD",
             "dataType": "string",
             "sourceColumn": "POD",
-            "lineageTag": "6488d171-ba7c-4881-a385-410de75accde",
+            "lineageTag": "9382b5ae-4908-4759-a188-73a6384b564f",
             "summarizeBy": "none"
           },
           {
             "name": "Persona",
             "dataType": "string",
             "sourceColumn": "Persona",
-            "lineageTag": "14bc9c13-e36f-4483-8151-f5d882919d5f",
+            "lineageTag": "1ff18447-1632-46fd-96f7-03db2e3a428d",
             "summarizeBy": "none"
           },
           {
             "name": "Seat",
             "dataType": "string",
             "sourceColumn": "Seat",
-            "lineageTag": "5d15a77d-b228-4020-aea8-cd6c70c1e6b8",
+            "lineageTag": "e517fe99-a855-4811-bb2a-1d1e4dd071d4",
             "summarizeBy": "none"
           }
         ],
@@ -226,27 +226,27 @@
       },
       {
         "name": "Dim_Model",
-        "lineageTag": "c54e1d6f-d5b5-4267-9a08-dca0aa05d2a9",
+        "lineageTag": "ff915b12-a23e-4504-abae-b655fc9182e6",
         "columns": [
           {
             "name": "Model",
             "dataType": "string",
             "sourceColumn": "Model",
-            "lineageTag": "9052b0bf-ef8b-4e18-954a-71b540f734c0",
+            "lineageTag": "3ad1a544-d9e5-4689-9501-05cfc8e4f5cf",
             "summarizeBy": "none"
           },
           {
             "name": "Provider",
             "dataType": "string",
             "sourceColumn": "Provider",
-            "lineageTag": "ebfcb19a-33c2-4743-a113-6ee17261dbb9",
+            "lineageTag": "65107fba-e2b4-4bcb-9660-3652e137235d",
             "summarizeBy": "none"
           },
           {
             "name": "Family",
             "dataType": "string",
             "sourceColumn": "Family",
-            "lineageTag": "951f6a87-4991-45a7-866a-1460c31e29b1",
+            "lineageTag": "955e955d-bcc0-4948-ab9b-0aaa9c180045",
             "summarizeBy": "none"
           }
         ],
@@ -263,27 +263,27 @@
       },
       {
         "name": "Dim_Tool_Feature",
-        "lineageTag": "c5ff7bd9-d70c-41ed-a2a7-25f758bb7d8c",
+        "lineageTag": "b529624a-7611-4419-b307-941fb0484e0b",
         "columns": [
           {
             "name": "Tool",
             "dataType": "string",
             "sourceColumn": "Tool",
-            "lineageTag": "2f690008-4bc4-473b-be4c-9151b88b4581",
+            "lineageTag": "70581945-d87d-4977-a6b7-fe9c88317849",
             "summarizeBy": "none"
           },
           {
             "name": "Mode",
             "dataType": "string",
             "sourceColumn": "Mode",
-            "lineageTag": "a9081ea0-bac1-48bb-bebb-7058ab63519c",
+            "lineageTag": "7bd0a0ff-ffe2-4259-8665-c0aa7a29e3da",
             "summarizeBy": "none"
           },
           {
             "name": "ModeGroup",
             "dataType": "string",
             "sourceColumn": "ModeGroup",
-            "lineageTag": "12bf2aa0-a2ca-46a9-b2b1-271b6ca122f9",
+            "lineageTag": "cf0e2b10-0595-4a68-80e6-ef0f1ed781f5",
             "summarizeBy": "none"
           }
         ],
@@ -300,69 +300,69 @@
       },
       {
         "name": "Fact_Copilot_Usage",
-        "lineageTag": "52569e47-0c6d-4347-b20f-b7c11bfaad7d",
+        "lineageTag": "d4acbe67-b2f7-47a2-9f14-76a39b8ca79a",
         "columns": [
           {
             "name": "DateKey",
             "dataType": "int64",
             "sourceColumn": "DateKey",
-            "lineageTag": "e4e373eb-bd2f-4861-926f-350600249312",
+            "lineageTag": "6c2f5b09-abd3-406d-87a0-c8852712d0d9",
             "summarizeBy": "sum"
           },
           {
             "name": "Mode",
             "dataType": "string",
             "sourceColumn": "Mode",
-            "lineageTag": "281a16d0-b6c8-4931-baea-7b74e6d33409",
+            "lineageTag": "f79d4ebf-a380-4783-b884-2fedd0325282",
             "summarizeBy": "none"
           },
           {
             "name": "Model",
             "dataType": "string",
             "sourceColumn": "Model",
-            "lineageTag": "5b4ad341-41be-40f8-a589-cc3826c20905",
+            "lineageTag": "40047e50-88da-447d-a1f3-445bcb19ff40",
             "summarizeBy": "none"
           },
           {
             "name": "Suggestions",
             "dataType": "int64",
             "sourceColumn": "Suggestions",
-            "lineageTag": "fdb70311-0fcf-469d-9f29-1bfb0eac4575",
+            "lineageTag": "7bcd572e-699d-4e44-bc5e-323676e76105",
             "summarizeBy": "sum"
           },
           {
             "name": "Accepted",
             "dataType": "int64",
             "sourceColumn": "Accepted",
-            "lineageTag": "7d99d09b-f13e-43e0-89f7-f46d8c85c861",
+            "lineageTag": "ed132b5a-602e-45f1-93de-2300a8fecf3b",
             "summarizeBy": "sum"
           },
           {
             "name": "LinesSuggested",
             "dataType": "int64",
             "sourceColumn": "LinesSuggested",
-            "lineageTag": "d0f34d0a-aebb-4174-b9f7-956ec1bf39e9",
+            "lineageTag": "1f89d968-49cb-4784-a176-ebacb7c61143",
             "summarizeBy": "sum"
           },
           {
             "name": "LinesAdded",
             "dataType": "int64",
             "sourceColumn": "LinesAdded",
-            "lineageTag": "013cd97f-3bc3-42cb-af07-7360c0ff3113",
+            "lineageTag": "db6a1cb8-5c1f-4302-bea5-059f518edd41",
             "summarizeBy": "sum"
           },
           {
             "name": "ChatTurns",
             "dataType": "int64",
             "sourceColumn": "ChatTurns",
-            "lineageTag": "50df1164-a96f-4dcf-9edd-2c98ade5e5ec",
+            "lineageTag": "908c1ee1-f6e5-4caf-bca4-0531747a4683",
             "summarizeBy": "sum"
           },
           {
             "name": "Sessions",
             "dataType": "int64",
             "sourceColumn": "Sessions",
-            "lineageTag": "e4c5df6e-061e-4e57-8646-70c6005b3fe5",
+            "lineageTag": "d1e84dcd-79f5-41ac-b7bd-0d6e21302f52",
             "summarizeBy": "sum"
           }
         ],
@@ -380,101 +380,101 @@
           {
             "name": "Suggestions",
             "expression": "SUM(Fact_Copilot_Usage[Suggestions])",
-            "lineageTag": "27d28e1e-cec9-4a16-8395-c870476aedf9",
+            "lineageTag": "ebac2580-5dd1-42c4-94c7-c06469a93730",
             "formatString": "#,0"
           },
           {
             "name": "Accepted Suggestions",
             "expression": "SUM(Fact_Copilot_Usage[Accepted])",
-            "lineageTag": "7a8fef91-d28e-4eff-81f6-f291bd9d0d20",
+            "lineageTag": "1267504b-657f-4dc5-a032-cad69f86ed31",
             "formatString": "#,0"
           },
           {
             "name": "Acceptance Rate",
             "expression": "DIVIDE(SUM(Fact_Copilot_Usage[Accepted]), SUM(Fact_Copilot_Usage[Suggestions]))",
-            "lineageTag": "04d0f3a7-30af-4574-b0f7-62b7fc0ccb0f",
+            "lineageTag": "4137f241-19f1-4bc6-9676-d6ed50d91507",
             "formatString": "0%"
           },
           {
             "name": "Code Acceptance - Agent",
             "expression": "CALCULATE(DIVIDE(SUM(Fact_Copilot_Usage[Accepted]), SUM(Fact_Copilot_Usage[Suggestions])), Dim_Tool_Feature[Mode] = \"agent_edit\")",
-            "lineageTag": "f8e16b27-a5fd-41cb-a874-0f0868817d94",
+            "lineageTag": "96ab0a67-da64-4d42-9d6f-0c7def75ee3a",
             "formatString": "0%"
           },
           {
             "name": "Code Acceptance - Chat",
             "expression": "CALCULATE(DIVIDE(SUM(Fact_Copilot_Usage[Accepted]), SUM(Fact_Copilot_Usage[Suggestions])), Dim_Tool_Feature[Mode] IN {\"chat_panel\", \"chat_inline\"})",
-            "lineageTag": "3167f3e9-19a9-4d0c-a8cb-e25f635125b4",
+            "lineageTag": "d760516a-b005-498b-8314-d940b642a0ff",
             "formatString": "0%"
           },
           {
             "name": "Lines Suggested",
             "expression": "SUM(Fact_Copilot_Usage[LinesSuggested])",
-            "lineageTag": "47c7fafe-5e40-4d8d-8b43-97213a467851",
+            "lineageTag": "07732eeb-c153-47ce-aec7-449016f64c9e",
             "formatString": "#,0"
           },
           {
             "name": "Lines Added",
             "expression": "SUM(Fact_Copilot_Usage[LinesAdded])",
-            "lineageTag": "e03bca1a-f5b9-46c2-a1f4-e80dce1131a8",
+            "lineageTag": "7ceda514-a82e-4044-9eb1-fd1b2e7da7a5",
             "formatString": "#,0"
           },
           {
             "name": "Suggestion Retention",
             "expression": "DIVIDE(SUM(Fact_Copilot_Usage[LinesAdded]), SUM(Fact_Copilot_Usage[LinesSuggested]))",
-            "lineageTag": "baf41657-5800-40ff-a7fc-51a9074aec85",
+            "lineageTag": "05855e09-731f-4e0c-afd1-e1e06e3bd196",
             "formatString": "0%"
           },
           {
             "name": "Chat Interactions",
             "expression": "SUM(Fact_Copilot_Usage[ChatTurns])",
-            "lineageTag": "0cdefba3-bf50-40ab-8794-aa12b2b48db4",
+            "lineageTag": "754d6a26-5981-4450-ada1-89da7835ad74",
             "formatString": "#,0"
           },
           {
             "name": "Copilot Sessions",
             "expression": "SUM(Fact_Copilot_Usage[Sessions])",
-            "lineageTag": "c1623d20-0525-48c6-8157-5fdeb0babbc3",
+            "lineageTag": "cea94903-57c1-44bf-9cf3-6dfe768182f3",
             "formatString": "#,0"
           },
           {
             "name": "Agent Interactions",
             "expression": "CALCULATE(SUM(Fact_Copilot_Usage[Sessions]), Dim_Tool_Feature[Mode] = \"agent_edit\")",
-            "lineageTag": "f661e96c-f982-4f53-848d-9f7788989e5c",
+            "lineageTag": "d77a5e5c-619b-42fa-a61b-64aac7bdfa96",
             "formatString": "#,0"
           }
         ]
       },
       {
         "name": "Fact_Copilot_Language",
-        "lineageTag": "9ccceb6c-ea6c-4471-9684-b587fc628105",
+        "lineageTag": "108a5a4b-a3cf-4443-a618-169d6f8f3756",
         "columns": [
           {
             "name": "DateKey",
             "dataType": "int64",
             "sourceColumn": "DateKey",
-            "lineageTag": "39edbe32-8ee8-438d-844f-111172dc7620",
+            "lineageTag": "7a79614a-cc6d-4b51-9204-53501794ba84",
             "summarizeBy": "sum"
           },
           {
             "name": "Language",
             "dataType": "string",
             "sourceColumn": "Language",
-            "lineageTag": "0f1c405a-ec5c-45ac-b9ef-dec0721edc79",
+            "lineageTag": "02289dbd-efca-4fd3-aa32-9ac111d71321",
             "summarizeBy": "none"
           },
           {
             "name": "Suggested",
             "dataType": "int64",
             "sourceColumn": "Suggested",
-            "lineageTag": "4a613b8b-cab1-4d3e-a253-4275d5a49373",
+            "lineageTag": "928ebad6-a876-4daf-9de8-83200c3e1d40",
             "summarizeBy": "sum"
           },
           {
             "name": "Accepted",
             "dataType": "int64",
             "sourceColumn": "Accepted",
-            "lineageTag": "37744982-3927-4145-92ea-927eac4177b1",
+            "lineageTag": "e2df47a5-a90a-4264-8bc8-bab91c0125e4",
             "summarizeBy": "sum"
           }
         ],
@@ -492,34 +492,34 @@
           {
             "name": "Acceptance by Language",
             "expression": "DIVIDE(SUM(Fact_Copilot_Language[Accepted]), SUM(Fact_Copilot_Language[Suggested]))",
-            "lineageTag": "64aa8d57-b0e5-43d4-b96d-61e811e5ba4c",
+            "lineageTag": "62bf3127-c338-4cd4-9de5-89058ffbc692",
             "formatString": "0%"
           }
         ]
       },
       {
         "name": "Fact_Copilot_IDE",
-        "lineageTag": "1baeaf72-87f8-466f-b789-a086cab7b875",
+        "lineageTag": "247aefe0-f21c-4cc3-b5a7-4992d191a3df",
         "columns": [
           {
             "name": "DateKey",
             "dataType": "int64",
             "sourceColumn": "DateKey",
-            "lineageTag": "c6b9b013-4df4-4c73-8899-e8b073e58db0",
+            "lineageTag": "4df663cb-6564-4896-a4c4-9413d2c3e1cd",
             "summarizeBy": "sum"
           },
           {
             "name": "IDE",
             "dataType": "string",
             "sourceColumn": "IDE",
-            "lineageTag": "333b765e-590e-49b3-b8f8-1f20f6b917b2",
+            "lineageTag": "bca09c3e-18d3-4c85-ac3d-118bc4cf4700",
             "summarizeBy": "none"
           },
           {
             "name": "Sessions",
             "dataType": "int64",
             "sourceColumn": "Sessions",
-            "lineageTag": "a5ecf597-3f75-4e6f-b7cb-97045ad4cc3f",
+            "lineageTag": "4f586877-4730-47e0-99e7-c70a65775a5d",
             "summarizeBy": "sum"
           }
         ],
@@ -537,55 +537,55 @@
           {
             "name": "IDE Sessions",
             "expression": "SUM(Fact_Copilot_IDE[Sessions])",
-            "lineageTag": "c4505925-36f2-4759-89b4-f2c4f02322e7",
+            "lineageTag": "4861da73-34ee-47de-9edc-aff2ae7ec8bb",
             "formatString": "#,0"
           }
         ]
       },
       {
         "name": "Fact_GenAI_Artifacts",
-        "lineageTag": "893a3ab1-d778-402c-a667-39df07fddb10",
+        "lineageTag": "1f93529a-4048-466c-b099-e730be3113dd",
         "columns": [
           {
             "name": "DateKey",
             "dataType": "int64",
             "sourceColumn": "DateKey",
-            "lineageTag": "efe9728c-0804-4bc4-b51b-20a4aaf62fed",
+            "lineageTag": "14855ee7-7769-4744-b966-ff2e9d8eb237",
             "summarizeBy": "sum"
           },
           {
             "name": "ArtifactType",
             "dataType": "string",
             "sourceColumn": "ArtifactType",
-            "lineageTag": "92de708f-ec87-4e61-86b7-eac35695b33f",
+            "lineageTag": "753a2be1-da7a-4003-9a4c-3bf003e1c8d6",
             "summarizeBy": "none"
           },
           {
             "name": "Generated",
             "dataType": "int64",
             "sourceColumn": "Generated",
-            "lineageTag": "2dac88cd-cd5c-4610-a8b2-607d3f2f2037",
+            "lineageTag": "c03ab7ac-8153-473a-8156-6341fcfaf965",
             "summarizeBy": "sum"
           },
           {
             "name": "Accepted",
             "dataType": "int64",
             "sourceColumn": "Accepted",
-            "lineageTag": "263904d9-bc70-42b9-b0c2-69278d565efd",
+            "lineageTag": "47e2f927-1def-4dea-9ace-205890c2b687",
             "summarizeBy": "sum"
           },
           {
             "name": "Reworked",
             "dataType": "int64",
             "sourceColumn": "Reworked",
-            "lineageTag": "2356cf08-a0a9-4c56-942e-b92d510e7e24",
+            "lineageTag": "c8660ef1-3441-4a2b-ba68-779b157e1756",
             "summarizeBy": "sum"
           },
           {
             "name": "ManualEquivalent",
             "dataType": "int64",
             "sourceColumn": "ManualEquivalent",
-            "lineageTag": "07c5c4cb-4606-494d-a3cf-9dbdea84b9c6",
+            "lineageTag": "253f4259-1f5e-4719-bfaf-b63a159ea4fc",
             "summarizeBy": "sum"
           }
         ],
@@ -603,170 +603,170 @@
           {
             "name": "AI Artifacts Generated",
             "expression": "SUM(Fact_GenAI_Artifacts[Generated])",
-            "lineageTag": "90793057-f730-4c7b-a0f1-b0fa84dda8cb",
+            "lineageTag": "05b6abe5-774c-4cea-acd6-1eb90a7faa86",
             "formatString": "#,0"
           },
           {
             "name": "AI Artifacts Accepted",
             "expression": "SUM(Fact_GenAI_Artifacts[Accepted])",
-            "lineageTag": "8d5e5d6e-ce83-4d17-9304-2fa065422bcc",
+            "lineageTag": "30932a7e-a937-401a-b7fd-6f29c2893a89",
             "formatString": "#,0"
           },
           {
             "name": "AI Output Acceptance",
             "expression": "DIVIDE(SUM(Fact_GenAI_Artifacts[Accepted]), SUM(Fact_GenAI_Artifacts[Generated]))",
-            "lineageTag": "3cfb5d53-3fa3-42ec-a0c0-cd41afbc53d4",
+            "lineageTag": "c7e9e519-1176-4f9c-87ee-99739c5c3d07",
             "formatString": "0%"
           },
           {
             "name": "AI Rework Rate",
             "expression": "DIVIDE(SUM(Fact_GenAI_Artifacts[Reworked]), SUM(Fact_GenAI_Artifacts[Accepted]))",
-            "lineageTag": "9ac6b281-62c3-44f7-8c17-2b801c509544",
+            "lineageTag": "39becd98-7251-4240-a404-8ab043e69782",
             "formatString": "0%"
           },
           {
             "name": "AI-Generated Output %",
             "expression": "DIVIDE(SUM(Fact_GenAI_Artifacts[Generated]), SUM(Fact_GenAI_Artifacts[Generated]) + SUM(Fact_GenAI_Artifacts[ManualEquivalent]))",
-            "lineageTag": "fc5f5219-3852-4f74-84bd-20566f85f0ea",
+            "lineageTag": "e6391750-9f6e-47dd-93f7-8f3daec07104",
             "formatString": "0%"
           },
           {
             "name": "Manual Artifacts",
             "expression": "SUM(Fact_GenAI_Artifacts[ManualEquivalent])",
-            "lineageTag": "134fd389-392d-4e8c-b1f7-30b6ff4813ba",
+            "lineageTag": "8b112b5f-6dc3-4b05-9e78-3c1bb75ad594",
             "formatString": "#,0"
           },
           {
             "name": "AI Unit Test Files",
             "expression": "CALCULATE(SUM(Fact_GenAI_Artifacts[Generated]), Fact_GenAI_Artifacts[ArtifactType] = \"Unit Test File\")",
-            "lineageTag": "e163a9bf-29ff-4f67-8eed-6f1a7d704442",
+            "lineageTag": "94956439-4aca-46ec-9e24-525ac0918d5d",
             "formatString": "#,0"
           },
           {
             "name": "AI Shakedown Tests",
             "expression": "CALCULATE(SUM(Fact_GenAI_Artifacts[Generated]), Fact_GenAI_Artifacts[ArtifactType] = \"Shakedown Test\")",
-            "lineageTag": "254fd9a3-b4ae-41ea-aafa-1d918726bf92",
+            "lineageTag": "0ed4a91d-ebdc-4f16-8e6c-d56f90dac3e9",
             "formatString": "#,0"
           },
           {
             "name": "AI SAST Fixes",
             "expression": "CALCULATE(SUM(Fact_GenAI_Artifacts[Generated]), Fact_GenAI_Artifacts[ArtifactType] = \"SAST Fix\")",
-            "lineageTag": "cd473078-26a9-4387-8ec1-a517b2e31def",
+            "lineageTag": "2c6e54f5-122d-4719-91e0-a3ea9480963c",
             "formatString": "#,0"
           },
           {
             "name": "AI Code Reviews",
             "expression": "CALCULATE(SUM(Fact_GenAI_Artifacts[Generated]), Fact_GenAI_Artifacts[ArtifactType] = \"Code Review\")",
-            "lineageTag": "968c9fb8-7850-427c-aa74-6e7f06d9e345",
+            "lineageTag": "8256db17-116d-4681-af5d-9f1109174d52",
             "formatString": "#,0"
           },
           {
             "name": "AI UML Diagrams",
             "expression": "CALCULATE(SUM(Fact_GenAI_Artifacts[Generated]), Fact_GenAI_Artifacts[ArtifactType] = \"UML Diagram\")",
-            "lineageTag": "d617990d-ac7c-4de2-8ad7-88b620525478",
+            "lineageTag": "2ca5ce56-5fef-4f67-a083-ef09b779ec4f",
             "formatString": "#,0"
           },
           {
             "name": "AI Documentation",
             "expression": "CALCULATE(SUM(Fact_GenAI_Artifacts[Generated]), Fact_GenAI_Artifacts[ArtifactType] = \"Documentation\")",
-            "lineageTag": "608a2865-18ef-453f-bb7c-c202441bc45d",
+            "lineageTag": "d9d92375-bff6-4a5b-a7eb-d678d46350c5",
             "formatString": "#,0"
           },
           {
             "name": "AI Jira Epics",
             "expression": "CALCULATE(SUM(Fact_GenAI_Artifacts[Generated]), Fact_GenAI_Artifacts[ArtifactType] = \"Jira Epic\")",
-            "lineageTag": "b09d0c69-32fc-46fd-a029-a11bb4ff1af4",
+            "lineageTag": "c7e4c1be-4c18-48b0-9d45-084fcce41329",
             "formatString": "#,0"
           },
           {
             "name": "AI Jira Tickets",
             "expression": "CALCULATE(SUM(Fact_GenAI_Artifacts[Generated]), Fact_GenAI_Artifacts[ArtifactType] = \"Jira Ticket\")",
-            "lineageTag": "97da58e9-a4df-4a04-8384-d20920c7720d",
+            "lineageTag": "b512d5f1-ad19-42f3-971e-1837a650bd6c",
             "formatString": "#,0"
           },
           {
             "name": "AI Tickets & Epics",
             "expression": "[AI Jira Epics] + [AI Jira Tickets]",
-            "lineageTag": "e227fe62-7d9f-4499-9538-1e28e4641911",
+            "lineageTag": "e7d536f0-6fda-44a5-b08f-a856ef74182a",
             "formatString": "#,0"
           },
           {
             "name": "AI Feature Scaffolds",
             "expression": "CALCULATE(SUM(Fact_GenAI_Artifacts[Generated]), Fact_GenAI_Artifacts[ArtifactType] = \"Feature Scaffold\")",
-            "lineageTag": "48cf9c73-7a53-402f-95ed-b68f21a5feff",
+            "lineageTag": "5ca1ffe8-4bb9-4ef9-a1f8-dbb20c666cb6",
             "formatString": "#,0"
           },
           {
             "name": "AI Dependency Updates",
             "expression": "CALCULATE(SUM(Fact_GenAI_Artifacts[Generated]), Fact_GenAI_Artifacts[ArtifactType] = \"Dependency Update\")",
-            "lineageTag": "94c20911-43f1-4772-b65d-09511ead3de3",
+            "lineageTag": "d494bd30-11aa-425e-a79e-848d9d481435",
             "formatString": "#,0"
           },
           {
             "name": "API Drift Issues",
             "expression": "CALCULATE(SUM(Fact_GenAI_Artifacts[Generated]), Fact_GenAI_Artifacts[ArtifactType] = \"API Drift Check\")",
-            "lineageTag": "2b33f6c7-31cc-485b-aae1-883b589c3359",
+            "lineageTag": "66c93a5a-8ebd-4cbe-8651-c0136db4056e",
             "formatString": "#,0"
           },
           {
             "name": "AI Test Files (Unit + Shakedown)",
             "expression": "[AI Unit Test Files] + [AI Shakedown Tests]",
-            "lineageTag": "9a7ded85-d6f5-47f2-b530-af3f81c737c5",
+            "lineageTag": "aa49cb77-83a3-47e7-9de0-f2b30f096382",
             "formatString": "#,0"
           }
         ]
       },
       {
         "name": "Fact_GenAI_Runtime",
-        "lineageTag": "c8a61e93-807e-4815-8902-f611c8c8b6cb",
+        "lineageTag": "f47bfd40-26db-4cd1-8aef-cffdb3adce80",
         "columns": [
           {
             "name": "DateKey",
             "dataType": "int64",
             "sourceColumn": "DateKey",
-            "lineageTag": "ce21bf3f-ebce-4e36-bca0-bdcbd6adb662",
+            "lineageTag": "64e806ad-5f05-4d88-bef9-484a35fb8bd5",
             "summarizeBy": "sum"
           },
           {
             "name": "Model",
             "dataType": "string",
             "sourceColumn": "Model",
-            "lineageTag": "c29020e9-6f41-428a-b1b7-b83d66bc6960",
+            "lineageTag": "c99e6319-cc0e-4e8f-bb00-7892c6a3e82e",
             "summarizeBy": "none"
           },
           {
             "name": "Requests",
             "dataType": "int64",
             "sourceColumn": "Requests",
-            "lineageTag": "330b6506-908b-495f-9159-02df7a63568e",
+            "lineageTag": "ef22661f-2a5d-4972-9339-044074621a21",
             "summarizeBy": "sum"
           },
           {
             "name": "OutboundCalls",
             "dataType": "int64",
             "sourceColumn": "OutboundCalls",
-            "lineageTag": "11d00e57-d595-4392-96fc-47af9cbea035",
+            "lineageTag": "ef1825d8-3b9a-4d5d-944c-c8dae11b2b97",
             "summarizeBy": "sum"
           },
           {
             "name": "LatencySecSum",
             "dataType": "double",
             "sourceColumn": "LatencySecSum",
-            "lineageTag": "1d8cf6ea-8a21-47b4-9f00-2fa6e72d2bd1",
+            "lineageTag": "0683cddf-5c4f-4617-8664-f42fee307f0f",
             "summarizeBy": "sum"
           },
           {
             "name": "TokensM",
             "dataType": "double",
             "sourceColumn": "TokensM",
-            "lineageTag": "8e0e2d27-2d6f-4ec2-9c13-ce30261367aa",
+            "lineageTag": "cdf235c6-de00-438f-b143-a4fd0ca6d007",
             "summarizeBy": "sum"
           },
           {
             "name": "CostUSD",
             "dataType": "double",
             "sourceColumn": "CostUSD",
-            "lineageTag": "c86244c2-dbc8-452d-a99a-ec7703996cc6",
+            "lineageTag": "6cb5af07-490b-4b18-a6b7-fe669bb9de63",
             "summarizeBy": "sum"
           }
         ],
@@ -784,98 +784,98 @@
           {
             "name": "Avg Latency (s)",
             "expression": "DIVIDE(SUM(Fact_GenAI_Runtime[LatencySecSum]), SUM(Fact_GenAI_Runtime[Requests]))",
-            "lineageTag": "0068f114-6739-47f2-9dda-75043e8a53a5",
+            "lineageTag": "ad10f3a8-3a62-44bb-a864-0e52a4c597e8",
             "formatString": "0.00"
           },
           {
             "name": "Total Outbound Calls",
             "expression": "SUM(Fact_GenAI_Runtime[OutboundCalls])",
-            "lineageTag": "14ac541e-908e-4dd4-963a-a7f0e7e37483",
+            "lineageTag": "f4eaf302-55c6-41d4-a555-4b7a024e4b09",
             "formatString": "#,0"
           },
           {
             "name": "Model Requests",
             "expression": "SUM(Fact_GenAI_Runtime[Requests])",
-            "lineageTag": "675e1441-1fed-449b-8f7d-e1536913c373",
+            "lineageTag": "ae66b672-cb3c-4d02-9a48-07a410c9cf40",
             "formatString": "#,0"
           },
           {
             "name": "Model Share %",
             "expression": "DIVIDE(SUM(Fact_GenAI_Runtime[Requests]), CALCULATE(SUM(Fact_GenAI_Runtime[Requests]), ALL(Dim_Model)))",
-            "lineageTag": "13cadacc-1c0d-41f5-9099-5511424eb97e",
+            "lineageTag": "a59830ae-d548-483b-bb6e-38e0b87271b6",
             "formatString": "0%"
           },
           {
             "name": "Tokens (M)",
             "expression": "SUM(Fact_GenAI_Runtime[TokensM])",
-            "lineageTag": "f18e016e-4cfe-4362-a7bf-eb291c3a4493",
+            "lineageTag": "403e20bb-b45b-4b28-adbd-d890282d3095",
             "formatString": "#,0.0"
           },
           {
             "name": "GenAI Cost (USD)",
             "expression": "SUM(Fact_GenAI_Runtime[CostUSD])",
-            "lineageTag": "345f168d-9eef-454f-8df6-60f3656f44c0",
+            "lineageTag": "c4bfbae5-9bbd-4523-9c6f-80968358f6b9",
             "formatString": "$ #,0"
           },
           {
             "name": "Cost per Accepted Output",
             "expression": "DIVIDE([GenAI Cost (USD)], [AI Artifacts Accepted])",
-            "lineageTag": "98b46214-89dd-4ef4-a868-2cf619a6a194",
+            "lineageTag": "775949b4-43b0-48b7-84da-f91e3520a9b3",
             "formatString": "$ #,0.00"
           }
         ]
       },
       {
         "name": "Fact_Adoption",
-        "lineageTag": "513f1fb0-eed6-43f5-a160-5430d784e3ef",
+        "lineageTag": "cbe11de8-e80f-439b-9bb0-304b595bad3c",
         "columns": [
           {
             "name": "DateKey",
             "dataType": "int64",
             "sourceColumn": "DateKey",
-            "lineageTag": "9f62cfe4-d8dd-4ac5-9635-135c5947ca73",
+            "lineageTag": "f65e750b-98ea-4445-a20c-4b2d0ef16be7",
             "summarizeBy": "sum"
           },
           {
             "name": "POD",
             "dataType": "string",
             "sourceColumn": "POD",
-            "lineageTag": "71d43c8d-aa4f-4a19-9b14-2b869776921f",
+            "lineageTag": "8c3c1d36-fc18-432c-93fe-292dea92b7e4",
             "summarizeBy": "none"
           },
           {
             "name": "Persona",
             "dataType": "string",
             "sourceColumn": "Persona",
-            "lineageTag": "cf2aba52-82b8-4eff-9d16-d4c8c3bd3a6c",
+            "lineageTag": "4a7d2a5b-cc18-4454-9fc2-efd6c3c40bb1",
             "summarizeBy": "none"
           },
           {
             "name": "LicensedUsers",
             "dataType": "int64",
             "sourceColumn": "LicensedUsers",
-            "lineageTag": "dcf95fb5-88f3-40c7-b0f4-5cdaf9b29f05",
+            "lineageTag": "c3b764bc-dc98-46df-9e6e-8b2afafa8419",
             "summarizeBy": "sum"
           },
           {
             "name": "ActiveUsers",
             "dataType": "int64",
             "sourceColumn": "ActiveUsers",
-            "lineageTag": "cf65c8cd-e333-425e-87d7-895abed62e1c",
+            "lineageTag": "f78c908d-e437-4cd1-8c42-a1b6217c36c8",
             "summarizeBy": "sum"
           },
           {
             "name": "AgentUsers",
             "dataType": "int64",
             "sourceColumn": "AgentUsers",
-            "lineageTag": "f17818fa-fd6c-4e40-9640-32d23b5debdb",
+            "lineageTag": "e7583271-bb58-45a0-9165-4a568f27a330",
             "summarizeBy": "sum"
           },
           {
             "name": "AssignedSeats",
             "dataType": "int64",
             "sourceColumn": "AssignedSeats",
-            "lineageTag": "4416beaf-a3cd-4f59-9548-7d6fa6f0962c",
+            "lineageTag": "5fad8193-eb3e-4336-aa44-3540e32f3a08",
             "summarizeBy": "sum"
           }
         ],
@@ -893,65 +893,65 @@
           {
             "name": "PODs Adoption %",
             "expression": "DIVIDE(CALCULATE(DISTINCTCOUNT(Fact_Adoption[POD]), Fact_Adoption[ActiveUsers] > 0), DISTINCTCOUNT(Dim_Team_POD[POD]))",
-            "lineageTag": "be96e23e-abef-4159-92fb-ddf9e35f9661",
+            "lineageTag": "4a06105e-a6ed-4874-be52-feb6b1a13f20",
             "formatString": "0%"
           },
           {
             "name": "Persona Adoption %",
             "expression": "DIVIDE(SUM(Fact_Adoption[ActiveUsers]), SUM(Fact_Adoption[LicensedUsers]))",
-            "lineageTag": "5f233139-b3c9-4dfc-8926-16bf69697053",
+            "lineageTag": "1ae7cc9c-2819-4fe8-966c-288c56428148",
             "formatString": "0%"
           },
           {
             "name": "Active Users",
             "expression": "VAR mk = CALCULATE(MAX(Fact_Adoption[DateKey])) RETURN CALCULATE(SUM(Fact_Adoption[ActiveUsers]), Fact_Adoption[DateKey] = mk)",
-            "lineageTag": "9ff374a7-add9-47a4-8cf8-5a7d3c55c34e",
+            "lineageTag": "189ffe77-8809-4b69-bb5a-12aba791201a",
             "formatString": "#,0"
           },
           {
             "name": "Agent Adoption Rate",
             "expression": "VAR mk = CALCULATE(MAX(Fact_Adoption[DateKey])) RETURN DIVIDE(CALCULATE(SUM(Fact_Adoption[AgentUsers]), Fact_Adoption[DateKey] = mk), CALCULATE(SUM(Fact_Adoption[ActiveUsers]), Fact_Adoption[DateKey] = mk))",
-            "lineageTag": "8f9ac0ed-ee7c-4831-bd2d-57c929b9b0ee",
+            "lineageTag": "5b91008b-e79e-4e3d-9030-a5b593c1a921",
             "formatString": "0%"
           },
           {
             "name": "Seat Utilization %",
             "expression": "VAR mk = CALCULATE(MAX(Fact_Adoption[DateKey])) RETURN DIVIDE(CALCULATE(SUM(Fact_Adoption[ActiveUsers]), Fact_Adoption[DateKey] = mk), CALCULATE(SUM(Fact_Adoption[AssignedSeats]), Fact_Adoption[DateKey] = mk))",
-            "lineageTag": "0d0b9eeb-1c72-407a-86ed-63d5aeaeb045",
+            "lineageTag": "46602461-1c1e-4797-a4c4-9d8216728d62",
             "formatString": "0%"
           }
         ]
       },
       {
         "name": "Fact_Delivery_Uplift",
-        "lineageTag": "f4aa41a9-bb92-4dd3-b182-458984278edf",
+        "lineageTag": "ac36acf5-3c5d-4f3e-b9ae-36debe638be9",
         "columns": [
           {
             "name": "DateKey",
             "dataType": "int64",
             "sourceColumn": "DateKey",
-            "lineageTag": "c4763749-b2b3-453b-ab8e-a6c36a2890a1",
+            "lineageTag": "2cf4a28e-ff89-4ff7-b48c-5d69694dc59c",
             "summarizeBy": "sum"
           },
           {
             "name": "POD",
             "dataType": "string",
             "sourceColumn": "POD",
-            "lineageTag": "78f63d49-872a-4722-ad93-3fc80808f197",
+            "lineageTag": "8ff180ea-6373-4b7c-84df-76507f103c14",
             "summarizeBy": "none"
           },
           {
             "name": "CompletedPoints",
             "dataType": "int64",
             "sourceColumn": "CompletedPoints",
-            "lineageTag": "cd4bf7dc-57e8-41e5-a85e-21f1d241991b",
+            "lineageTag": "e843c078-c942-41f7-9a40-04ddf032fe70",
             "summarizeBy": "sum"
           },
           {
             "name": "AdoptionPct",
             "dataType": "double",
             "sourceColumn": "AdoptionPct",
-            "lineageTag": "5e0d0cf6-0833-4623-9b8b-941db63ab13e",
+            "lineageTag": "79a1f123-a4d9-4c4f-b033-231e08bab2b4",
             "summarizeBy": "sum"
           }
         ],
@@ -969,13 +969,13 @@
           {
             "name": "Completed Points",
             "expression": "SUM(Fact_Delivery_Uplift[CompletedPoints])",
-            "lineageTag": "ad8f4e0d-f161-4fd7-970c-7b071a484892",
+            "lineageTag": "1bf46fdc-ac87-45bc-be71-fb381b538bed",
             "formatString": "#,0"
           },
           {
             "name": "Velocity Uplift %",
             "expression": "VAR med = MEDIANX(VALUES(Dim_Team_POD[POD]), CALCULATE(AVERAGE(Fact_Delivery_Uplift[AdoptionPct]))) VAR hi = AVERAGEX(FILTER(VALUES(Dim_Team_POD[POD]), CALCULATE(AVERAGE(Fact_Delivery_Uplift[AdoptionPct])) >= med), CALCULATE(SUM(Fact_Delivery_Uplift[CompletedPoints]))) VAR lo = AVERAGEX(FILTER(VALUES(Dim_Team_POD[POD]), CALCULATE(AVERAGE(Fact_Delivery_Uplift[AdoptionPct])) < med), CALCULATE(SUM(Fact_Delivery_Uplift[CompletedPoints]))) RETURN DIVIDE(hi - lo, lo)",
-            "lineageTag": "e0b068ad-3fb9-4df2-bcd4-68f4471ee814",
+            "lineageTag": "244e60b4-dc08-4f13-ba84-98c8ae36017a",
             "formatString": "0.0%"
           }
         ]
@@ -983,98 +983,98 @@
     ],
     "relationships": [
       {
-        "name": "8dd50ba3-c2f1-4b19-9d18-3418bac2d24c",
+        "name": "b2a11876-7a1b-4187-ae5c-a962d53f2c47",
         "fromTable": "Fact_Copilot_Usage",
         "fromColumn": "DateKey",
         "toTable": "Dim_Date",
         "toColumn": "DateKey"
       },
       {
-        "name": "90367ce8-28f3-4cae-9d6f-e75105715b80",
+        "name": "dc61c04f-224a-4fdc-8cdf-296a2482a47e",
         "fromTable": "Fact_Copilot_Usage",
         "fromColumn": "Mode",
         "toTable": "Dim_Tool_Feature",
         "toColumn": "Mode"
       },
       {
-        "name": "d3eb3657-a52e-4a27-931c-fe8f2239f410",
+        "name": "82174103-7dd3-4cca-baa3-e5018c9dfcd0",
         "fromTable": "Fact_Copilot_Usage",
         "fromColumn": "Model",
         "toTable": "Dim_Model",
         "toColumn": "Model"
       },
       {
-        "name": "94b78a88-853b-49eb-a2c4-5aab0017957f",
+        "name": "62674a1e-14a9-4494-9f0f-7b962a661b80",
         "fromTable": "Fact_Copilot_Language",
         "fromColumn": "DateKey",
         "toTable": "Dim_Date",
         "toColumn": "DateKey"
       },
       {
-        "name": "76f79812-0145-4bdb-b2de-76eab182f646",
+        "name": "f3c429e3-0162-42ce-be90-a54e0722d7e6",
         "fromTable": "Fact_Copilot_IDE",
         "fromColumn": "DateKey",
         "toTable": "Dim_Date",
         "toColumn": "DateKey"
       },
       {
-        "name": "a0e049a1-eff6-4803-a2e6-d9bfe49d6196",
+        "name": "1f173be9-147d-4526-920d-ec128fd1474f",
         "fromTable": "Fact_GenAI_Artifacts",
         "fromColumn": "DateKey",
         "toTable": "Dim_Date",
         "toColumn": "DateKey"
       },
       {
-        "name": "70c98ed9-019a-4965-857e-4530e534d246",
+        "name": "ae1c6305-ae90-402d-b444-6dc93b0b84a2",
         "fromTable": "Fact_GenAI_Runtime",
         "fromColumn": "DateKey",
         "toTable": "Dim_Date",
         "toColumn": "DateKey"
       },
       {
-        "name": "24a6a37a-8249-4530-b5d4-1cd1ef49027e",
+        "name": "d40a1cae-77e4-4b11-ad5a-69a1c77d3fb2",
         "fromTable": "Fact_GenAI_Runtime",
         "fromColumn": "Model",
         "toTable": "Dim_Model",
         "toColumn": "Model"
       },
       {
-        "name": "e765f618-08e3-4fd7-94a2-e4072639ae3b",
+        "name": "e422559b-fd51-4d29-a791-572260d0048e",
         "fromTable": "Fact_Adoption",
         "fromColumn": "DateKey",
         "toTable": "Dim_Date",
         "toColumn": "DateKey"
       },
       {
-        "name": "801890eb-5844-4d41-9584-d58b6f37a411",
+        "name": "25b6bf7c-3945-498a-a52f-b302404d25c1",
         "fromTable": "Fact_Adoption",
         "fromColumn": "POD",
         "toTable": "Dim_Team_POD",
         "toColumn": "POD"
       },
       {
-        "name": "476cfaad-cf71-44c3-be3d-2a56a3b64401",
+        "name": "77cd3255-1cde-4af1-82f6-101b1334d1b0",
         "fromTable": "Fact_Adoption",
         "fromColumn": "Persona",
         "toTable": "Dim_Persona",
         "toColumn": "Persona"
       },
       {
-        "name": "51be5051-b875-4169-9b75-7b67a512ddc7",
+        "name": "28296974-ee98-44e5-b211-cb1f026fd5f7",
         "fromTable": "Fact_Delivery_Uplift",
         "fromColumn": "DateKey",
         "toTable": "Dim_Date",
         "toColumn": "DateKey"
       },
       {
-        "name": "af3f3b2c-3668-40fd-85cf-7c41f86def1b",
+        "name": "042a8617-87af-4b04-a33f-36d796c05f24",
         "fromTable": "Fact_Delivery_Uplift",
         "fromColumn": "POD",
         "toTable": "Dim_Team_POD",
         "toColumn": "POD"
       },
       {
-        "name": "bf5905bb-ecf2-473b-a792-f51e1b3f42eb",
+        "name": "75ab27a0-56c6-498e-8e24-a60ce6f4b157",
         "fromTable": "Dim_User",
         "fromColumn": "POD",
         "toTable": "Dim_Team_POD",

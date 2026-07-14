@@ -1,0 +1,114 @@
+{
+  "$schema": "http://powerbi.com/product/schema#report",
+  "themeCollection": {
+    "baseTheme": {
+      "name": "CY24SU10"
+    }
+  },
+  "config": "{\"version\": \"5.55\", \"themeCollection\": {\"baseTheme\": {\"name\": \"CY24SU10\"}}, \"activeSectionIndex\": 0, \"defaultDrillFilterOtherVisuals\": true, \"settings\": {\"useStylableVisualContainerHeader\": true}}",
+  "layoutOptimization": 0,
+  "sections": [
+    {
+      "name": "ReportSection1",
+      "displayName": "Executive Summary",
+      "filters": "[]",
+      "ordinal": 0,
+      "visualContainers": [
+        {
+          "x": 20,
+          "y": 12,
+          "z": 0,
+          "width": 900,
+          "height": 50,
+          "config": "{\"name\": \"title\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 12, \"z\": 0, \"width\": 900, \"height\": 50}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Productivity Gains from Generative AI\", \"textStyle\": {\"fontSize\": \"30px\", \"fontWeight\": \"bold\", \"color\": \"#1B1B3A\"}}], \"horizontalTextAlignment\": \"left\"}]}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 60,
+          "z": 1,
+          "width": 900,
+          "height": 30,
+          "config": "{\"name\": \"subtitle\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 60, \"z\": 1, \"width\": 900, \"height\": 30}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Impact of Gen AI adoption on time, cost and output across the organization\", \"textStyle\": {\"fontSize\": \"13px\", \"fontWeight\": \"normal\", \"color\": \"#5A5A72\"}}], \"horizontalTextAlignment\": \"left\"}]}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 100,
+          "z": 2,
+          "width": 300,
+          "height": 120,
+          "config": "{\"name\": \"card_hours\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 100, \"z\": 2, \"width\": 300, \"height\": 120}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Productivity.Annual Hours Saved\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"q\", \"Entity\": \"Productivity\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"q\"}}, \"Property\": \"Annual Hours Saved\"}, \"Name\": \"Productivity.Annual Hours Saved\", \"NativeReferenceName\": \"Annual Hours Saved\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"labels\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0B6E4F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"34D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"11D\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Annual Hours Saved'\"}}}, \"alignment\": {\"expr\": {\"Literal\": {\"Value\": \"'center'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E3E3EC'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"8D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 332,
+          "y": 100,
+          "z": 3,
+          "width": 300,
+          "height": 120,
+          "config": "{\"name\": \"card_cost\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 332, \"y\": 100, \"z\": 3, \"width\": 300, \"height\": 120}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Productivity.Annual Cost Savings\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"q\", \"Entity\": \"Productivity\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"q\"}}, \"Property\": \"Annual Cost Savings\"}, \"Name\": \"Productivity.Annual Cost Savings\", \"NativeReferenceName\": \"Annual Cost Savings\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"labels\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0B6E4F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"34D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"11D\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Est. Annual Cost Savings'\"}}}, \"alignment\": {\"expr\": {\"Literal\": {\"Value\": \"'center'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E3E3EC'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"8D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 644,
+          "y": 100,
+          "z": 4,
+          "width": 300,
+          "height": 120,
+          "config": "{\"name\": \"card_time\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 644, \"y\": 100, \"z\": 4, \"width\": 300, \"height\": 120}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Productivity.Time Saved %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"q\", \"Entity\": \"Productivity\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"q\"}}, \"Property\": \"Time Saved %\"}, \"Name\": \"Productivity.Time Saved %\", \"NativeReferenceName\": \"Time Saved %\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"labels\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0B6E4F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"34D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"11D\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Avg Time Saved'\"}}}, \"alignment\": {\"expr\": {\"Literal\": {\"Value\": \"'center'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E3E3EC'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"8D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 956,
+          "y": 100,
+          "z": 5,
+          "width": 300,
+          "height": 120,
+          "config": "{\"name\": \"card_users\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 956, \"y\": 100, \"z\": 5, \"width\": 300, \"height\": 120}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Productivity.Employees Using AI\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"q\", \"Entity\": \"Productivity\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"q\"}}, \"Property\": \"Employees Using AI\"}, \"Name\": \"Productivity.Employees Using AI\", \"NativeReferenceName\": \"Employees Using AI\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"labels\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0B6E4F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"34D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"11D\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Employees Using AI'\"}}}, \"alignment\": {\"expr\": {\"Literal\": {\"Value\": \"'center'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E3E3EC'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"8D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 240,
+          "z": 10,
+          "width": 620,
+          "height": 230,
+          "config": "{\"name\": \"chart_before_after\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 240, \"z\": 10, \"width\": 620, \"height\": 230}}], \"singleVisual\": {\"visualType\": \"clusteredColumnChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Productivity.Department\"}], \"Y\": [{\"queryRef\": \"Productivity.HoursBeforeAI\"}, {\"queryRef\": \"Productivity.HoursAfterAI\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"q\", \"Entity\": \"Productivity\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"q\"}}, \"Property\": \"Department\"}, \"Name\": \"Productivity.Department\", \"NativeReferenceName\": \"Department\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"q\"}}, \"Property\": \"HoursBeforeAI\"}, \"Name\": \"Productivity.HoursBeforeAI\", \"NativeReferenceName\": \"HoursBeforeAI\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"q\"}}, \"Property\": \"HoursAfterAI\"}, \"Name\": \"Productivity.HoursAfterAI\", \"NativeReferenceName\": \"HoursAfterAI\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Weekly Hours per Employee \\u2014 Before vs After AI'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"13D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E3E3EC'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"8D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 652,
+          "y": 240,
+          "z": 11,
+          "width": 608,
+          "height": 230,
+          "config": "{\"name\": \"chart_saved_by_dept\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 652, \"y\": 240, \"z\": 11, \"width\": 608, \"height\": 230}}], \"singleVisual\": {\"visualType\": \"barChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Productivity.Department\"}], \"Y\": [{\"queryRef\": \"Productivity.Weekly Hours Saved\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"q\", \"Entity\": \"Productivity\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"q\"}}, \"Property\": \"Department\"}, \"Name\": \"Productivity.Department\", \"NativeReferenceName\": \"Department\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"q\"}}, \"Property\": \"Weekly Hours Saved\"}, \"Name\": \"Productivity.Weekly Hours Saved\", \"NativeReferenceName\": \"Weekly Hours Saved\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Weekly Hours Saved by Department'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"13D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E3E3EC'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"8D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 482,
+          "z": 12,
+          "width": 620,
+          "height": 218,
+          "config": "{\"name\": \"chart_trend\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 482, \"z\": 12, \"width\": 620, \"height\": 218}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Adoption Trend.Month\"}], \"Y\": [{\"queryRef\": \"Adoption Trend.Cumulative Hours Saved\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"q\", \"Entity\": \"Adoption Trend\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"q\"}}, \"Property\": \"Month\"}, \"Name\": \"Adoption Trend.Month\", \"NativeReferenceName\": \"Month\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"q\"}}, \"Property\": \"Cumulative Hours Saved\"}, \"Name\": \"Adoption Trend.Cumulative Hours Saved\", \"NativeReferenceName\": \"Cumulative Hours Saved\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Cumulative Hours Saved Since Rollout'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"13D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E3E3EC'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"8D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 652,
+          "y": 482,
+          "z": 13,
+          "width": 608,
+          "height": 218,
+          "config": "{\"name\": \"chart_adoption\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 652, \"y\": 482, \"z\": 13, \"width\": 608, \"height\": 218}}], \"singleVisual\": {\"visualType\": \"columnChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Productivity.Department\"}], \"Y\": [{\"queryRef\": \"Productivity.AdoptionRate\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"q\", \"Entity\": \"Productivity\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"q\"}}, \"Property\": \"Department\"}, \"Name\": \"Productivity.Department\", \"NativeReferenceName\": \"Department\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"q\"}}, \"Property\": \"AdoptionRate\"}, \"Name\": \"Productivity.AdoptionRate\", \"NativeReferenceName\": \"AdoptionRate\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Gen AI Adoption Rate by Department'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"13D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E3E3EC'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"8D\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ],
+      "config": "{\"objects\": {\"background\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#F2F2F7'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}], \"outspace\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#F2F2F7'\"}}}}}}}]}}",
+      "displayOption": 1,
+      "width": 1280,
+      "height": 720
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "name": "GenAI Productivity",
+  "compatibilityLevel": 1567,
+  "model": {
+    "culture": "en-US",
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "sourceQueryCulture": "en-US",
+    "tables": [
+      {
+        "name": "Productivity",
+        "lineageTag": "a1b2c3d4-0001-0001-0001-000000000001",
+        "columns": [
+          {
+            "name": "Department",
+            "dataType": "string",
+            "sourceColumn": "Department",
+            "summarizeBy": "none",
+            "lineageTag": "a1b2c3d4-0002-0001-0001-000000000001"
+          },
+          {
+            "name": "Task",
+            "dataType": "string",
+            "sourceColumn": "Task",
+            "summarizeBy": "none",
+            "lineageTag": "a1b2c3d4-0003-0001-0001-000000000001"
+          },
+          {
+            "name": "Employees",
+            "dataType": "int64",
+            "sourceColumn": "Employees",
+            "summarizeBy": "sum",
+            "formatString": "#,0",
+            "lineageTag": "a1b2c3d4-0004-0001-0001-000000000001"
+          },
+          {
+            "name": "HoursBeforeAI",
+            "dataType": "double",
+            "sourceColumn": "HoursBeforeAI",
+            "summarizeBy": "sum",
+            "lineageTag": "a1b2c3d4-0005-0001-0001-000000000001"
+          },
+          {
+            "name": "HoursAfterAI",
+            "dataType": "double",
+            "sourceColumn": "HoursAfterAI",
+            "summarizeBy": "sum",
+            "lineageTag": "a1b2c3d4-0006-0001-0001-000000000001"
+          },
+          {
+            "name": "HourlyCost",
+            "dataType": "double",
+            "sourceColumn": "HourlyCost",
+            "summarizeBy": "none",
+            "formatString": "\\$#,0",
+            "lineageTag": "a1b2c3d4-0007-0001-0001-000000000001"
+          },
+          {
+            "name": "AdoptionRate",
+            "dataType": "double",
+            "sourceColumn": "AdoptionRate",
+            "summarizeBy": "average",
+            "formatString": "0.0%;-0.0%;0.0%",
+            "lineageTag": "a1b2c3d4-0008-0001-0001-000000000001"
+          },
+          {
+            "name": "HoursSavedPerEmployee",
+            "dataType": "double",
+            "type": "calculated",
+            "isDataTypeInferred": true,
+            "summarizeBy": "sum",
+            "expression": "Productivity[HoursBeforeAI] - Productivity[HoursAfterAI]",
+            "lineageTag": "a1b2c3d4-0009-0001-0001-000000000001"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Employees Using AI",
+            "expression": "SUM(Productivity[Employees])",
+            "formatString": "#,0",
+            "lineageTag": "a1b2c3d4-0101-0001-0001-000000000001"
+          },
+          {
+            "name": "Weekly Hours Saved",
+            "expression": "SUMX(Productivity, (Productivity[HoursBeforeAI] - Productivity[HoursAfterAI]) * Productivity[Employees])",
+            "formatString": "#,0",
+            "lineageTag": "a1b2c3d4-0102-0001-0001-000000000001"
+          },
+          {
+            "name": "Annual Hours Saved",
+            "expression": "[Weekly Hours Saved] * 48",
+            "formatString": "#,0",
+            "lineageTag": "a1b2c3d4-0103-0001-0001-000000000001"
+          },
+          {
+            "name": "Time Saved %",
+            "expression": "DIVIDE( SUMX(Productivity, (Productivity[HoursBeforeAI] - Productivity[HoursAfterAI]) * Productivity[Employees]), SUMX(Productivity, Productivity[HoursBeforeAI] * Productivity[Employees]) )",
+            "formatString": "0.0%;-0.0%;0.0%",
+            "lineageTag": "a1b2c3d4-0104-0001-0001-000000000001"
+          },
+          {
+            "name": "Annual Cost Savings",
+            "expression": "SUMX(Productivity, (Productivity[HoursBeforeAI] - Productivity[HoursAfterAI]) * Productivity[Employees] * Productivity[HourlyCost]) * 48",
+            "formatString": "\\$#,0",
+            "lineageTag": "a1b2c3d4-0105-0001-0001-000000000001"
+          },
+          {
+            "name": "Avg Adoption Rate",
+            "expression": "AVERAGEX(Productivity, Productivity[AdoptionRate])",
+            "formatString": "0.0%;-0.0%;0.0%",
+            "lineageTag": "a1b2c3d4-0106-0001-0001-000000000001"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Productivity",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Rows = {",
+                "        {\"Engineering\", \"Code generation & review\", 120, 18, 11, 95, 0.86},",
+                "        {\"Customer Support\", \"Ticket drafting & summaries\", 90, 22, 13, 45, 0.78},",
+                "        {\"Marketing\", \"Content & copywriting\", 60, 20, 12, 60, 0.81},",
+                "        {\"Sales\", \"Email & proposal drafting\", 75, 16, 10, 70, 0.69},",
+                "        {\"Legal\", \"Contract review & summaries\", 25, 24, 17, 130, 0.52},",
+                "        {\"Human Resources\", \"Policy & job description drafting\", 30, 14, 9, 55, 0.60},",
+                "        {\"Finance\", \"Reporting & reconciliation\", 40, 19, 13, 80, 0.57},",
+                "        {\"Product\", \"PRD & research synthesis\", 35, 17, 10, 90, 0.74}",
+                "    },",
+                "    Source = #table(",
+                "        type table [Department=text, Task=text, Employees=Int64.Type, HoursBeforeAI=number, HoursAfterAI=number, HourlyCost=number, AdoptionRate=number],",
+                "        Rows",
+                "    )",
+                "in",
+                "    Source"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Adoption Trend",
+        "lineageTag": "a1b2c3d4-0001-0001-0001-000000000002",
+        "columns": [
+          {
+            "name": "Month",
+            "dataType": "dateTime",
+            "sourceColumn": "Month",
+            "summarizeBy": "none",
+            "formatString": "mmm yyyy",
+            "lineageTag": "a1b2c3d4-0002-0001-0001-000000000002"
+          },
+          {
+            "name": "Active Users",
+            "dataType": "int64",
+            "sourceColumn": "Active Users",
+            "summarizeBy": "sum",
+            "formatString": "#,0",
+            "lineageTag": "a1b2c3d4-0003-0001-0001-000000000002"
+          },
+          {
+            "name": "Weekly Hours Saved",
+            "dataType": "double",
+            "sourceColumn": "Weekly Hours Saved",
+            "summarizeBy": "sum",
+            "formatString": "#,0",
+            "lineageTag": "a1b2c3d4-0004-0001-0001-000000000002"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Cumulative Hours Saved",
+            "expression": "CALCULATE( SUM('Adoption Trend'[Weekly Hours Saved]), FILTER( ALL('Adoption Trend'), 'Adoption Trend'[Month] <= MAX('Adoption Trend'[Month]) ) )",
+            "formatString": "#,0",
+            "lineageTag": "a1b2c3d4-0104-0001-0001-000000000002"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Adoption Trend",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Rows = {",
+                "        {#date(2026, 1, 1), 140, 780},",
+                "        {#date(2026, 2, 1), 235, 1290},",
+                "        {#date(2026, 3, 1), 318, 1760},",
+                "        {#date(2026, 4, 1), 402, 2240},",
+                "        {#date(2026, 5, 1), 455, 2610},",
+                "        {#date(2026, 6, 1), 475, 2820}",
+                "    },",
+                "    Source = #table(",
+                "        type table [Month=date, #\"Active Users\"=Int64.Type, #\"Weekly Hours Saved\"=number],",
+                "        Rows",
+                "    )",
+                "in",
+                "    Source"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "annotations": [
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"Productivity\",\"Adoption Trend\"]"
+      }
+    ]
+  }
+}

@@ -1,0 +1,757 @@
+{
+  "config": "{\"version\": \"5.43\", \"themeCollection\": {\"baseTheme\": {\"name\": \"CY24SU06\", \"version\": \"5.43\", \"type\": 2}, \"customTheme\": {\"name\": \"BMOTheme.json\", \"version\": \"5.43\", \"type\": 1}}, \"activeSectionIndex\": 0, \"linguisticSchemaSyncVersion\": 2, \"settings\": {\"useNewFilterPaneExperience\": true, \"allowChangeFilterTypes\": true, \"useStylableVisualContainerHeader\": true}}",
+  "layoutOptimization": 0,
+  "resourcePackages": [
+    {
+      "resourcePackage": {
+        "disabled": false,
+        "name": "SharedResources",
+        "type": 2,
+        "items": [
+          {
+            "name": "CY24SU06",
+            "path": "BaseThemes/CY24SU06.json",
+            "type": 202
+          }
+        ]
+      }
+    },
+    {
+      "resourcePackage": {
+        "disabled": false,
+        "name": "RegisteredResources",
+        "type": 1,
+        "items": [
+          {
+            "name": "BMOTheme.json",
+            "path": "BMOTheme.json",
+            "type": 202
+          }
+        ]
+      }
+    }
+  ],
+  "sections": [
+    {
+      "config": "{}",
+      "displayName": "Executive Summary",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.0,
+      "width": 1280.0,
+      "name": "s0",
+      "ordinal": 0,
+      "visualContainers": [
+        {
+          "config": "{\"name\": \"893e32a2bb71480a91e9\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 8, \"width\": 640, \"height\": 52, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Commercial Banking \\u00b7 GenAI Effectiveness \\u2014 Executive Summary\", \"textStyle\": {\"fontSize\": \"15pt\", \"color\": \"#005587\", \"fontWeight\": \"bold\"}}]}, {\"textRuns\": [{\"value\": \"Adoption \\u00b7 usage \\u00b7 impact of GitHub & M365 Copilot \\u00b7 Jan\\u2013Jun 2026 \\u00b7 mock data\", \"textStyle\": {\"fontSize\": \"9pt\", \"color\": \"#5A6B7A\"}}]}]}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 16,
+          "y": 8,
+          "z": 0,
+          "width": 640,
+          "height": 52
+        },
+        {
+          "config": "{\"name\": \"e6fabd186cc74ddcb019\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 960, \"y\": 10, \"width\": 148, \"height\": 46, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"Dim_Team_POD.POD\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Team_POD\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"POD\"}, \"Name\": \"Dim_Team_POD.POD\", \"NativeReferenceName\": \"POD\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Team / POD'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"Literal\": {\"Value\": \"'#5A6B7A'\"}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9D\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 960,
+          "y": 10,
+          "z": 1,
+          "width": 148,
+          "height": 46
+        },
+        {
+          "config": "{\"name\": \"d811f5bf3dba41c8b5a1\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1116, \"y\": 10, \"width\": 148, \"height\": 46, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"Dim_Date.Month\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Date\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Month\"}, \"Name\": \"Dim_Date.Month\", \"NativeReferenceName\": \"Month\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Month'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"Literal\": {\"Value\": \"'#5A6B7A'\"}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9D\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 1116,
+          "y": 10,
+          "z": 2,
+          "width": 148,
+          "height": 46
+        },
+        {
+          "config": "{\"name\": \"679f2268a612465b9cfc\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16.0, \"y\": 68, \"width\": 198, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_Adoption.Active Users\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_Adoption\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Active Users\"}, \"Name\": \"Fact_Adoption.Active Users\", \"NativeReferenceName\": \"Active Users\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Active Users (latest wk)'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 16.0,
+          "y": 68,
+          "z": 3,
+          "width": 198,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"7f61f85975004ad4b80f\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 226.0, \"y\": 68, \"width\": 198, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_Adoption.PODs Adoption %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_Adoption\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"PODs Adoption %\"}, \"Name\": \"Fact_Adoption.PODs Adoption %\", \"NativeReferenceName\": \"PODs Adoption %\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'PODs on GenAI'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 226.0,
+          "y": 68,
+          "z": 4,
+          "width": 198,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"16bebd690ed64aee8c93\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 436.0, \"y\": 68, \"width\": 198, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_Copilot_Usage.Acceptance Rate\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_Copilot_Usage\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Acceptance Rate\"}, \"Name\": \"Fact_Copilot_Usage.Acceptance Rate\", \"NativeReferenceName\": \"Acceptance Rate\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Suggestion Acceptance'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 436.0,
+          "y": 68,
+          "z": 5,
+          "width": 198,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"0dc1cc94ee2f4986bca8\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 646.0, \"y\": 68, \"width\": 198, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_GenAI_Artifacts.AI-Generated Output %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_GenAI_Artifacts\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"AI-Generated Output %\"}, \"Name\": \"Fact_GenAI_Artifacts.AI-Generated Output %\", \"NativeReferenceName\": \"AI-Generated Output %\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'AI-Generated Output'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 646.0,
+          "y": 68,
+          "z": 6,
+          "width": 198,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"912d4cf2b39f4efcaca0\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 856.0, \"y\": 68, \"width\": 198, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_GenAI_Runtime.Cost per Accepted Output\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_GenAI_Runtime\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Cost per Accepted Output\"}, \"Name\": \"Fact_GenAI_Runtime.Cost per Accepted Output\", \"NativeReferenceName\": \"Cost per Accepted Output\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Cost / Accepted Output'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 856.0,
+          "y": 68,
+          "z": 7,
+          "width": 198,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"fda0603089be4e5aaa2e\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1066.0, \"y\": 68, \"width\": 198, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_Delivery_Uplift.Velocity Uplift %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_Delivery_Uplift\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Velocity Uplift %\"}, \"Name\": \"Fact_Delivery_Uplift.Velocity Uplift %\", \"NativeReferenceName\": \"Velocity Uplift %\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Velocity Uplift'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 1066.0,
+          "y": 68,
+          "z": 8,
+          "width": 198,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"4afdc7deea0046c39942\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 176, \"width\": 618, \"height\": 528, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Dim_Date.WeekStart\"}], \"Series\": [{\"queryRef\": \"Dim_Persona.Persona\"}], \"Y\": [{\"queryRef\": \"Fact_Adoption.Persona Adoption %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Date\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"Dim_Persona\", \"Type\": 0}, {\"Name\": \"t3\", \"Entity\": \"Fact_Adoption\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"WeekStart\"}, \"Name\": \"Dim_Date.WeekStart\", \"NativeReferenceName\": \"WeekStart\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Persona\"}, \"Name\": \"Dim_Persona.Persona\", \"NativeReferenceName\": \"Persona\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t3\"}}, \"Property\": \"Persona Adoption %\"}, \"Name\": \"Fact_Adoption.Persona Adoption %\", \"NativeReferenceName\": \"Persona Adoption %\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"WeekStart\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'GenAI Adoption by Persona (active \\u00f7 licensed, weekly)'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 16,
+          "y": 176,
+          "z": 9,
+          "width": 618,
+          "height": 528
+        },
+        {
+          "config": "{\"name\": \"a3a004ee61e74a529ad5\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 646, \"y\": 176, \"width\": 618, \"height\": 528, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"areaChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Dim_Date.WeekStart\"}], \"Y\": [{\"queryRef\": \"Fact_GenAI_Artifacts.AI Artifacts Accepted\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Date\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"Fact_GenAI_Artifacts\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"WeekStart\"}, \"Name\": \"Dim_Date.WeekStart\", \"NativeReferenceName\": \"WeekStart\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"AI Artifacts Accepted\"}, \"Name\": \"Fact_GenAI_Artifacts.AI Artifacts Accepted\", \"NativeReferenceName\": \"AI Artifacts Accepted\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"WeekStart\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'AI Artifacts Accepted per Week'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 646,
+          "y": 176,
+          "z": 10,
+          "width": 618,
+          "height": 528
+        }
+      ]
+    },
+    {
+      "config": "{}",
+      "displayName": "PM · GenAI Value",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.0,
+      "width": 1280.0,
+      "name": "s1",
+      "ordinal": 1,
+      "visualContainers": [
+        {
+          "config": "{\"name\": \"1ee5d3eaf2e6491ba1c8\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 8, \"width\": 640, \"height\": 52, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"GenAI Value \\u2014 PM\", \"textStyle\": {\"fontSize\": \"15pt\", \"color\": \"#005587\", \"fontWeight\": \"bold\"}}]}, {\"textRuns\": [{\"value\": \"Is GenAI adopted and driving measurable value?\", \"textStyle\": {\"fontSize\": \"9pt\", \"color\": \"#5A6B7A\"}}]}]}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 16,
+          "y": 8,
+          "z": 0,
+          "width": 640,
+          "height": 52
+        },
+        {
+          "config": "{\"name\": \"d1eb3dd8ade14362be3f\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 804, \"y\": 10, \"width\": 148, \"height\": 46, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"Dim_Team_POD.POD\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Team_POD\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"POD\"}, \"Name\": \"Dim_Team_POD.POD\", \"NativeReferenceName\": \"POD\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Team / POD'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"Literal\": {\"Value\": \"'#5A6B7A'\"}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9D\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 804,
+          "y": 10,
+          "z": 1,
+          "width": 148,
+          "height": 46
+        },
+        {
+          "config": "{\"name\": \"1ee24d3c1c5d4781bab8\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 960, \"y\": 10, \"width\": 148, \"height\": 46, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"Dim_Team_POD.Manager\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Team_POD\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Manager\"}, \"Name\": \"Dim_Team_POD.Manager\", \"NativeReferenceName\": \"Manager\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Manager'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"Literal\": {\"Value\": \"'#5A6B7A'\"}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9D\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 960,
+          "y": 10,
+          "z": 2,
+          "width": 148,
+          "height": 46
+        },
+        {
+          "config": "{\"name\": \"0ec3798a224f48a193e6\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1116, \"y\": 10, \"width\": 148, \"height\": 46, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"Dim_Date.Month\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Date\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Month\"}, \"Name\": \"Dim_Date.Month\", \"NativeReferenceName\": \"Month\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Month'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"Literal\": {\"Value\": \"'#5A6B7A'\"}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9D\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 1116,
+          "y": 10,
+          "z": 3,
+          "width": 148,
+          "height": 46
+        },
+        {
+          "config": "{\"name\": \"f225bfd404d14a2281b1\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16.0, \"y\": 68, \"width\": 240, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_Copilot_Usage.Agent Interactions\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_Copilot_Usage\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Agent Interactions\"}, \"Name\": \"Fact_Copilot_Usage.Agent Interactions\", \"NativeReferenceName\": \"Agent Interactions\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Agent Interactions'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 16.0,
+          "y": 68,
+          "z": 4,
+          "width": 240,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"f5905be3076846c287e7\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 268.0, \"y\": 68, \"width\": 240, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_GenAI_Artifacts.AI-Generated Output %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_GenAI_Artifacts\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"AI-Generated Output %\"}, \"Name\": \"Fact_GenAI_Artifacts.AI-Generated Output %\", \"NativeReferenceName\": \"AI-Generated Output %\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'AI-Generated Output'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 268.0,
+          "y": 68,
+          "z": 5,
+          "width": 240,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"7815433786454520bce8\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 520.0, \"y\": 68, \"width\": 240, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_Copilot_Usage.Acceptance Rate\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_Copilot_Usage\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Acceptance Rate\"}, \"Name\": \"Fact_Copilot_Usage.Acceptance Rate\", \"NativeReferenceName\": \"Acceptance Rate\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Acceptance Rate'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 520.0,
+          "y": 68,
+          "z": 6,
+          "width": 240,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"647582799c5648449b62\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 772.0, \"y\": 68, \"width\": 240, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_Adoption.Agent Adoption Rate\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_Adoption\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Agent Adoption Rate\"}, \"Name\": \"Fact_Adoption.Agent Adoption Rate\", \"NativeReferenceName\": \"Agent Adoption Rate\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Agent Adoption'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 772.0,
+          "y": 68,
+          "z": 7,
+          "width": 240,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"86f9ee20da0f4cd9b589\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1024.0, \"y\": 68, \"width\": 240, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_GenAI_Runtime.Cost per Accepted Output\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_GenAI_Runtime\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Cost per Accepted Output\"}, \"Name\": \"Fact_GenAI_Runtime.Cost per Accepted Output\", \"NativeReferenceName\": \"Cost per Accepted Output\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Cost / Accepted Output'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 1024.0,
+          "y": 68,
+          "z": 8,
+          "width": 240,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"9ba7a63538d44c1f9ccc\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 176, \"width\": 408, \"height\": 258, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"areaChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Dim_Date.Date\"}], \"Y\": [{\"queryRef\": \"Fact_Copilot_Usage.Agent Interactions\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Date\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"Fact_Copilot_Usage\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Date\"}, \"Name\": \"Dim_Date.Date\", \"NativeReferenceName\": \"Date\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Agent Interactions\"}, \"Name\": \"Fact_Copilot_Usage.Agent Interactions\", \"NativeReferenceName\": \"Agent Interactions\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Date\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Agent Interactions per Day'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 16,
+          "y": 176,
+          "z": 9,
+          "width": 408,
+          "height": 258
+        },
+        {
+          "config": "{\"name\": \"8bf6ef2ab97f47f998d3\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 436, \"y\": 176, \"width\": 408, \"height\": 258, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Dim_Team_POD.POD\"}], \"Y\": [{\"queryRef\": \"Fact_Adoption.Persona Adoption %\"}, {\"queryRef\": \"Fact_Adoption.Seat Utilization %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Team_POD\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"Fact_Adoption\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"POD\"}, \"Name\": \"Dim_Team_POD.POD\", \"NativeReferenceName\": \"POD\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Persona Adoption %\"}, \"Name\": \"Fact_Adoption.Persona Adoption %\", \"NativeReferenceName\": \"Persona Adoption %\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Seat Utilization %\"}, \"Name\": \"Fact_Adoption.Seat Utilization %\", \"NativeReferenceName\": \"Seat Utilization %\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"POD\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Adoption & Seat Utilization by POD'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 436,
+          "y": 176,
+          "z": 10,
+          "width": 408,
+          "height": 258
+        },
+        {
+          "config": "{\"name\": \"259ca4428a6543988323\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 856, \"y\": 176, \"width\": 408, \"height\": 258, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Dim_Date.WeekStart\"}], \"Y\": [{\"queryRef\": \"Fact_Copilot_Usage.Acceptance Rate\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Date\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"Fact_Copilot_Usage\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"WeekStart\"}, \"Name\": \"Dim_Date.WeekStart\", \"NativeReferenceName\": \"WeekStart\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Acceptance Rate\"}, \"Name\": \"Fact_Copilot_Usage.Acceptance Rate\", \"NativeReferenceName\": \"Acceptance Rate\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"WeekStart\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Acceptance Rate by Week'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 856,
+          "y": 176,
+          "z": 11,
+          "width": 408,
+          "height": 258
+        },
+        {
+          "config": "{\"name\": \"db9ad255f241494a914d\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 446, \"width\": 618, \"height\": 258, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"stackedColumnChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Dim_Date.Sprint\"}], \"Y\": [{\"queryRef\": \"Fact_GenAI_Artifacts.AI Artifacts Generated\"}, {\"queryRef\": \"Fact_GenAI_Artifacts.Manual Artifacts\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Date\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"Fact_GenAI_Artifacts\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Sprint\"}, \"Name\": \"Dim_Date.Sprint\", \"NativeReferenceName\": \"Sprint\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"AI Artifacts Generated\"}, \"Name\": \"Fact_GenAI_Artifacts.AI Artifacts Generated\", \"NativeReferenceName\": \"AI Artifacts Generated\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Manual Artifacts\"}, \"Name\": \"Fact_GenAI_Artifacts.Manual Artifacts\", \"NativeReferenceName\": \"Manual Artifacts\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Sprint\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'AI vs Manual Output by Sprint'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 16,
+          "y": 446,
+          "z": 12,
+          "width": 618,
+          "height": 258
+        },
+        {
+          "config": "{\"name\": \"48f2add1504f4612851c\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 646, \"y\": 446, \"width\": 618, \"height\": 258, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"lineStackedColumnComboChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Dim_Date.Sprint\"}], \"Y\": [{\"queryRef\": \"Fact_Delivery_Uplift.Completed Points\"}], \"Y2\": [{\"queryRef\": \"Fact_GenAI_Runtime.Cost per Accepted Output\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Date\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"Fact_Delivery_Uplift\", \"Type\": 0}, {\"Name\": \"t3\", \"Entity\": \"Fact_GenAI_Runtime\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Sprint\"}, \"Name\": \"Dim_Date.Sprint\", \"NativeReferenceName\": \"Sprint\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Completed Points\"}, \"Name\": \"Fact_Delivery_Uplift.Completed Points\", \"NativeReferenceName\": \"Completed Points\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t3\"}}, \"Property\": \"Cost per Accepted Output\"}, \"Name\": \"Fact_GenAI_Runtime.Cost per Accepted Output\", \"NativeReferenceName\": \"Cost per Accepted Output\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Sprint\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Velocity (pts) & Cost per Accepted Output by Sprint'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 646,
+          "y": 446,
+          "z": 13,
+          "width": 618,
+          "height": 258
+        }
+      ]
+    },
+    {
+      "config": "{}",
+      "displayName": "BA · AI Authoring",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.0,
+      "width": 1280.0,
+      "name": "s2",
+      "ordinal": 2,
+      "visualContainers": [
+        {
+          "config": "{\"name\": \"ed6796c3aeec41fdb412\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 8, \"width\": 640, \"height\": 52, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"AI Authoring \\u2014 BA\", \"textStyle\": {\"fontSize\": \"15pt\", \"color\": \"#005587\", \"fontWeight\": \"bold\"}}]}, {\"textRuns\": [{\"value\": \"How much requirement content is AI-generated & accepted?\", \"textStyle\": {\"fontSize\": \"9pt\", \"color\": \"#5A6B7A\"}}]}]}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 16,
+          "y": 8,
+          "z": 0,
+          "width": 640,
+          "height": 52
+        },
+        {
+          "config": "{\"name\": \"5587f6850b0540339419\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 960, \"y\": 10, \"width\": 148, \"height\": 46, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"Dim_Team_POD.POD\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Team_POD\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"POD\"}, \"Name\": \"Dim_Team_POD.POD\", \"NativeReferenceName\": \"POD\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Team / POD'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"Literal\": {\"Value\": \"'#5A6B7A'\"}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9D\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 960,
+          "y": 10,
+          "z": 1,
+          "width": 148,
+          "height": 46
+        },
+        {
+          "config": "{\"name\": \"16d76f80b0f34850921a\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1116, \"y\": 10, \"width\": 148, \"height\": 46, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"Dim_Date.Month\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Date\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Month\"}, \"Name\": \"Dim_Date.Month\", \"NativeReferenceName\": \"Month\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Month'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"Literal\": {\"Value\": \"'#5A6B7A'\"}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9D\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 1116,
+          "y": 10,
+          "z": 2,
+          "width": 148,
+          "height": 46
+        },
+        {
+          "config": "{\"name\": \"4f93dd05e8104b8ab8bf\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16.0, \"y\": 68, \"width\": 303, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_GenAI_Artifacts.AI Tickets & Epics\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_GenAI_Artifacts\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"AI Tickets & Epics\"}, \"Name\": \"Fact_GenAI_Artifacts.AI Tickets & Epics\", \"NativeReferenceName\": \"AI Tickets & Epics\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'AI Tickets + Epics'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 16.0,
+          "y": 68,
+          "z": 3,
+          "width": 303,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"5327e6c7e0fc4614ae52\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 331.0, \"y\": 68, \"width\": 303, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_GenAI_Artifacts.AI Output Acceptance\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_GenAI_Artifacts\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"AI Output Acceptance\"}, \"Name\": \"Fact_GenAI_Artifacts.AI Output Acceptance\", \"NativeReferenceName\": \"AI Output Acceptance\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Acceptance of AI Output'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 331.0,
+          "y": 68,
+          "z": 4,
+          "width": 303,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"c0f693dfe7b6421da336\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 646.0, \"y\": 68, \"width\": 303, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_GenAI_Artifacts.AI-Generated Output %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_GenAI_Artifacts\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"AI-Generated Output %\"}, \"Name\": \"Fact_GenAI_Artifacts.AI-Generated Output %\", \"NativeReferenceName\": \"AI-Generated Output %\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'AI-Generated Output'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 646.0,
+          "y": 68,
+          "z": 5,
+          "width": 303,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"8352acb81c6346789093\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 961.0, \"y\": 68, \"width\": 303, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_GenAI_Artifacts.AI Rework Rate\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_GenAI_Artifacts\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"AI Rework Rate\"}, \"Name\": \"Fact_GenAI_Artifacts.AI Rework Rate\", \"NativeReferenceName\": \"AI Rework Rate\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'AI Story Rework'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 961.0,
+          "y": 68,
+          "z": 6,
+          "width": 303,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"5ba8bceb20904d7ca944\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 176, \"width\": 618, \"height\": 258, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Dim_Date.WeekStart\"}], \"Y\": [{\"queryRef\": \"Fact_GenAI_Artifacts.AI Jira Epics\"}, {\"queryRef\": \"Fact_GenAI_Artifacts.AI Jira Tickets\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Date\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"Fact_GenAI_Artifacts\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"WeekStart\"}, \"Name\": \"Dim_Date.WeekStart\", \"NativeReferenceName\": \"WeekStart\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"AI Jira Epics\"}, \"Name\": \"Fact_GenAI_Artifacts.AI Jira Epics\", \"NativeReferenceName\": \"AI Jira Epics\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"AI Jira Tickets\"}, \"Name\": \"Fact_GenAI_Artifacts.AI Jira Tickets\", \"NativeReferenceName\": \"AI Jira Tickets\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"WeekStart\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'AI-Generated Jira Items per Week \\u2014 epics vs tickets'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 16,
+          "y": 176,
+          "z": 7,
+          "width": 618,
+          "height": 258
+        },
+        {
+          "config": "{\"name\": \"9897260384dc49ca87e9\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 646, \"y\": 176, \"width\": 618, \"height\": 258, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"stackedColumnChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Dim_Date.Sprint\"}], \"Y\": [{\"queryRef\": \"Fact_GenAI_Artifacts.AI Artifacts Generated\"}, {\"queryRef\": \"Fact_GenAI_Artifacts.Manual Artifacts\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Date\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"Fact_GenAI_Artifacts\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Sprint\"}, \"Name\": \"Dim_Date.Sprint\", \"NativeReferenceName\": \"Sprint\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"AI Artifacts Generated\"}, \"Name\": \"Fact_GenAI_Artifacts.AI Artifacts Generated\", \"NativeReferenceName\": \"AI Artifacts Generated\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Manual Artifacts\"}, \"Name\": \"Fact_GenAI_Artifacts.Manual Artifacts\", \"NativeReferenceName\": \"Manual Artifacts\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Sprint\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'AI vs Manual Authoring by Sprint'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 646,
+          "y": 176,
+          "z": 8,
+          "width": 618,
+          "height": 258
+        },
+        {
+          "config": "{\"name\": \"e60507145ba5433994dd\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 446, \"width\": 1248, \"height\": 258, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Dim_Date.WeekStart\"}], \"Y\": [{\"queryRef\": \"Fact_GenAI_Artifacts.AI Output Acceptance\"}, {\"queryRef\": \"Fact_GenAI_Artifacts.AI Rework Rate\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Date\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"Fact_GenAI_Artifacts\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"WeekStart\"}, \"Name\": \"Dim_Date.WeekStart\", \"NativeReferenceName\": \"WeekStart\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"AI Output Acceptance\"}, \"Name\": \"Fact_GenAI_Artifacts.AI Output Acceptance\", \"NativeReferenceName\": \"AI Output Acceptance\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"AI Rework Rate\"}, \"Name\": \"Fact_GenAI_Artifacts.AI Rework Rate\", \"NativeReferenceName\": \"AI Rework Rate\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"WeekStart\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Acceptance vs Rework of AI Output by Week'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 16,
+          "y": 446,
+          "z": 9,
+          "width": 1248,
+          "height": 258
+        }
+      ]
+    },
+    {
+      "config": "{}",
+      "displayName": "Dev · Copilot Effectiveness",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.0,
+      "width": 1280.0,
+      "name": "s3",
+      "ordinal": 3,
+      "visualContainers": [
+        {
+          "config": "{\"name\": \"ce735cf8414b444eae6e\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 8, \"width\": 640, \"height\": 52, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Copilot Effectiveness \\u2014 Developer\", \"textStyle\": {\"fontSize\": \"15pt\", \"color\": \"#005587\", \"fontWeight\": \"bold\"}}]}, {\"textRuns\": [{\"value\": \"Are code suggestions accepted and retained?\", \"textStyle\": {\"fontSize\": \"9pt\", \"color\": \"#5A6B7A\"}}]}]}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 16,
+          "y": 8,
+          "z": 0,
+          "width": 640,
+          "height": 52
+        },
+        {
+          "config": "{\"name\": \"b3fee26c556f4970a76e\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 804, \"y\": 10, \"width\": 148, \"height\": 46, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"Dim_Model.Model\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Model\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Model\"}, \"Name\": \"Dim_Model.Model\", \"NativeReferenceName\": \"Model\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Model'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"Literal\": {\"Value\": \"'#5A6B7A'\"}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9D\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 804,
+          "y": 10,
+          "z": 1,
+          "width": 148,
+          "height": 46
+        },
+        {
+          "config": "{\"name\": \"7f6ce6a7a1ec4bc6846a\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 960, \"y\": 10, \"width\": 148, \"height\": 46, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"Dim_Tool_Feature.Mode\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Tool_Feature\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Mode\"}, \"Name\": \"Dim_Tool_Feature.Mode\", \"NativeReferenceName\": \"Mode\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Feature Mode'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"Literal\": {\"Value\": \"'#5A6B7A'\"}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9D\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 960,
+          "y": 10,
+          "z": 2,
+          "width": 148,
+          "height": 46
+        },
+        {
+          "config": "{\"name\": \"718111f02e8648e7808a\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1116, \"y\": 10, \"width\": 148, \"height\": 46, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"Dim_Date.Month\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Date\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Month\"}, \"Name\": \"Dim_Date.Month\", \"NativeReferenceName\": \"Month\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Month'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"Literal\": {\"Value\": \"'#5A6B7A'\"}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9D\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 1116,
+          "y": 10,
+          "z": 3,
+          "width": 148,
+          "height": 46
+        },
+        {
+          "config": "{\"name\": \"8a41e80c3024407b98e1\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16.0, \"y\": 68, \"width\": 303, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_Copilot_Usage.Acceptance Rate\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_Copilot_Usage\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Acceptance Rate\"}, \"Name\": \"Fact_Copilot_Usage.Acceptance Rate\", \"NativeReferenceName\": \"Acceptance Rate\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Code Acceptance Rate'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 16.0,
+          "y": 68,
+          "z": 4,
+          "width": 303,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"2df45cf6be274a739ebe\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 331.0, \"y\": 68, \"width\": 303, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_Copilot_Usage.Suggestion Retention\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_Copilot_Usage\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Suggestion Retention\"}, \"Name\": \"Fact_Copilot_Usage.Suggestion Retention\", \"NativeReferenceName\": \"Suggestion Retention\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Suggestion Retention'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 331.0,
+          "y": 68,
+          "z": 5,
+          "width": 303,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"74473725038e4654bba4\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 646.0, \"y\": 68, \"width\": 303, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_Adoption.Agent Adoption Rate\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_Adoption\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Agent Adoption Rate\"}, \"Name\": \"Fact_Adoption.Agent Adoption Rate\", \"NativeReferenceName\": \"Agent Adoption Rate\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Agent Adoption'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 646.0,
+          "y": 68,
+          "z": 6,
+          "width": 303,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"c0bc6c39f71b4a809b12\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 961.0, \"y\": 68, \"width\": 303, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_Copilot_Usage.Chat Interactions\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_Copilot_Usage\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Chat Interactions\"}, \"Name\": \"Fact_Copilot_Usage.Chat Interactions\", \"NativeReferenceName\": \"Chat Interactions\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Chat Interactions'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 961.0,
+          "y": 68,
+          "z": 7,
+          "width": 303,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"4ecb55694d2c4dfb8263\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 176, \"width\": 303, \"height\": 258, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Dim_Date.WeekStart\"}], \"Y\": [{\"queryRef\": \"Fact_Copilot_Usage.Code Acceptance - Agent\"}, {\"queryRef\": \"Fact_Copilot_Usage.Code Acceptance - Chat\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Date\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"Fact_Copilot_Usage\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"WeekStart\"}, \"Name\": \"Dim_Date.WeekStart\", \"NativeReferenceName\": \"WeekStart\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Code Acceptance - Agent\"}, \"Name\": \"Fact_Copilot_Usage.Code Acceptance - Agent\", \"NativeReferenceName\": \"Code Acceptance - Agent\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Code Acceptance - Chat\"}, \"Name\": \"Fact_Copilot_Usage.Code Acceptance - Chat\", \"NativeReferenceName\": \"Code Acceptance - Chat\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"WeekStart\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Acceptance Rate by Week \\u2014 agent vs chat'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 16,
+          "y": 176,
+          "z": 8,
+          "width": 303,
+          "height": 258
+        },
+        {
+          "config": "{\"name\": \"c1598b325ae94c5aa385\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 331, \"y\": 176, \"width\": 303, \"height\": 258, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Fact_Copilot_Language.Language\"}], \"Y\": [{\"queryRef\": \"Fact_Copilot_Language.Acceptance by Language\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_Copilot_Language\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Language\"}, \"Name\": \"Fact_Copilot_Language.Language\", \"NativeReferenceName\": \"Language\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Acceptance by Language\"}, \"Name\": \"Fact_Copilot_Language.Acceptance by Language\", \"NativeReferenceName\": \"Acceptance by Language\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Language\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Acceptance by Language'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 331,
+          "y": 176,
+          "z": 9,
+          "width": 303,
+          "height": 258
+        },
+        {
+          "config": "{\"name\": \"88e70f4d1c3349908e4f\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 646, \"y\": 176, \"width\": 303, \"height\": 258, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Dim_Model.Model\"}], \"Y\": [{\"queryRef\": \"Fact_Copilot_Usage.Acceptance Rate\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Model\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"Fact_Copilot_Usage\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Model\"}, \"Name\": \"Dim_Model.Model\", \"NativeReferenceName\": \"Model\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Acceptance Rate\"}, \"Name\": \"Fact_Copilot_Usage.Acceptance Rate\", \"NativeReferenceName\": \"Acceptance Rate\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Model\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Acceptance by Model'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 646,
+          "y": 176,
+          "z": 10,
+          "width": 303,
+          "height": 258
+        },
+        {
+          "config": "{\"name\": \"b4dc5b352526465e84e1\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 961, \"y\": 176, \"width\": 303, \"height\": 258, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"donutChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Fact_Copilot_IDE.IDE\"}], \"Y\": [{\"queryRef\": \"Fact_Copilot_IDE.IDE Sessions\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_Copilot_IDE\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"IDE\"}, \"Name\": \"Fact_Copilot_IDE.IDE\", \"NativeReferenceName\": \"IDE\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"IDE Sessions\"}, \"Name\": \"Fact_Copilot_IDE.IDE Sessions\", \"NativeReferenceName\": \"IDE Sessions\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Usage by IDE (sessions)'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 961,
+          "y": 176,
+          "z": 11,
+          "width": 303,
+          "height": 258
+        },
+        {
+          "config": "{\"name\": \"d041013a250a49499145\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 446, \"width\": 408, \"height\": 258, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"clusteredColumnChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Dim_Tool_Feature.Mode\"}], \"Y\": [{\"queryRef\": \"Fact_Copilot_Usage.Suggestions\"}, {\"queryRef\": \"Fact_Copilot_Usage.Accepted Suggestions\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Tool_Feature\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"Fact_Copilot_Usage\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Mode\"}, \"Name\": \"Dim_Tool_Feature.Mode\", \"NativeReferenceName\": \"Mode\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Suggestions\"}, \"Name\": \"Fact_Copilot_Usage.Suggestions\", \"NativeReferenceName\": \"Suggestions\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Accepted Suggestions\"}, \"Name\": \"Fact_Copilot_Usage.Accepted Suggestions\", \"NativeReferenceName\": \"Accepted Suggestions\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Mode\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Suggested vs Accepted by Feature Mode'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 16,
+          "y": 446,
+          "z": 12,
+          "width": 408,
+          "height": 258
+        },
+        {
+          "config": "{\"name\": \"2fe0eaef6f144e478476\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 436, \"y\": 446, \"width\": 408, \"height\": 258, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Dim_Date.WeekStart\"}], \"Y\": [{\"queryRef\": \"Fact_Copilot_Usage.Lines Suggested\"}, {\"queryRef\": \"Fact_Copilot_Usage.Lines Added\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Date\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"Fact_Copilot_Usage\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"WeekStart\"}, \"Name\": \"Dim_Date.WeekStart\", \"NativeReferenceName\": \"WeekStart\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Lines Suggested\"}, \"Name\": \"Fact_Copilot_Usage.Lines Suggested\", \"NativeReferenceName\": \"Lines Suggested\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Lines Added\"}, \"Name\": \"Fact_Copilot_Usage.Lines Added\", \"NativeReferenceName\": \"Lines Added\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"WeekStart\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Lines Suggested vs Lines Added by Week'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 436,
+          "y": 446,
+          "z": 13,
+          "width": 408,
+          "height": 258
+        },
+        {
+          "config": "{\"name\": \"96dedcc8025e40839c2d\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 856, \"y\": 446, \"width\": 408, \"height\": 258, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Dim_Date.WeekStart\"}], \"Y\": [{\"queryRef\": \"Fact_GenAI_Artifacts.AI Feature Scaffolds\"}, {\"queryRef\": \"Fact_GenAI_Artifacts.AI Dependency Updates\"}, {\"queryRef\": \"Fact_GenAI_Artifacts.API Drift Issues\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Date\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"Fact_GenAI_Artifacts\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"WeekStart\"}, \"Name\": \"Dim_Date.WeekStart\", \"NativeReferenceName\": \"WeekStart\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"AI Feature Scaffolds\"}, \"Name\": \"Fact_GenAI_Artifacts.AI Feature Scaffolds\", \"NativeReferenceName\": \"AI Feature Scaffolds\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"AI Dependency Updates\"}, \"Name\": \"Fact_GenAI_Artifacts.AI Dependency Updates\", \"NativeReferenceName\": \"AI Dependency Updates\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"API Drift Issues\"}, \"Name\": \"Fact_GenAI_Artifacts.API Drift Issues\", \"NativeReferenceName\": \"API Drift Issues\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"WeekStart\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Autonomous SDLC Output \\u2014 scaffolds \\u00b7 dependency updates \\u00b7 API drift'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 856,
+          "y": 446,
+          "z": 14,
+          "width": 408,
+          "height": 258
+        }
+      ]
+    },
+    {
+      "config": "{}",
+      "displayName": "QA · AI Test & Review",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.0,
+      "width": 1280.0,
+      "name": "s4",
+      "ordinal": 4,
+      "visualContainers": [
+        {
+          "config": "{\"name\": \"7fceeacc1d3a48ca8036\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 8, \"width\": 640, \"height\": 52, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"AI Test & Review \\u2014 QA\", \"textStyle\": {\"fontSize\": \"15pt\", \"color\": \"#005587\", \"fontWeight\": \"bold\"}}]}, {\"textRuns\": [{\"value\": \"Is AI producing usable tests, reviews and fixes?\", \"textStyle\": {\"fontSize\": \"9pt\", \"color\": \"#5A6B7A\"}}]}]}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 16,
+          "y": 8,
+          "z": 0,
+          "width": 640,
+          "height": 52
+        },
+        {
+          "config": "{\"name\": \"576d57834dc2441e9ad7\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 960, \"y\": 10, \"width\": 148, \"height\": 46, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_GenAI_Artifacts.ArtifactType\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_GenAI_Artifacts\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"ArtifactType\"}, \"Name\": \"Fact_GenAI_Artifacts.ArtifactType\", \"NativeReferenceName\": \"ArtifactType\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Artifact Type'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"Literal\": {\"Value\": \"'#5A6B7A'\"}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9D\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 960,
+          "y": 10,
+          "z": 1,
+          "width": 148,
+          "height": 46
+        },
+        {
+          "config": "{\"name\": \"bab25ab498bb44f095d4\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1116, \"y\": 10, \"width\": 148, \"height\": 46, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"Dim_Date.Month\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Date\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Month\"}, \"Name\": \"Dim_Date.Month\", \"NativeReferenceName\": \"Month\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Month'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"Literal\": {\"Value\": \"'#5A6B7A'\"}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9D\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 1116,
+          "y": 10,
+          "z": 2,
+          "width": 148,
+          "height": 46
+        },
+        {
+          "config": "{\"name\": \"217051f809d54ad0a13a\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16.0, \"y\": 68, \"width\": 303, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_GenAI_Artifacts.AI Test Files (Unit + Shakedown)\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_GenAI_Artifacts\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"AI Test Files (Unit + Shakedown)\"}, \"Name\": \"Fact_GenAI_Artifacts.AI Test Files (Unit + Shakedown)\", \"NativeReferenceName\": \"AI Test Files (Unit + Shakedown)\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'AI Test Files'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 16.0,
+          "y": 68,
+          "z": 3,
+          "width": 303,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"589987c10a3242549775\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 331.0, \"y\": 68, \"width\": 303, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_GenAI_Artifacts.AI SAST Fixes\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_GenAI_Artifacts\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"AI SAST Fixes\"}, \"Name\": \"Fact_GenAI_Artifacts.AI SAST Fixes\", \"NativeReferenceName\": \"AI SAST Fixes\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'AI SAST Fixes'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 331.0,
+          "y": 68,
+          "z": 4,
+          "width": 303,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"56979375778a44808519\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 646.0, \"y\": 68, \"width\": 303, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_GenAI_Artifacts.AI Code Reviews\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_GenAI_Artifacts\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"AI Code Reviews\"}, \"Name\": \"Fact_GenAI_Artifacts.AI Code Reviews\", \"NativeReferenceName\": \"AI Code Reviews\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'AI Code Reviews'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 646.0,
+          "y": 68,
+          "z": 5,
+          "width": 303,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"a0787a2cd82845f38e7f\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 961.0, \"y\": 68, \"width\": 303, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_GenAI_Artifacts.AI Output Acceptance\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_GenAI_Artifacts\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"AI Output Acceptance\"}, \"Name\": \"Fact_GenAI_Artifacts.AI Output Acceptance\", \"NativeReferenceName\": \"AI Output Acceptance\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'AI QA Acceptance'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 961.0,
+          "y": 68,
+          "z": 6,
+          "width": 303,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"4ff4c1143e2d4cf59c06\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 176, \"width\": 618, \"height\": 258, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Dim_Date.WeekStart\"}], \"Y\": [{\"queryRef\": \"Fact_GenAI_Artifacts.AI Unit Test Files\"}, {\"queryRef\": \"Fact_GenAI_Artifacts.AI Shakedown Tests\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Date\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"Fact_GenAI_Artifacts\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"WeekStart\"}, \"Name\": \"Dim_Date.WeekStart\", \"NativeReferenceName\": \"WeekStart\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"AI Unit Test Files\"}, \"Name\": \"Fact_GenAI_Artifacts.AI Unit Test Files\", \"NativeReferenceName\": \"AI Unit Test Files\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"AI Shakedown Tests\"}, \"Name\": \"Fact_GenAI_Artifacts.AI Shakedown Tests\", \"NativeReferenceName\": \"AI Shakedown Tests\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"WeekStart\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'AI-Generated Tests per Week \\u2014 unit vs shakedown'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 16,
+          "y": 176,
+          "z": 7,
+          "width": 618,
+          "height": 258
+        },
+        {
+          "config": "{\"name\": \"3b9da08aeb2a4576b314\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 646, \"y\": 176, \"width\": 618, \"height\": 258, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Dim_Date.WeekStart\"}], \"Y\": [{\"queryRef\": \"Fact_GenAI_Artifacts.AI SAST Fixes\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Date\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"Fact_GenAI_Artifacts\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"WeekStart\"}, \"Name\": \"Dim_Date.WeekStart\", \"NativeReferenceName\": \"WeekStart\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"AI SAST Fixes\"}, \"Name\": \"Fact_GenAI_Artifacts.AI SAST Fixes\", \"NativeReferenceName\": \"AI SAST Fixes\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"WeekStart\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'AI SAST Fixes per Week'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 646,
+          "y": 176,
+          "z": 8,
+          "width": 618,
+          "height": 258
+        },
+        {
+          "config": "{\"name\": \"ef77ecaf418d416f9682\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 446, \"width\": 618, \"height\": 258, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"clusteredColumnChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Dim_Date.WeekStart\"}], \"Y\": [{\"queryRef\": \"Fact_GenAI_Artifacts.AI Code Reviews\"}, {\"queryRef\": \"Fact_GenAI_Artifacts.AI UML Diagrams\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Date\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"Fact_GenAI_Artifacts\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"WeekStart\"}, \"Name\": \"Dim_Date.WeekStart\", \"NativeReferenceName\": \"WeekStart\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"AI Code Reviews\"}, \"Name\": \"Fact_GenAI_Artifacts.AI Code Reviews\", \"NativeReferenceName\": \"AI Code Reviews\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"AI UML Diagrams\"}, \"Name\": \"Fact_GenAI_Artifacts.AI UML Diagrams\", \"NativeReferenceName\": \"AI UML Diagrams\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"WeekStart\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'AI Code Reviews & UML Diagrams per Week'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 16,
+          "y": 446,
+          "z": 9,
+          "width": 618,
+          "height": 258
+        },
+        {
+          "config": "{\"name\": \"d2501a22400140fea2ad\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 646, \"y\": 446, \"width\": 618, \"height\": 258, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Dim_Date.WeekStart\"}], \"Y\": [{\"queryRef\": \"Fact_GenAI_Artifacts.AI Output Acceptance\"}, {\"queryRef\": \"Fact_GenAI_Artifacts.AI Rework Rate\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Date\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"Fact_GenAI_Artifacts\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"WeekStart\"}, \"Name\": \"Dim_Date.WeekStart\", \"NativeReferenceName\": \"WeekStart\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"AI Output Acceptance\"}, \"Name\": \"Fact_GenAI_Artifacts.AI Output Acceptance\", \"NativeReferenceName\": \"AI Output Acceptance\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"AI Rework Rate\"}, \"Name\": \"Fact_GenAI_Artifacts.AI Rework Rate\", \"NativeReferenceName\": \"AI Rework Rate\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"WeekStart\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Acceptance vs Rework of AI QA Output'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 646,
+          "y": 446,
+          "z": 10,
+          "width": 618,
+          "height": 258
+        }
+      ]
+    },
+    {
+      "config": "{}",
+      "displayName": "Support · Model & Runtime",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.0,
+      "width": 1280.0,
+      "name": "s5",
+      "ordinal": 5,
+      "visualContainers": [
+        {
+          "config": "{\"name\": \"67eae9a3121f42999492\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 8, \"width\": 640, \"height\": 52, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Model & Runtime Health \\u2014 Support\", \"textStyle\": {\"fontSize\": \"15pt\", \"color\": \"#005587\", \"fontWeight\": \"bold\"}}]}, {\"textRuns\": [{\"value\": \"Is the model layer fast, healthy and well-utilized?\", \"textStyle\": {\"fontSize\": \"9pt\", \"color\": \"#5A6B7A\"}}]}]}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 16,
+          "y": 8,
+          "z": 0,
+          "width": 640,
+          "height": 52
+        },
+        {
+          "config": "{\"name\": \"b1cef4dc60324ef99aa3\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 960, \"y\": 10, \"width\": 148, \"height\": 46, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"Dim_Model.Model\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Model\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Model\"}, \"Name\": \"Dim_Model.Model\", \"NativeReferenceName\": \"Model\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Model'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"Literal\": {\"Value\": \"'#5A6B7A'\"}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9D\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 960,
+          "y": 10,
+          "z": 1,
+          "width": 148,
+          "height": 46
+        },
+        {
+          "config": "{\"name\": \"047854f7c4de4b81a756\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1116, \"y\": 10, \"width\": 148, \"height\": 46, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"Dim_Date.Month\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Date\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Month\"}, \"Name\": \"Dim_Date.Month\", \"NativeReferenceName\": \"Month\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Month'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"Literal\": {\"Value\": \"'#5A6B7A'\"}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9D\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 1116,
+          "y": 10,
+          "z": 2,
+          "width": 148,
+          "height": 46
+        },
+        {
+          "config": "{\"name\": \"5e1c2db9df8249e4a73f\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16.0, \"y\": 68, \"width\": 303, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_GenAI_Runtime.Avg Latency (s)\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_GenAI_Runtime\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Avg Latency (s)\"}, \"Name\": \"Fact_GenAI_Runtime.Avg Latency (s)\", \"NativeReferenceName\": \"Avg Latency (s)\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Avg Latency (s)'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 16.0,
+          "y": 68,
+          "z": 3,
+          "width": 303,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"7d19fbeb6ef640d4915b\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 331.0, \"y\": 68, \"width\": 303, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_GenAI_Runtime.Total Outbound Calls\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_GenAI_Runtime\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Total Outbound Calls\"}, \"Name\": \"Fact_GenAI_Runtime.Total Outbound Calls\", \"NativeReferenceName\": \"Total Outbound Calls\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Outbound Calls'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 331.0,
+          "y": 68,
+          "z": 4,
+          "width": 303,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"120b985766894d23b10e\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 646.0, \"y\": 68, \"width\": 303, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_GenAI_Runtime.Model Requests\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_GenAI_Runtime\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Model Requests\"}, \"Name\": \"Fact_GenAI_Runtime.Model Requests\", \"NativeReferenceName\": \"Model Requests\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Model Requests'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 646.0,
+          "y": 68,
+          "z": 5,
+          "width": 303,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"6900a55e5e2749968eb2\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 961.0, \"y\": 68, \"width\": 303, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_GenAI_Artifacts.AI Documentation\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_GenAI_Artifacts\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"AI Documentation\"}, \"Name\": \"Fact_GenAI_Artifacts.AI Documentation\", \"NativeReferenceName\": \"AI Documentation\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'AI-Generated Docs'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 961.0,
+          "y": 68,
+          "z": 6,
+          "width": 303,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"d368b1fa93d84f32ade8\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 176, \"width\": 618, \"height\": 258, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Dim_Date.Date\"}], \"Y\": [{\"queryRef\": \"Fact_GenAI_Runtime.Avg Latency (s)\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Date\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"Fact_GenAI_Runtime\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Date\"}, \"Name\": \"Dim_Date.Date\", \"NativeReferenceName\": \"Date\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Avg Latency (s)\"}, \"Name\": \"Fact_GenAI_Runtime.Avg Latency (s)\", \"NativeReferenceName\": \"Avg Latency (s)\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Date\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Average Latency (s) per Day'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 16,
+          "y": 176,
+          "z": 7,
+          "width": 618,
+          "height": 258
+        },
+        {
+          "config": "{\"name\": \"ead0ce401eb74ae7a9ca\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 646, \"y\": 176, \"width\": 618, \"height\": 258, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"areaChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Dim_Date.Date\"}], \"Y\": [{\"queryRef\": \"Fact_GenAI_Runtime.Total Outbound Calls\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Date\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"Fact_GenAI_Runtime\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Date\"}, \"Name\": \"Dim_Date.Date\", \"NativeReferenceName\": \"Date\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Total Outbound Calls\"}, \"Name\": \"Fact_GenAI_Runtime.Total Outbound Calls\", \"NativeReferenceName\": \"Total Outbound Calls\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Date\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Outbound Tool / API Calls per Day'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 646,
+          "y": 176,
+          "z": 8,
+          "width": 618,
+          "height": 258
+        },
+        {
+          "config": "{\"name\": \"fcec6a7c7db548c3876a\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 446, \"width\": 618, \"height\": 258, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"donutChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Dim_Model.Model\"}], \"Y\": [{\"queryRef\": \"Fact_GenAI_Runtime.Model Requests\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Model\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"Fact_GenAI_Runtime\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Model\"}, \"Name\": \"Dim_Model.Model\", \"NativeReferenceName\": \"Model\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Model Requests\"}, \"Name\": \"Fact_GenAI_Runtime.Model Requests\", \"NativeReferenceName\": \"Model Requests\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Model Utilization (requests)'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 16,
+          "y": 446,
+          "z": 9,
+          "width": 618,
+          "height": 258
+        },
+        {
+          "config": "{\"name\": \"3211e4cf10a54465a30b\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 646, \"y\": 446, \"width\": 618, \"height\": 258, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Dim_Date.WeekStart\"}], \"Y\": [{\"queryRef\": \"Fact_GenAI_Artifacts.AI Documentation\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Date\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"Fact_GenAI_Artifacts\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"WeekStart\"}, \"Name\": \"Dim_Date.WeekStart\", \"NativeReferenceName\": \"WeekStart\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"AI Documentation\"}, \"Name\": \"Fact_GenAI_Artifacts.AI Documentation\", \"NativeReferenceName\": \"AI Documentation\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"WeekStart\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'AI-Generated Documentation per Week'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 646,
+          "y": 446,
+          "z": 10,
+          "width": 618,
+          "height": 258
+        }
+      ]
+    }
+  ],
+  "publicCustomVisuals": []
+}

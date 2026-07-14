@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "GenAI-Effectiveness"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "300d34a3-016c-483d-b182-07607d3c5004"
+  }
+}

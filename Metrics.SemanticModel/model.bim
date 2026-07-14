@@ -1,0 +1,1141 @@
+{
+  "name": "Metrics",
+  "compatibilityLevel": 1567,
+  "model": {
+    "culture": "en-US",
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "sourceQueryCulture": "en-US",
+    "tables": [
+      {
+        "name": "Dim_Date",
+        "lineageTag": "65c5f50a-8153-47cc-91c0-8c90d4ebb0eb",
+        "columns": [
+          {
+            "name": "DateKey",
+            "dataType": "int64",
+            "sourceColumn": "DateKey",
+            "lineageTag": "8dd579c4-bacd-467f-9379-9a7388166af4",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Date",
+            "dataType": "dateTime",
+            "sourceColumn": "Date",
+            "lineageTag": "1e4c098c-59d8-4212-bac1-fe91ba69a5fc",
+            "summarizeBy": "none",
+            "formatString": "dd-mmm-yy"
+          },
+          {
+            "name": "Week",
+            "dataType": "string",
+            "sourceColumn": "Week",
+            "lineageTag": "8a9dd208-eca5-46ff-bf27-5992f9e845c2",
+            "summarizeBy": "none",
+            "sortByColumnName": "WeekNum"
+          },
+          {
+            "name": "WeekStart",
+            "dataType": "dateTime",
+            "sourceColumn": "WeekStart",
+            "lineageTag": "c1f4d473-e699-40a2-99e9-8ecc9b5adb77",
+            "summarizeBy": "none",
+            "formatString": "dd-mmm-yy"
+          },
+          {
+            "name": "WeekNum",
+            "dataType": "int64",
+            "sourceColumn": "WeekNum",
+            "lineageTag": "83d49e2a-0cb7-4e2d-8f52-b5dd738e89c1",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Sprint",
+            "dataType": "string",
+            "sourceColumn": "Sprint",
+            "lineageTag": "48b5f5c8-d67a-4b91-be6c-ec643cfaf634",
+            "summarizeBy": "none",
+            "sortByColumnName": "SprintNum"
+          },
+          {
+            "name": "SprintNum",
+            "dataType": "int64",
+            "sourceColumn": "SprintNum",
+            "lineageTag": "43eb58af-4668-4f5b-b062-dc51969eb61b",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Month",
+            "dataType": "string",
+            "sourceColumn": "Month",
+            "lineageTag": "a1e0fdf0-99d1-47dd-bd34-21700e10e9a2",
+            "summarizeBy": "none",
+            "sortByColumnName": "MonthNum"
+          },
+          {
+            "name": "MonthNum",
+            "dataType": "int64",
+            "sourceColumn": "MonthNum",
+            "lineageTag": "ad48b424-ef95-4593-b8a0-b154510771af",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Quarter",
+            "dataType": "string",
+            "sourceColumn": "Quarter",
+            "lineageTag": "1a09cbb4-290d-491a-965d-0449bd914d69",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Dim_Date",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": "let\n    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText(\"pZi9ihxXEEbfZWMt9P3vDp04ECgQGzgQCtbgVBiBA7+92Vs14twWrW1/FWiZKVFHq5nTPWfuly9Pect9S1t7+jAfPm/peT75Y0vn0dvgZY7f/nx8/eaPPqenrx9+kDrXeoQ0uDYipJ1re4R0cO0IkNKGtflEJnFtPpFJmaQ8ST+N8i1S4VqJkCrXaoREx1OLkOh46hESHU8jQqLjaY+Q6Hgyx8t5VCbpwbwgZTqetwiJQucUIfFFyTlC4louERIdzzVCouO5RUh0PJvj9Tyqt0h0PI8IiY7nPUKi4/kIkAodL1uERMdL0kkZt//8vN0i/f7Xn/5oJWWS7Gpp51GbpOJmXZEK10qEVLlWI6RlrUVInWs9QhpcGxHSzrU9Qjq4ZldLP4/6HRKqJz+qRyTRca8ekUTHvXpEEh336hFJdNyrRyTxLffqEUlc8+oZ59GYpOr3lyvSsjYiJDru1SOS6LhXj0bKdNyrRyTRca8ekUTHvXpEEh336tnPo/0WiY579YgkOu7VI5LouFePSOLL69Ujkpa1XScVdEF5dME7pE+v3/2usJIySebTcR4dk9T8U+aKVLhWIqTKtRohNa61CKlzrUdIg2sjQtq5tkdIy9q8Z+ID3kdz8i5q2bMwkFG03MpARlFzSwMZRc+tDWQURbc4kFE03epARlF1y4P1nXgbJTuH6t4cVyi6bn0goyi7BYKMou1WCCoq8zW2RJBR3LNGkFG03SJBRtF2q4TlWpqjlG+haLtlgoyi7dYJMoq2WyjIKNpupSCjaLulgoyi7XZCoqIKbbcjkuVuOEfJTqWGd+gVij7aGYmIqoih6jH0Luq3v797F33ORGWicghViCohVCWqhlCNqBZCdaLswqnnUaq3UIN7I4TaubeHUAf3jggKH8X1EUUqirZ7FKko2u5RpKJou0dRO4+SnVHt/t3kCsVfwaNIRS17LYSi7R5FKoq2exSpKNruUaSiaLtHkYjKtN2jqJ9Hqd9C0XaPIhVF2z2KVBRt9yhSUbTdo0hF8e3yKFJRy14PoWi7R9FPo2QnVod/X71C0XaPIhVF2z2KRFSh7R5FGqqhZNqjZN5DfXr917/OrahMVA6hClElhKpEme37eZT2W6jGvRZCde71EGpwb4RQy94eQh3cOyIolEx7lIyKou1eMsd5NCcv8x+aP65Y1N1TRmbRd28ZmUXhPWZkFo33mpFZVN5zRmbRee8ZmUWXLGjydh7NyQ3W8kscIdayaEmjs+i9NY3OovcWNTqL3lvV6Cx6b1mjs+i9dc36Es6/n6dZplr6BYveW9joLHpvZaOz6L2ljc6i99Y2MqvwTbO40VlctCMfldVRSt1LCZeCj+YErI//fPPzrZW1LOYYq3CxxFiVizXGalxsMVbnYo+xBhdHjLVz0a6hch7NycsshPnjinVw8QixkEzdk0ln0XtrJp3FF9qaSWdx0ZpJZ9F7ayadRe+tmXI9j+bkBoveWzPpLHpvzaSz6L03k8yi995MKivTe28mmUXvvZlkFr33Zmrn0Zy82KFX+QWLYnozySz+h7yZZNay2GIseu/NJLPovTeTzKL33kz/k/X1Pw==\", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [#\"DateKey\" = _t, #\"Date\" = _t, #\"Week\" = _t, #\"WeekStart\" = _t, #\"WeekNum\" = _t, #\"Sprint\" = _t, #\"SprintNum\" = _t, #\"Month\" = _t, #\"MonthNum\" = _t, #\"Quarter\" = _t]),\n    #\"Changed Type\" = Table.TransformColumnTypes(Source,{{\"DateKey\", Int64.Type}, {\"Date\", type date}, {\"Week\", type text}, {\"WeekStart\", type date}, {\"WeekNum\", Int64.Type}, {\"Sprint\", type text}, {\"SprintNum\", Int64.Type}, {\"Month\", type text}, {\"MonthNum\", Int64.Type}, {\"Quarter\", type text}})\nin\n    #\"Changed Type\""
+            }
+          }
+        ],
+        "dataCategory": "Time"
+      },
+      {
+        "name": "Dim_Team_POD",
+        "lineageTag": "3b5b8b77-9a70-4323-8f09-8c9c32341884",
+        "columns": [
+          {
+            "name": "POD",
+            "dataType": "string",
+            "sourceColumn": "POD",
+            "lineageTag": "226b17f7-574c-4ec1-aa18-8a5bdc954723",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Segment",
+            "dataType": "string",
+            "sourceColumn": "Segment",
+            "lineageTag": "0ccd577a-fcfb-4514-9bcf-99903c373e30",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Manager",
+            "dataType": "string",
+            "sourceColumn": "Manager",
+            "lineageTag": "8eb91c66-3d1f-430b-bb03-58dc3bcb92d2",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Dim_Team_POD",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": "let\n    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText(\"TY7BCoJAEIZfZdhDJ9l3KKOgLMU6BOJh0kGH1jV29eDbNytmnYb/4/t/pihUhlNHdvCQpXsVqRh9Cxe02FDAQrYa8t57VmVUqIRszbb5yo5qDs5JQ9ySnZXUPnt0/5ZhWYIfF3bRkOFAZm7cHaEf3bT4a9zA4SH5puHajNMyH8vG+mzfdeQqRgMzFnTWkO4cL3LO/iUz4r0No61oKQYuJ9FwxNBXZfkB\", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [#\"POD\" = _t, #\"Segment\" = _t, #\"Manager\" = _t]),\n    #\"Changed Type\" = Table.TransformColumnTypes(Source,{{\"POD\", type text}, {\"Segment\", type text}, {\"Manager\", type text}})\nin\n    #\"Changed Type\""
+            }
+          }
+        ]
+      },
+      {
+        "name": "Dim_Persona",
+        "lineageTag": "8818e677-74d4-40dc-8edb-b715935cd37d",
+        "columns": [
+          {
+            "name": "Persona",
+            "dataType": "string",
+            "sourceColumn": "Persona",
+            "lineageTag": "ec4f65f5-786f-438c-a7ed-b57e01c7de3b",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Dim_Persona",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": "let\n    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText(\"i45WCvBVitWJVnJyBFMuqWWpOfkFqUVgXiBEMLi0oCC/qEQpNhYA\", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [#\"Persona\" = _t]),\n    #\"Changed Type\" = Table.TransformColumnTypes(Source,{{\"Persona\", type text}})\nin\n    #\"Changed Type\""
+            }
+          }
+        ]
+      },
+      {
+        "name": "Dim_User",
+        "lineageTag": "d149a092-01ff-4a48-a50e-dff9d9906c37",
+        "columns": [
+          {
+            "name": "UserKey",
+            "dataType": "string",
+            "sourceColumn": "UserKey",
+            "lineageTag": "b4d5928c-0f35-4560-a2a8-3c52d3cedce6",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "User",
+            "dataType": "string",
+            "sourceColumn": "User",
+            "lineageTag": "bd9e525f-ad34-43bd-b2f3-cc0db713b030",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Manager",
+            "dataType": "string",
+            "sourceColumn": "Manager",
+            "lineageTag": "110b381f-e295-4673-b303-06d57023721d",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "POD",
+            "dataType": "string",
+            "sourceColumn": "POD",
+            "lineageTag": "288f3883-3e16-4c90-b7f6-63dc350e6f23",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Persona",
+            "dataType": "string",
+            "sourceColumn": "Persona",
+            "lineageTag": "6f2b0ce9-8986-4356-83c9-d9ff3639d5d5",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Seat",
+            "dataType": "string",
+            "sourceColumn": "Seat",
+            "lineageTag": "c7994643-affa-4f10-8bd3-43ea740ca93d",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Dim_User",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": "let\n    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText(\"pdhbT1pBEMDxr7LhoU+GyB0fVUxruUjFponGh1VW3AJn6blg6KfvLjAzJ3LOlh3e5Jj9R2Hml7BPT5Wf5+e1ylnlci3FlYoilabuVVXcmyTR9sex3CxVlCZifNdzL4fu1/ZXs0hNK89n20DdPhtouRS3qQk/3bDPRka+i7FKY7P2Bq4uCwJN++xmuZRiZNZyHn6+5c6n7zISd3P5ZmJvoafWamFWKi4Ite2zoZZiaGIlM3am497O7FUm4l5tVMLudO2zR6NEX2b8/+nCPrv7UJHomw+5SOaaW6qd22e3643oafmXHdnOavw7i8Tl1L45S/+f86Pg4665aR3HeiPFQEfTP2udpOERN7S/lBYTvVjL8ONuZCfmzc5KL3sx2v8ZT7LVysRpQcZN7lDGr0Y82vGdMStubG8WKpLim4wSFdmX36vi+n3700BFUx3NPAtcc/Pat/9MDpCg825OR3Jq34ydH2WHi5a35ubzwSwJj5DTdTeTExkTHWWnPTNZBz9RD04EDUU8OBW0FOTgRNDTPRycBpmac4MTAlP3apQlirasTpASFkEBEDQPRVAA9QQnyk6XbmcD2QQowhOEJjAxrIqxTNXC/XnRi5Hxf3a0QWiiEcENMJOY8CWK9rVBbu6oCA6QmAiGr+GZzAaxCXhwSwgoCsItEaXICDcFsIIkzE4Tid1rwu2AsjlPfKmidWwisntNggPoK4ES3EBe86r4KqWL3SRlwRdeB5EFYyZVMZplm+2eP9hBSrJ441ntJkkLwoQWgFrkxRMo2uwmUku8BCZaQO3OFs9pz5y2CFsUhlkicwEYZgjgRV6YHdIXdWGWiGHghRkihPe8eDpF29hCe3OuhDZI3b0roQGwllTxFErXuI3U5mVhlQBbYKVfFXdXsd5Gri0qvi/0bVIWOAk6jsYCJWWni3a4jboiJEHHSVRipCzgmcs2iLqjhFMgUtERTgZcBUI4DaQVAWFUOqAr2sGJkK4AR1mlaNE6ROqei6DT4GiOiqDzuW/9OyfKTpcuZofgJCvCK6RmXopBVXy1ae0W/l4nc/FFXJvlaqFl9Ko8G9tBQ4ELdiknKdhxTKtolTuAKjDCDXWRVSTlmJRniruHN66nFj9dwZ6aO7yTPbV4cEl7arDg1vbU5MH97THBok3vHl7hslOfbnHZnaKL3GNipYpcfLrQ5cae/wE=\", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [#\"UserKey\" = _t, #\"User\" = _t, #\"Manager\" = _t, #\"POD\" = _t, #\"Persona\" = _t, #\"Seat\" = _t]),\n    #\"Changed Type\" = Table.TransformColumnTypes(Source,{{\"UserKey\", type text}, {\"User\", type text}, {\"Manager\", type text}, {\"POD\", type text}, {\"Persona\", type text}, {\"Seat\", type text}})\nin\n    #\"Changed Type\""
+            }
+          }
+        ]
+      },
+      {
+        "name": "Dim_Repo",
+        "lineageTag": "c2110f92-a0a8-482c-9dec-55d306b90ba6",
+        "columns": [
+          {
+            "name": "Repo",
+            "dataType": "string",
+            "sourceColumn": "Repo",
+            "lineageTag": "c57e5917-34e0-4380-b578-a1ef406290c0",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Language",
+            "dataType": "string",
+            "sourceColumn": "Language",
+            "lineageTag": "a3cb2b8c-6d50-47b0-9cad-2348e1cc5fd8",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Service",
+            "dataType": "string",
+            "sourceColumn": "Service",
+            "lineageTag": "73677470-9aba-45d0-a4fe-4d7b98427646",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Dim_Repo",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": "let\n    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText(\"Tc9BDoMgEAXQqxi6lVO0q8aktnRnXIw4raQIBNCE2xcUbDcQ/rxhoOsIH6iBMKPyjoIRpCZXWCFubU5JX29KohqFelO38h9q9rAYrQYNdmNLuuoZDDJuhfHxcDuKhXuL4BYb8uDzKbXkrBgeW1we2gY/aZVkCouwwn0oqrdQ+G8eMS5kBA/UCINyR+zexPUS06qV4F/azoW6CSyOVIoh//J4P9sqFUO7Co5xfP8F\", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [#\"Repo\" = _t, #\"Language\" = _t, #\"Service\" = _t]),\n    #\"Changed Type\" = Table.TransformColumnTypes(Source,{{\"Repo\", type text}, {\"Language\", type text}, {\"Service\", type text}})\nin\n    #\"Changed Type\""
+            }
+          }
+        ]
+      },
+      {
+        "name": "Fact_Adoption",
+        "lineageTag": "ba13eff4-4b82-45c6-91be-f3c35ba5f9c6",
+        "columns": [
+          {
+            "name": "DateKey",
+            "dataType": "int64",
+            "sourceColumn": "DateKey",
+            "lineageTag": "a5049532-c290-48fe-a28e-93727d6c26c3",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "POD",
+            "dataType": "string",
+            "sourceColumn": "POD",
+            "lineageTag": "32cf7620-b4dc-4d05-9c5d-a176fe0fbeba",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Persona",
+            "dataType": "string",
+            "sourceColumn": "Persona",
+            "lineageTag": "1a13f952-8d68-41a9-b884-1e6013c659f4",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "LicensedUsers",
+            "dataType": "int64",
+            "sourceColumn": "LicensedUsers",
+            "lineageTag": "f99759da-3069-4108-a707-1cba8481ce24",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "ActiveUsers",
+            "dataType": "int64",
+            "sourceColumn": "ActiveUsers",
+            "lineageTag": "a3d15bec-4c7e-423f-847e-4ebcc3d4689a",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "AgentUsers",
+            "dataType": "int64",
+            "sourceColumn": "AgentUsers",
+            "lineageTag": "70b4273d-200a-4629-8cc0-e14b79fdede3",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "AssignedSeats",
+            "dataType": "int64",
+            "sourceColumn": "AssignedSeats",
+            "lineageTag": "51cc10cb-1905-44e1-9c9b-6f20e616a075",
+            "summarizeBy": "sum"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Fact_Adoption",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": "let\n    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText(\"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\", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [#\"DateKey\" = _t, #\"POD\" = _t, #\"Persona\" = _t, #\"LicensedUsers\" = _t, #\"ActiveUsers\" = _t, #\"AgentUsers\" = _t, #\"AssignedSeats\" = _t]),\n    #\"Changed Type\" = Table.TransformColumnTypes(Source,{{\"DateKey\", Int64.Type}, {\"POD\", type text}, {\"Persona\", type text}, {\"LicensedUsers\", Int64.Type}, {\"ActiveUsers\", Int64.Type}, {\"AgentUsers\", Int64.Type}, {\"AssignedSeats\", Int64.Type}})\nin\n    #\"Changed Type\""
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "PODs Adoption %",
+            "expression": "DIVIDE(CALCULATE(DISTINCTCOUNT(Fact_Adoption[POD]), Fact_Adoption[ActiveUsers] > 0), DISTINCTCOUNT(Dim_Team_POD[POD]))",
+            "lineageTag": "482d88d8-3505-425e-96fc-d85df2399047",
+            "formatString": "0%"
+          },
+          {
+            "name": "Persona Adoption %",
+            "expression": "DIVIDE(SUM(Fact_Adoption[ActiveUsers]), SUM(Fact_Adoption[LicensedUsers]))",
+            "lineageTag": "085bf434-d3c3-4b1c-a950-7c6f13e6788c",
+            "formatString": "0%"
+          },
+          {
+            "name": "Active Users",
+            "expression": "VAR mk = CALCULATE(MAX(Fact_Adoption[DateKey])) RETURN CALCULATE(SUM(Fact_Adoption[ActiveUsers]), Fact_Adoption[DateKey] = mk)",
+            "lineageTag": "dd31d776-e349-4e42-9b3c-963f732806d2",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Seat Utilization %",
+            "expression": "VAR mk = CALCULATE(MAX(Fact_Adoption[DateKey])) RETURN DIVIDE(CALCULATE(SUM(Fact_Adoption[ActiveUsers]), Fact_Adoption[DateKey] = mk), CALCULATE(SUM(Fact_Adoption[AssignedSeats]), Fact_Adoption[DateKey] = mk))",
+            "lineageTag": "5042a71a-ab1b-4d36-815b-66376d77d2fa",
+            "formatString": "0%"
+          }
+        ]
+      },
+      {
+        "name": "Fact_Jira_Delivery",
+        "lineageTag": "0798900f-926d-4a0d-9bfa-02f6b18e3f6e",
+        "columns": [
+          {
+            "name": "DateKey",
+            "dataType": "int64",
+            "sourceColumn": "DateKey",
+            "lineageTag": "ebb3550b-b1f6-435f-99a5-838f37fecd4b",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "POD",
+            "dataType": "string",
+            "sourceColumn": "POD",
+            "lineageTag": "980f79a7-2112-4685-b9de-159c3cdf1199",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "CommittedPoints",
+            "dataType": "int64",
+            "sourceColumn": "CommittedPoints",
+            "lineageTag": "f40fe244-a194-4354-8b39-e9d7cc9b5f79",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "CompletedPoints",
+            "dataType": "int64",
+            "sourceColumn": "CompletedPoints",
+            "lineageTag": "c7e8e071-d4b1-40cd-992a-17fd6d65d026",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "SpilledPoints",
+            "dataType": "int64",
+            "sourceColumn": "SpilledPoints",
+            "lineageTag": "d82f41ce-c712-42f3-b21c-73ae4be213a9",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "StoriesTotal",
+            "dataType": "int64",
+            "sourceColumn": "StoriesTotal",
+            "lineageTag": "79af0ca0-560c-4c06-9fc8-ff77e7b324c5",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "StoriesGroomed",
+            "dataType": "int64",
+            "sourceColumn": "StoriesGroomed",
+            "lineageTag": "eebe61a2-7018-4328-9339-afb7ccf7fb5c",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "StoriesAIAuthored",
+            "dataType": "int64",
+            "sourceColumn": "StoriesAIAuthored",
+            "lineageTag": "f64786b9-1fd3-4122-b231-568fd9bdfc91",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "ReqTotal",
+            "dataType": "int64",
+            "sourceColumn": "ReqTotal",
+            "lineageTag": "14497d30-9142-413e-a3a7-1921b099491d",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "ReqChangedAfterBaseline",
+            "dataType": "int64",
+            "sourceColumn": "ReqChangedAfterBaseline",
+            "lineageTag": "8df96ca8-b6f2-4da6-97d6-35e95af1435d",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "ReqWithTests",
+            "dataType": "int64",
+            "sourceColumn": "ReqWithTests",
+            "lineageTag": "361f5561-3647-474b-9b1f-730af0d32bb1",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "RCIScore",
+            "dataType": "double",
+            "sourceColumn": "RCIScore",
+            "lineageTag": "a488d45a-5e29-4a21-a519-0c59f8d8b515",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "DefectsRaised",
+            "dataType": "int64",
+            "sourceColumn": "DefectsRaised",
+            "lineageTag": "26e2a70a-c3bd-4158-ae61-9912003c5523",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "DefectsRejected",
+            "dataType": "int64",
+            "sourceColumn": "DefectsRejected",
+            "lineageTag": "3c55110b-1995-48f7-b223-688e17dbf94b",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "DefectsTotal",
+            "dataType": "int64",
+            "sourceColumn": "DefectsTotal",
+            "lineageTag": "388c767b-edee-4949-92dc-8b09e1695d60",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "DefectsProd",
+            "dataType": "int64",
+            "sourceColumn": "DefectsProd",
+            "lineageTag": "d1bca8af-f1ea-4d79-9f3f-15e6383d8791",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "TestScriptsAuthored",
+            "dataType": "int64",
+            "sourceColumn": "TestScriptsAuthored",
+            "lineageTag": "622135fc-d47f-476f-bf41-e3b5986a1de6",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "QAFTEs",
+            "dataType": "int64",
+            "sourceColumn": "QAFTEs",
+            "lineageTag": "39b945be-f1e5-4575-9745-b48517754505",
+            "summarizeBy": "sum"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Fact_Jira_Delivery",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": "let\n    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText(\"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\", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [#\"DateKey\" = _t, #\"POD\" = _t, #\"CommittedPoints\" = _t, #\"CompletedPoints\" = _t, #\"SpilledPoints\" = _t, #\"StoriesTotal\" = _t, #\"StoriesGroomed\" = _t, #\"StoriesAIAuthored\" = _t, #\"ReqTotal\" = _t, #\"ReqChangedAfterBaseline\" = _t, #\"ReqWithTests\" = _t, #\"RCIScore\" = _t, #\"DefectsRaised\" = _t, #\"DefectsRejected\" = _t, #\"DefectsTotal\" = _t, #\"DefectsProd\" = _t, #\"TestScriptsAuthored\" = _t, #\"QAFTEs\" = _t]),\n    #\"Changed Type\" = Table.TransformColumnTypes(Source,{{\"DateKey\", Int64.Type}, {\"POD\", type text}, {\"CommittedPoints\", Int64.Type}, {\"CompletedPoints\", Int64.Type}, {\"SpilledPoints\", Int64.Type}, {\"StoriesTotal\", Int64.Type}, {\"StoriesGroomed\", Int64.Type}, {\"StoriesAIAuthored\", Int64.Type}, {\"ReqTotal\", Int64.Type}, {\"ReqChangedAfterBaseline\", Int64.Type}, {\"ReqWithTests\", Int64.Type}, {\"RCIScore\", type number}, {\"DefectsRaised\", Int64.Type}, {\"DefectsRejected\", Int64.Type}, {\"DefectsTotal\", Int64.Type}, {\"DefectsProd\", Int64.Type}, {\"TestScriptsAuthored\", Int64.Type}, {\"QAFTEs\", Int64.Type}})\nin\n    #\"Changed Type\""
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Sprint Velocity",
+            "expression": "SUM(Fact_Jira_Delivery[CompletedPoints])",
+            "lineageTag": "bad4ffb7-f113-4933-8cca-e7ed30068074",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Committed Points",
+            "expression": "SUM(Fact_Jira_Delivery[CommittedPoints])",
+            "lineageTag": "1ecd75ce-2d1b-4f49-9ebf-f7eb2950f9a8",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Velocity 3-Sprint Avg",
+            "expression": "VAR s = MAX(Dim_Date[SprintNum]) RETURN CALCULATE(DIVIDE(SUM(Fact_Jira_Delivery[CompletedPoints]), DISTINCTCOUNT(Dim_Date[Sprint])), FILTER(ALL(Dim_Date), Dim_Date[SprintNum] > s - 3 && Dim_Date[SprintNum] <= s))",
+            "lineageTag": "65dfe015-38ef-4687-8163-0bfda578ee42",
+            "formatString": "0.0"
+          },
+          {
+            "name": "Commitment Ratio",
+            "expression": "DIVIDE(SUM(Fact_Jira_Delivery[CompletedPoints]), SUM(Fact_Jira_Delivery[CommittedPoints]))",
+            "lineageTag": "3e442469-62d4-4d9b-a3b9-0653451079eb",
+            "formatString": "0%"
+          },
+          {
+            "name": "Spillover Rate",
+            "expression": "DIVIDE(SUM(Fact_Jira_Delivery[SpilledPoints]), SUM(Fact_Jira_Delivery[CommittedPoints]))",
+            "lineageTag": "5beac7b1-c873-4ea2-b2e7-a35465db6551",
+            "formatString": "0%"
+          },
+          {
+            "name": "Spilled Points",
+            "expression": "SUM(Fact_Jira_Delivery[SpilledPoints])",
+            "lineageTag": "5a2dd110-b1d7-4f30-8172-eb6aa7b03ae5",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Story Point Health",
+            "expression": "DIVIDE(SUM(Fact_Jira_Delivery[StoriesGroomed]), SUM(Fact_Jira_Delivery[StoriesTotal]))",
+            "lineageTag": "5961a11f-4c56-4b2e-9d0c-126d1e659e62",
+            "formatString": "0%"
+          },
+          {
+            "name": "Requirements Stability Index",
+            "expression": "1 - DIVIDE(SUM(Fact_Jira_Delivery[ReqChangedAfterBaseline]), SUM(Fact_Jira_Delivery[ReqTotal]))",
+            "lineageTag": "1389a071-7715-438a-b209-f899e29c587e",
+            "formatString": "0.00"
+          },
+          {
+            "name": "Requirements Clarity Index",
+            "expression": "AVERAGE(Fact_Jira_Delivery[RCIScore])",
+            "lineageTag": "cbae3bbd-a32a-434a-a17f-cbfa6ff2f83b",
+            "formatString": "0.0"
+          },
+          {
+            "name": "AI-Authored Story %",
+            "expression": "DIVIDE(SUM(Fact_Jira_Delivery[StoriesAIAuthored]), SUM(Fact_Jira_Delivery[StoriesTotal]))",
+            "lineageTag": "796ceded-a5fd-42f1-9ca1-25b328ffd86e",
+            "formatString": "0%"
+          },
+          {
+            "name": "AI-Authored Stories",
+            "expression": "SUM(Fact_Jira_Delivery[StoriesAIAuthored])",
+            "lineageTag": "78e90bb4-db14-4e2c-b818-6613b48a18c5",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Manual Stories",
+            "expression": "SUM(Fact_Jira_Delivery[StoriesTotal]) - SUM(Fact_Jira_Delivery[StoriesAIAuthored])",
+            "lineageTag": "6057745b-a7e6-4a96-bf6f-c0e8d62133aa",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Well-Sized Stories",
+            "expression": "SUM(Fact_Jira_Delivery[StoriesGroomed])",
+            "lineageTag": "47c17e04-acf3-4ce9-98a5-84ae848768f3",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Needs-Grooming Stories",
+            "expression": "SUM(Fact_Jira_Delivery[StoriesTotal]) - SUM(Fact_Jira_Delivery[StoriesGroomed])",
+            "lineageTag": "82e0c6ba-620c-412d-906f-b49dc838aa71",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Defect Rejection Rate",
+            "expression": "DIVIDE(SUM(Fact_Jira_Delivery[DefectsRejected]), SUM(Fact_Jira_Delivery[DefectsRaised]))",
+            "lineageTag": "b252bc65-e2a9-4df8-88e6-ba2ac92e8d94",
+            "formatString": "0%"
+          },
+          {
+            "name": "Defect Leakage",
+            "expression": "DIVIDE(SUM(Fact_Jira_Delivery[DefectsProd]), SUM(Fact_Jira_Delivery[DefectsTotal]))",
+            "lineageTag": "95e48324-a01b-4302-bc45-e181f54b85d0",
+            "formatString": "0%"
+          },
+          {
+            "name": "QA Authoring Productivity",
+            "expression": "DIVIDE(SUM(Fact_Jira_Delivery[TestScriptsAuthored]), SUM(Fact_Jira_Delivery[QAFTEs]))",
+            "lineageTag": "ba826784-17cc-44be-ba7b-b131a4ded992",
+            "formatString": "0.0"
+          },
+          {
+            "name": "QA Coverage",
+            "expression": "DIVIDE(SUM(Fact_Jira_Delivery[ReqWithTests]), SUM(Fact_Jira_Delivery[ReqTotal]))",
+            "lineageTag": "8308d873-ceaa-4d39-86e1-42f8a6286fb1",
+            "formatString": "0%"
+          }
+        ]
+      },
+      {
+        "name": "Fact_SDLC_Flow",
+        "lineageTag": "abbb8f0c-06e2-4d12-930a-ed20d804ae73",
+        "columns": [
+          {
+            "name": "DateKey",
+            "dataType": "int64",
+            "sourceColumn": "DateKey",
+            "lineageTag": "aee727ab-6757-4ef5-a984-7b2246d24bf5",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Repo",
+            "dataType": "string",
+            "sourceColumn": "Repo",
+            "lineageTag": "b81219df-c865-4ea6-853d-105d6ba4f7ec",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "PRsOpened",
+            "dataType": "int64",
+            "sourceColumn": "PRsOpened",
+            "lineageTag": "a5babb6f-fd0c-4177-adea-552164b232a9",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "PRsMerged",
+            "dataType": "int64",
+            "sourceColumn": "PRsMerged",
+            "lineageTag": "38e95627-0a51-4dc7-b99b-89fda332dd5f",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "PRsReviewed",
+            "dataType": "int64",
+            "sourceColumn": "PRsReviewed",
+            "lineageTag": "ca2511fa-26e8-441d-8932-479a6399992b",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Deployments",
+            "dataType": "int64",
+            "sourceColumn": "Deployments",
+            "lineageTag": "655c92bb-078d-4491-b55b-ea7963b7386a",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "LeadTimeHrs",
+            "dataType": "double",
+            "sourceColumn": "LeadTimeHrs",
+            "lineageTag": "ff0995ae-6d45-413c-8dc6-46ce102c9b20",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "PRCycleHrs",
+            "dataType": "double",
+            "sourceColumn": "PRCycleHrs",
+            "lineageTag": "ef93e8f6-0850-47e2-b061-cae8ff185686",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "FeatureFlowDays",
+            "dataType": "double",
+            "sourceColumn": "FeatureFlowDays",
+            "lineageTag": "12a2077e-e86a-4b27-94ba-4d94f0f4cd2b",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Changes",
+            "dataType": "int64",
+            "sourceColumn": "Changes",
+            "lineageTag": "1900de90-117e-4d93-95ab-b4949605f910",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "FailedChanges",
+            "dataType": "int64",
+            "sourceColumn": "FailedChanges",
+            "lineageTag": "507cca9d-c47e-46bb-996f-724ac17f591f",
+            "summarizeBy": "sum"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Fact_SDLC_Flow",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": "let\n    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText(\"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\", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [#\"DateKey\" = _t, #\"Repo\" = _t, #\"PRsOpened\" = _t, #\"PRsMerged\" = _t, #\"PRsReviewed\" = _t, #\"Deployments\" = _t, #\"LeadTimeHrs\" = _t, #\"PRCycleHrs\" = _t, #\"FeatureFlowDays\" = _t, #\"Changes\" = _t, #\"FailedChanges\" = _t]),\n    #\"Changed Type\" = Table.TransformColumnTypes(Source,{{\"DateKey\", Int64.Type}, {\"Repo\", type text}, {\"PRsOpened\", Int64.Type}, {\"PRsMerged\", Int64.Type}, {\"PRsReviewed\", Int64.Type}, {\"Deployments\", Int64.Type}, {\"LeadTimeHrs\", type number}, {\"PRCycleHrs\", type number}, {\"FeatureFlowDays\", type number}, {\"Changes\", Int64.Type}, {\"FailedChanges\", Int64.Type}})\nin\n    #\"Changed Type\""
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Deployment Frequency (wk)",
+            "expression": "DIVIDE(SUM(Fact_SDLC_Flow[Deployments]), DISTINCTCOUNT(Dim_Date[Week]))",
+            "lineageTag": "5a6a4ba3-d929-461c-8a4a-23c2149a123f",
+            "formatString": "0.0"
+          },
+          {
+            "name": "Deployments",
+            "expression": "SUM(Fact_SDLC_Flow[Deployments])",
+            "lineageTag": "40391dc1-275d-4e27-97e6-7efa53352468",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Lead Time to Change (hrs)",
+            "expression": "AVERAGE(Fact_SDLC_Flow[LeadTimeHrs])",
+            "lineageTag": "f8e691b2-9ed3-4dc7-a714-50c3d92e561c",
+            "formatString": "0.0"
+          },
+          {
+            "name": "PR Cycle Time (hrs)",
+            "expression": "AVERAGE(Fact_SDLC_Flow[PRCycleHrs])",
+            "lineageTag": "93e52900-603b-475b-856c-81e899b34290",
+            "formatString": "0.0"
+          },
+          {
+            "name": "Feature Flow Time (days)",
+            "expression": "AVERAGE(Fact_SDLC_Flow[FeatureFlowDays])",
+            "lineageTag": "346f146a-6c25-4a76-8475-414e59b8609e",
+            "formatString": "0.0"
+          },
+          {
+            "name": "PR Closure Rate",
+            "expression": "DIVIDE(SUM(Fact_SDLC_Flow[PRsMerged]), SUM(Fact_SDLC_Flow[PRsOpened]))",
+            "lineageTag": "8eaba883-90cc-4def-8cc4-37e425d3d1e2",
+            "formatString": "0%"
+          },
+          {
+            "name": "Code Review Coverage",
+            "expression": "DIVIDE(SUM(Fact_SDLC_Flow[PRsReviewed]), SUM(Fact_SDLC_Flow[PRsMerged]))",
+            "lineageTag": "a283116b-cdec-477d-9c58-72a735c17cf5",
+            "formatString": "0%"
+          },
+          {
+            "name": "PRs Opened",
+            "expression": "SUM(Fact_SDLC_Flow[PRsOpened])",
+            "lineageTag": "99323cc5-4e64-44f1-b52a-82537dbdf5ac",
+            "formatString": "#,0"
+          },
+          {
+            "name": "PRs Merged",
+            "expression": "SUM(Fact_SDLC_Flow[PRsMerged])",
+            "lineageTag": "dfda0206-e771-4069-b99d-7c9c4e473b82",
+            "formatString": "#,0"
+          },
+          {
+            "name": "PRs Reviewed",
+            "expression": "SUM(Fact_SDLC_Flow[PRsReviewed])",
+            "lineageTag": "99c5ad92-569d-478e-9c07-c042127263e8",
+            "formatString": "#,0"
+          }
+        ]
+      },
+      {
+        "name": "Fact_Quality",
+        "lineageTag": "338cc4a5-7a49-4538-9854-e6504ab947d5",
+        "columns": [
+          {
+            "name": "DateKey",
+            "dataType": "int64",
+            "sourceColumn": "DateKey",
+            "lineageTag": "98a7b929-f525-4d97-8dcc-4951aca21156",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Repo",
+            "dataType": "string",
+            "sourceColumn": "Repo",
+            "lineageTag": "a63576d1-a73e-47d9-9f37-69ea2d48bf05",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Builds",
+            "dataType": "int64",
+            "sourceColumn": "Builds",
+            "lineageTag": "e7b3640e-cb0b-4cd8-a2b3-9295bdc578e1",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "BuildsOK",
+            "dataType": "int64",
+            "sourceColumn": "BuildsOK",
+            "lineageTag": "dc1382e9-55eb-4dab-b2eb-bd15b6bfddf2",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "PipelineRuns",
+            "dataType": "int64",
+            "sourceColumn": "PipelineRuns",
+            "lineageTag": "067acfa2-451a-4841-930b-27729b07b8ae",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "PipelineOK",
+            "dataType": "int64",
+            "sourceColumn": "PipelineOK",
+            "lineageTag": "97de24cc-343f-4411-ae1f-9623604efa92",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "UnitTests",
+            "dataType": "int64",
+            "sourceColumn": "UnitTests",
+            "lineageTag": "dc555046-720f-45e5-a87a-efd39622ed60",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "UnitPassed",
+            "dataType": "int64",
+            "sourceColumn": "UnitPassed",
+            "lineageTag": "812deba3-5016-478f-b579-8031e3474441",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "QATests",
+            "dataType": "int64",
+            "sourceColumn": "QATests",
+            "lineageTag": "a8ba54a4-0452-452e-a201-304b974b86fb",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "QAPassed",
+            "dataType": "int64",
+            "sourceColumn": "QAPassed",
+            "lineageTag": "449feddb-ca4a-4c0f-a4cd-37c63e55991b",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "TestsAutomated",
+            "dataType": "int64",
+            "sourceColumn": "TestsAutomated",
+            "lineageTag": "a5ae2bce-306c-4be8-bef5-97f26280c0fc",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "TestsTotal",
+            "dataType": "int64",
+            "sourceColumn": "TestsTotal",
+            "lineageTag": "7c405855-4c43-4044-8500-797d94594277",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "CoveredLines",
+            "dataType": "int64",
+            "sourceColumn": "CoveredLines",
+            "lineageTag": "6bb80af8-2f14-4994-a837-910690473025",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "TotalLines",
+            "dataType": "int64",
+            "sourceColumn": "TotalLines",
+            "lineageTag": "f91ab660-5885-43b6-85c9-d92b66e78357",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "TechDebtPct",
+            "dataType": "double",
+            "sourceColumn": "TechDebtPct",
+            "lineageTag": "e07765de-64ca-4d88-b8b6-127c7abe7a04",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "MaintScore",
+            "dataType": "double",
+            "sourceColumn": "MaintScore",
+            "lineageTag": "eb282f26-702f-4958-b97c-6df42f51c514",
+            "summarizeBy": "sum"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Fact_Quality",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": "let\n    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText(\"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\", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [#\"DateKey\" = _t, #\"Repo\" = _t, #\"Builds\" = _t, #\"BuildsOK\" = _t, #\"PipelineRuns\" = _t, #\"PipelineOK\" = _t, #\"UnitTests\" = _t, #\"UnitPassed\" = _t, #\"QATests\" = _t, #\"QAPassed\" = _t, #\"TestsAutomated\" = _t, #\"TestsTotal\" = _t, #\"CoveredLines\" = _t, #\"TotalLines\" = _t, #\"TechDebtPct\" = _t, #\"MaintScore\" = _t]),\n    #\"Changed Type\" = Table.TransformColumnTypes(Source,{{\"DateKey\", Int64.Type}, {\"Repo\", type text}, {\"Builds\", Int64.Type}, {\"BuildsOK\", Int64.Type}, {\"PipelineRuns\", Int64.Type}, {\"PipelineOK\", Int64.Type}, {\"UnitTests\", Int64.Type}, {\"UnitPassed\", Int64.Type}, {\"QATests\", Int64.Type}, {\"QAPassed\", Int64.Type}, {\"TestsAutomated\", Int64.Type}, {\"TestsTotal\", Int64.Type}, {\"CoveredLines\", Int64.Type}, {\"TotalLines\", Int64.Type}, {\"TechDebtPct\", type number}, {\"MaintScore\", type number}})\nin\n    #\"Changed Type\""
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Build Success Rate",
+            "expression": "DIVIDE(SUM(Fact_Quality[BuildsOK]), SUM(Fact_Quality[Builds]))",
+            "lineageTag": "484b68d0-e0d9-4ac2-b98b-dd09729335de",
+            "formatString": "0%"
+          },
+          {
+            "name": "Pipeline Pass Rate",
+            "expression": "DIVIDE(SUM(Fact_Quality[PipelineOK]), SUM(Fact_Quality[PipelineRuns]))",
+            "lineageTag": "34df8729-59b7-471d-b674-dff75701635e",
+            "formatString": "0%"
+          },
+          {
+            "name": "Unit Test Pass Rate",
+            "expression": "DIVIDE(SUM(Fact_Quality[UnitPassed]), SUM(Fact_Quality[UnitTests]))",
+            "lineageTag": "83899359-6f2e-492c-b062-3f086498ad09",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "QA Test Pass Rate",
+            "expression": "DIVIDE(SUM(Fact_Quality[QAPassed]), SUM(Fact_Quality[QATests]))",
+            "lineageTag": "3d90d231-6fa4-4237-b0d9-3b2c1a64bca5",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Automation % in QA",
+            "expression": "DIVIDE(SUM(Fact_Quality[TestsAutomated]), SUM(Fact_Quality[TestsTotal]))",
+            "lineageTag": "a5b222e6-eb7a-4ef4-9c1e-a8554d6a6933",
+            "formatString": "0%"
+          },
+          {
+            "name": "Unit Test Coverage",
+            "expression": "DIVIDE(SUM(Fact_Quality[CoveredLines]), SUM(Fact_Quality[TotalLines]))",
+            "lineageTag": "a5fbd5bf-27d0-44c4-a941-cc0255ad43d2",
+            "formatString": "0%"
+          },
+          {
+            "name": "Tech Debt %",
+            "expression": "AVERAGE(Fact_Quality[TechDebtPct]) / 100",
+            "lineageTag": "7ad9a9bf-a9d2-4365-8c53-a77f267fcdc9",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Maintainability Score",
+            "expression": "AVERAGE(Fact_Quality[MaintScore])",
+            "lineageTag": "bdc0b250-c11e-48b5-b8c0-8ff2fe99f083",
+            "formatString": "0.0"
+          }
+        ]
+      },
+      {
+        "name": "Fact_Incidents",
+        "lineageTag": "eb35899d-fed8-43c4-a5f9-d7c3428e7cf0",
+        "columns": [
+          {
+            "name": "DateKey",
+            "dataType": "int64",
+            "sourceColumn": "DateKey",
+            "lineageTag": "d587a87d-68f5-4299-ac8f-d64c4a48479b",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Severity",
+            "dataType": "string",
+            "sourceColumn": "Severity",
+            "lineageTag": "fbd11169-0ab9-4beb-ad1f-59cbe2dfbffa",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Incidents",
+            "dataType": "int64",
+            "sourceColumn": "Incidents",
+            "lineageTag": "1a608a74-9907-44e1-8608-9842b8aa5718",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "DetectHrsSum",
+            "dataType": "double",
+            "sourceColumn": "DetectHrsSum",
+            "lineageTag": "76b2eb01-6a6a-43f6-84ac-a6934bc12c0a",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "RecoverHrsSum",
+            "dataType": "double",
+            "sourceColumn": "RecoverHrsSum",
+            "lineageTag": "97382986-31e1-4522-affc-e26e18d7ddb9",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "VulnsDetected",
+            "dataType": "int64",
+            "sourceColumn": "VulnsDetected",
+            "lineageTag": "15c5b398-3ca3-4b92-b691-e85823bc4a13",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "VulnsFixed",
+            "dataType": "int64",
+            "sourceColumn": "VulnsFixed",
+            "lineageTag": "32890d74-976c-40d5-89e0-87a9432f45a9",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "VulnFixDaysSum",
+            "dataType": "double",
+            "sourceColumn": "VulnFixDaysSum",
+            "lineageTag": "84220644-99d2-454e-a45b-9f4ac97e7ce4",
+            "summarizeBy": "sum"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Fact_Incidents",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": "let\n    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText(\"lVhLkuUoDLxLrTscIAGGc8xyopdzhTn/YMnoA3JHzILnei5noVSmhFx///0DCVrKqf78+vnrn3/zvNC6+vysl3x/VrrSz+9fOwTm5Vnlas9DSJh1E/q8e2JwXujpQU+Xco3nMtfzG3x2P0HPr58fAWYc88dGG+LaCS80oAw7oedG84Rg3jwh8P7VdtFu5boNZsxvJwTf6DPnrfBuoImLQItPrrRRzXQRPvUqFjR2PrQnfWpsECAWHd4lN0q16JPm1xNj+JAo94VWn+75DOVTeIvGoG74kNQKgrbzqcSne8NFkEXopiTnzrwkBxFE+CCJiYmSUN+7pTu/LVBRk5J3MmMXn271mR+xPs3FlgLEkqKSq3OljMufcaUgGPSh1XQVq88dhiZ8OGPV6wPJgw6/lYOP97VAtCEMtRBomdYAg6sW2AGzIYAlVH0WxlZAg7aoWQgRKZ/u3CJC1RXQjDUHEK2g197JY+4AIwoh71MdIai2WQnIdIRni9I8qDlCgHEFPZC0VojQBlc45bcXFQMMamjP0yVx416h3S5xC1RU1cp9o/sKMqpiCjs27sFBAFHHIad8eMflACMCseOwSQkRKQg3WnwHHw1V2jytbDOHZwUxn/FpODwrKKmF5ES5fWhj4wNcQX0XKAKJQG9f7I4Q1ZWCzgriGPOX4dAWEJOvi7TmoLsU5K1jD+o4UImUSUEUWNFTC1YDMHarLgVn+WSKED/ZnOXzurjZ0HqIWeUz2GzgRpfcXAqO6kF+GmU+QLa16TuIKRYnfdJZCDXb68j0Kc6CSDN4e/twxw90l+gFMuoMltTRaZZOSYfX0p+bmyDUa4Xi7+4ArgFiWa2vuJKvgWiXxZXFfw8g1GKz++TNaTx8/IlLNk7Taby4yToXO1kLRKThkQD4gDMgCEDm3KFkqD2RJ2DTpwukSBr8dpogfBvobpZwB4ggpKlxBoBfF1ZgNMicIDEacAq2Ar09mzsSB6gdfrC5PRvutyvf2mxagNE2kNYsZPLsGpRg1GrIh4zDZBtbTSXWpn+xEYRarZHVqtMGAsQqm5tyNU1SfFwjwJwd2hnNzfs155iMt80IECpN1bpeyoDjvyDK5q16tEa7w8AMm8QtLPuNqgX1yGj4fXoKArYBAj6lWYhlMx704fbWBHt4CqZIAjpL4bqgtxnUnUuXyGIuUPcWkHQAfVdxWoL5VwEP313flU0HiDDKJXMDQM/f5Gy+7+1cbtFlrWZ3EYS6rGne3jVs+QtCuYzzXyVUEyem7Bg3CLk3sJb6N5dQF0EoF3ZVdbpEeyyPiV/A6lJ8xozHQGpYx7O3xiwkG4utsOUzpJLrTqUcFnODliBW7b/vd8NTQVsugin7SGvnjOoCA/i/VAD2ykc5lFQVCBDStdgtyTXlmeIWYLRaBivpjTzZ//4P\", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [#\"DateKey\" = _t, #\"Severity\" = _t, #\"Incidents\" = _t, #\"DetectHrsSum\" = _t, #\"RecoverHrsSum\" = _t, #\"VulnsDetected\" = _t, #\"VulnsFixed\" = _t, #\"VulnFixDaysSum\" = _t]),\n    #\"Changed Type\" = Table.TransformColumnTypes(Source,{{\"DateKey\", Int64.Type}, {\"Severity\", type text}, {\"Incidents\", Int64.Type}, {\"DetectHrsSum\", type number}, {\"RecoverHrsSum\", type number}, {\"VulnsDetected\", Int64.Type}, {\"VulnsFixed\", Int64.Type}, {\"VulnFixDaysSum\", type number}})\nin\n    #\"Changed Type\""
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "MTTD (hrs)",
+            "expression": "DIVIDE(SUM(Fact_Incidents[DetectHrsSum]), SUM(Fact_Incidents[Incidents]))",
+            "lineageTag": "e9933b7c-0024-4781-be57-78979ef8d7a2",
+            "formatString": "0.0"
+          },
+          {
+            "name": "MTTR (hrs)",
+            "expression": "DIVIDE(SUM(Fact_Incidents[RecoverHrsSum]), SUM(Fact_Incidents[Incidents]))",
+            "lineageTag": "8143f076-7274-4f06-b17f-5969cca8bc24",
+            "formatString": "0.0"
+          },
+          {
+            "name": "Incidents",
+            "expression": "SUM(Fact_Incidents[Incidents])",
+            "lineageTag": "0c5d9293-4c5d-4ee0-92f1-fa04f4d6d627",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Change Failure Rate",
+            "expression": "DIVIDE(SUM(Fact_SDLC_Flow[FailedChanges]), SUM(Fact_SDLC_Flow[Changes]))",
+            "lineageTag": "7bedb75c-4f71-4d62-be8d-56beba16b883",
+            "formatString": "0%"
+          },
+          {
+            "name": "Vuln Remediation (days)",
+            "expression": "DIVIDE(SUM(Fact_Incidents[VulnFixDaysSum]), SUM(Fact_Incidents[VulnsFixed]))",
+            "lineageTag": "8347444b-c43e-4d41-8d47-27ddbc626535",
+            "formatString": "0.0"
+          },
+          {
+            "name": "Vulns Fixed",
+            "expression": "SUM(Fact_Incidents[VulnsFixed])",
+            "lineageTag": "f3abe467-4b98-48a4-af5e-d70bdc751840",
+            "formatString": "#,0"
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "name": "95dc2bad-c6e7-4efd-813d-4e904954b3dd",
+        "fromTable": "Fact_Adoption",
+        "fromColumn": "DateKey",
+        "toTable": "Dim_Date",
+        "toColumn": "DateKey"
+      },
+      {
+        "name": "4f325e2b-a1ed-42a0-b7cc-57ca5db42824",
+        "fromTable": "Fact_Adoption",
+        "fromColumn": "POD",
+        "toTable": "Dim_Team_POD",
+        "toColumn": "POD"
+      },
+      {
+        "name": "11b29c99-1539-4f1e-9dca-602c90b949bf",
+        "fromTable": "Fact_Adoption",
+        "fromColumn": "Persona",
+        "toTable": "Dim_Persona",
+        "toColumn": "Persona"
+      },
+      {
+        "name": "cfe7f16b-a397-4ea6-b268-4066f8d49a4c",
+        "fromTable": "Fact_Jira_Delivery",
+        "fromColumn": "DateKey",
+        "toTable": "Dim_Date",
+        "toColumn": "DateKey"
+      },
+      {
+        "name": "98cbcc2e-3928-441e-b12c-1143cba7deb7",
+        "fromTable": "Fact_Jira_Delivery",
+        "fromColumn": "POD",
+        "toTable": "Dim_Team_POD",
+        "toColumn": "POD"
+      },
+      {
+        "name": "11e158a3-aefe-4963-b2d6-bcc65752b41b",
+        "fromTable": "Fact_SDLC_Flow",
+        "fromColumn": "DateKey",
+        "toTable": "Dim_Date",
+        "toColumn": "DateKey"
+      },
+      {
+        "name": "d88bff27-7264-4aae-a557-20c52d7c2aae",
+        "fromTable": "Fact_SDLC_Flow",
+        "fromColumn": "Repo",
+        "toTable": "Dim_Repo",
+        "toColumn": "Repo"
+      },
+      {
+        "name": "b8dc4fe5-9f6a-44b3-93e0-63b343fa50b2",
+        "fromTable": "Fact_Quality",
+        "fromColumn": "DateKey",
+        "toTable": "Dim_Date",
+        "toColumn": "DateKey"
+      },
+      {
+        "name": "86a5a773-29d7-4720-9f15-0dcff404683c",
+        "fromTable": "Fact_Quality",
+        "fromColumn": "Repo",
+        "toTable": "Dim_Repo",
+        "toColumn": "Repo"
+      },
+      {
+        "name": "c950864e-e934-4c07-b1c1-719f88e52d88",
+        "fromTable": "Fact_Incidents",
+        "fromColumn": "DateKey",
+        "toTable": "Dim_Date",
+        "toColumn": "DateKey"
+      },
+      {
+        "name": "db64df7f-c4c9-448f-9960-59cc6f09de30",
+        "fromTable": "Dim_User",
+        "fromColumn": "POD",
+        "toTable": "Dim_Team_POD",
+        "toColumn": "POD"
+      }
+    ],
+    "annotations": [
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"Dim_Date\", \"Dim_Team_POD\", \"Dim_Persona\", \"Dim_User\", \"Dim_Repo\", \"Fact_Adoption\", \"Fact_Jira_Delivery\", \"Fact_SDLC_Flow\", \"Fact_Quality\", \"Fact_Incidents\"]"
+      },
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "0"
+      }
+    ]
+  }
+}

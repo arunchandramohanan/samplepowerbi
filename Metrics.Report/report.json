@@ -1,0 +1,766 @@
+{
+  "config": "{\"version\": \"5.43\", \"themeCollection\": {\"baseTheme\": {\"name\": \"CY24SU06\", \"version\": \"5.43\", \"type\": 2}, \"customTheme\": {\"name\": \"BMOTheme.json\", \"version\": \"5.43\", \"type\": 1}}, \"activeSectionIndex\": 0, \"linguisticSchemaSyncVersion\": 2, \"settings\": {\"useNewFilterPaneExperience\": true, \"allowChangeFilterTypes\": true, \"useStylableVisualContainerHeader\": true}}",
+  "layoutOptimization": 0,
+  "resourcePackages": [
+    {
+      "resourcePackage": {
+        "disabled": false,
+        "name": "SharedResources",
+        "type": 2,
+        "items": [
+          {
+            "name": "CY24SU06",
+            "path": "BaseThemes/CY24SU06.json",
+            "type": 202
+          }
+        ]
+      }
+    },
+    {
+      "resourcePackage": {
+        "disabled": false,
+        "name": "RegisteredResources",
+        "type": 1,
+        "items": [
+          {
+            "name": "BMOTheme.json",
+            "path": "BMOTheme.json",
+            "type": 202
+          }
+        ]
+      }
+    }
+  ],
+  "sections": [
+    {
+      "config": "{}",
+      "displayName": "Executive Summary",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.0,
+      "width": 1280.0,
+      "name": "s0",
+      "ordinal": 0,
+      "visualContainers": [
+        {
+          "config": "{\"name\": \"71a58a8ebfc846cf9eb2\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 8, \"width\": 640, \"height\": 52, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Commercial Banking \\u00b7 SDLC Metrics \\u2014 Executive Summary\", \"textStyle\": {\"fontSize\": \"15pt\", \"color\": \"#005587\", \"fontWeight\": \"bold\"}}]}, {\"textRuns\": [{\"value\": \"GenAI-enabled delivery across 6 PODs \\u00b7 Jan\\u2013Jun 2026 \\u00b7 mock data for design review\", \"textStyle\": {\"fontSize\": \"9pt\", \"color\": \"#5A6B7A\"}}]}]}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 16,
+          "y": 8,
+          "z": 0,
+          "width": 640,
+          "height": 52
+        },
+        {
+          "config": "{\"name\": \"7b52f77efc774a2da360\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 960, \"y\": 10, \"width\": 148, \"height\": 46, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"Dim_Team_POD.POD\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Team_POD\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"POD\"}, \"Name\": \"Dim_Team_POD.POD\", \"NativeReferenceName\": \"POD\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Team / POD'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"Literal\": {\"Value\": \"'#5A6B7A'\"}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9D\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 960,
+          "y": 10,
+          "z": 1,
+          "width": 148,
+          "height": 46
+        },
+        {
+          "config": "{\"name\": \"e10b936832b84d5bb078\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1116, \"y\": 10, \"width\": 148, \"height\": 46, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"Dim_Date.Month\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Date\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Month\"}, \"Name\": \"Dim_Date.Month\", \"NativeReferenceName\": \"Month\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Month'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"Literal\": {\"Value\": \"'#5A6B7A'\"}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9D\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 1116,
+          "y": 10,
+          "z": 2,
+          "width": 148,
+          "height": 46
+        },
+        {
+          "config": "{\"name\": \"537818ed983c4fefa0f1\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16.0, \"y\": 68, \"width\": 198, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_Jira_Delivery.Sprint Velocity\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_Jira_Delivery\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Sprint Velocity\"}, \"Name\": \"Fact_Jira_Delivery.Sprint Velocity\", \"NativeReferenceName\": \"Sprint Velocity\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Sprint Velocity (pts)'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 16.0,
+          "y": 68,
+          "z": 3,
+          "width": 198,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"e180bf6109a64ef8bb9b\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 226.0, \"y\": 68, \"width\": 198, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_SDLC_Flow.Deployment Frequency (wk)\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_SDLC_Flow\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Deployment Frequency (wk)\"}, \"Name\": \"Fact_SDLC_Flow.Deployment Frequency (wk)\", \"NativeReferenceName\": \"Deployment Frequency (wk)\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Deploys / Week'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 226.0,
+          "y": 68,
+          "z": 4,
+          "width": 198,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"7e101aa385c64a33a6bb\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 436.0, \"y\": 68, \"width\": 198, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_SDLC_Flow.Lead Time to Change (hrs)\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_SDLC_Flow\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Lead Time to Change (hrs)\"}, \"Name\": \"Fact_SDLC_Flow.Lead Time to Change (hrs)\", \"NativeReferenceName\": \"Lead Time to Change (hrs)\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Lead Time (hrs)'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 436.0,
+          "y": 68,
+          "z": 5,
+          "width": 198,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"c55e93cacff6432f93d1\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 646.0, \"y\": 68, \"width\": 198, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_Incidents.Change Failure Rate\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_Incidents\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Change Failure Rate\"}, \"Name\": \"Fact_Incidents.Change Failure Rate\", \"NativeReferenceName\": \"Change Failure Rate\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Change Failure Rate'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 646.0,
+          "y": 68,
+          "z": 6,
+          "width": 198,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"9f11b0dbe41f4d079c72\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 856.0, \"y\": 68, \"width\": 198, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_Quality.Unit Test Coverage\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_Quality\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Unit Test Coverage\"}, \"Name\": \"Fact_Quality.Unit Test Coverage\", \"NativeReferenceName\": \"Unit Test Coverage\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Unit Test Coverage'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 856.0,
+          "y": 68,
+          "z": 7,
+          "width": 198,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"cd92cd5155e2494c85de\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1066.0, \"y\": 68, \"width\": 198, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_Adoption.PODs Adoption %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_Adoption\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"PODs Adoption %\"}, \"Name\": \"Fact_Adoption.PODs Adoption %\", \"NativeReferenceName\": \"PODs Adoption %\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'PODs on GenAI'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 1066.0,
+          "y": 68,
+          "z": 8,
+          "width": 198,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"1cdefd17ac884b659637\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 176, \"width\": 618, \"height\": 528, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"lineStackedColumnComboChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Dim_Date.Sprint\"}], \"Y\": [{\"queryRef\": \"Fact_Jira_Delivery.Sprint Velocity\"}, {\"queryRef\": \"Fact_Jira_Delivery.Spilled Points\"}], \"Y2\": [{\"queryRef\": \"Fact_Jira_Delivery.Velocity 3-Sprint Avg\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Date\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"Fact_Jira_Delivery\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Sprint\"}, \"Name\": \"Dim_Date.Sprint\", \"NativeReferenceName\": \"Sprint\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Sprint Velocity\"}, \"Name\": \"Fact_Jira_Delivery.Sprint Velocity\", \"NativeReferenceName\": \"Sprint Velocity\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Spilled Points\"}, \"Name\": \"Fact_Jira_Delivery.Spilled Points\", \"NativeReferenceName\": \"Spilled Points\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Velocity 3-Sprint Avg\"}, \"Name\": \"Fact_Jira_Delivery.Velocity 3-Sprint Avg\", \"NativeReferenceName\": \"Velocity 3-Sprint Avg\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Sprint\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Velocity by Sprint vs 3-Sprint Rolling Avg'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 16,
+          "y": 176,
+          "z": 9,
+          "width": 618,
+          "height": 528
+        },
+        {
+          "config": "{\"name\": \"8173f8fd7e7f42f7bde6\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 646, \"y\": 176, \"width\": 618, \"height\": 528, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Dim_Date.WeekStart\"}], \"Y\": [{\"queryRef\": \"Fact_SDLC_Flow.Lead Time to Change (hrs)\"}, {\"queryRef\": \"Fact_SDLC_Flow.PR Cycle Time (hrs)\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Date\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"Fact_SDLC_Flow\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"WeekStart\"}, \"Name\": \"Dim_Date.WeekStart\", \"NativeReferenceName\": \"WeekStart\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Lead Time to Change (hrs)\"}, \"Name\": \"Fact_SDLC_Flow.Lead Time to Change (hrs)\", \"NativeReferenceName\": \"Lead Time to Change (hrs)\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"PR Cycle Time (hrs)\"}, \"Name\": \"Fact_SDLC_Flow.PR Cycle Time (hrs)\", \"NativeReferenceName\": \"PR Cycle Time (hrs)\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"WeekStart\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'DORA \\u2014 Lead Time & PR Cycle (hrs) by Week'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 646,
+          "y": 176,
+          "z": 10,
+          "width": 618,
+          "height": 528
+        }
+      ]
+    },
+    {
+      "config": "{}",
+      "displayName": "PM · Delivery & Flow",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.0,
+      "width": 1280.0,
+      "name": "s1",
+      "ordinal": 1,
+      "visualContainers": [
+        {
+          "config": "{\"name\": \"639a34f0301b4243ba51\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 8, \"width\": 640, \"height\": 52, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Delivery & Flow \\u2014 PM\", \"textStyle\": {\"fontSize\": \"15pt\", \"color\": \"#005587\", \"fontWeight\": \"bold\"}}]}, {\"textRuns\": [{\"value\": \"Are we delivering faster and more predictably?\", \"textStyle\": {\"fontSize\": \"9pt\", \"color\": \"#5A6B7A\"}}]}]}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 16,
+          "y": 8,
+          "z": 0,
+          "width": 640,
+          "height": 52
+        },
+        {
+          "config": "{\"name\": \"62898a3874f54f00a80a\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 804, \"y\": 10, \"width\": 148, \"height\": 46, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"Dim_Team_POD.POD\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Team_POD\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"POD\"}, \"Name\": \"Dim_Team_POD.POD\", \"NativeReferenceName\": \"POD\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Team / POD'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"Literal\": {\"Value\": \"'#5A6B7A'\"}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9D\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 804,
+          "y": 10,
+          "z": 1,
+          "width": 148,
+          "height": 46
+        },
+        {
+          "config": "{\"name\": \"e4201ff03de94db6978b\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 960, \"y\": 10, \"width\": 148, \"height\": 46, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"Dim_Date.Sprint\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Date\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Sprint\"}, \"Name\": \"Dim_Date.Sprint\", \"NativeReferenceName\": \"Sprint\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Sprint'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"Literal\": {\"Value\": \"'#5A6B7A'\"}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9D\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 960,
+          "y": 10,
+          "z": 2,
+          "width": 148,
+          "height": 46
+        },
+        {
+          "config": "{\"name\": \"697f2f3297e449c9ad12\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1116, \"y\": 10, \"width\": 148, \"height\": 46, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"Dim_Team_POD.Manager\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Team_POD\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Manager\"}, \"Name\": \"Dim_Team_POD.Manager\", \"NativeReferenceName\": \"Manager\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Manager'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"Literal\": {\"Value\": \"'#5A6B7A'\"}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9D\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 1116,
+          "y": 10,
+          "z": 3,
+          "width": 148,
+          "height": 46
+        },
+        {
+          "config": "{\"name\": \"cc837fca65e644ff8951\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16.0, \"y\": 68, \"width\": 240, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_Jira_Delivery.Sprint Velocity\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_Jira_Delivery\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Sprint Velocity\"}, \"Name\": \"Fact_Jira_Delivery.Sprint Velocity\", \"NativeReferenceName\": \"Sprint Velocity\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Sprint Velocity (pts)'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 16.0,
+          "y": 68,
+          "z": 4,
+          "width": 240,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"69b59cc7f1fe4927a287\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 268.0, \"y\": 68, \"width\": 240, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_SDLC_Flow.Deployment Frequency (wk)\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_SDLC_Flow\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Deployment Frequency (wk)\"}, \"Name\": \"Fact_SDLC_Flow.Deployment Frequency (wk)\", \"NativeReferenceName\": \"Deployment Frequency (wk)\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Deploys / Week'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 268.0,
+          "y": 68,
+          "z": 5,
+          "width": 240,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"930a247de6814299925c\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 520.0, \"y\": 68, \"width\": 240, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_SDLC_Flow.Lead Time to Change (hrs)\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_SDLC_Flow\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Lead Time to Change (hrs)\"}, \"Name\": \"Fact_SDLC_Flow.Lead Time to Change (hrs)\", \"NativeReferenceName\": \"Lead Time to Change (hrs)\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Lead Time (hrs)'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 520.0,
+          "y": 68,
+          "z": 6,
+          "width": 240,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"f4479bcadeb84649aa2f\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 772.0, \"y\": 68, \"width\": 240, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_Jira_Delivery.Commitment Ratio\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_Jira_Delivery\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Commitment Ratio\"}, \"Name\": \"Fact_Jira_Delivery.Commitment Ratio\", \"NativeReferenceName\": \"Commitment Ratio\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Commitment Ratio'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 772.0,
+          "y": 68,
+          "z": 7,
+          "width": 240,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"233c5eac5f3140ac8c6a\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1024.0, \"y\": 68, \"width\": 240, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_Adoption.PODs Adoption %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_Adoption\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"PODs Adoption %\"}, \"Name\": \"Fact_Adoption.PODs Adoption %\", \"NativeReferenceName\": \"PODs Adoption %\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'PODs on GenAI'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 1024.0,
+          "y": 68,
+          "z": 8,
+          "width": 240,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"8b5bd1b8e58342ceba43\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 176, \"width\": 408, \"height\": 258, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"lineStackedColumnComboChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Dim_Date.Sprint\"}], \"Y\": [{\"queryRef\": \"Fact_Jira_Delivery.Sprint Velocity\"}, {\"queryRef\": \"Fact_Jira_Delivery.Spilled Points\"}], \"Y2\": [{\"queryRef\": \"Fact_Jira_Delivery.Velocity 3-Sprint Avg\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Date\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"Fact_Jira_Delivery\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Sprint\"}, \"Name\": \"Dim_Date.Sprint\", \"NativeReferenceName\": \"Sprint\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Sprint Velocity\"}, \"Name\": \"Fact_Jira_Delivery.Sprint Velocity\", \"NativeReferenceName\": \"Sprint Velocity\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Spilled Points\"}, \"Name\": \"Fact_Jira_Delivery.Spilled Points\", \"NativeReferenceName\": \"Spilled Points\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Velocity 3-Sprint Avg\"}, \"Name\": \"Fact_Jira_Delivery.Velocity 3-Sprint Avg\", \"NativeReferenceName\": \"Velocity 3-Sprint Avg\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Sprint\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Velocity Trend by Sprint (completed vs spillover + rolling avg)'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 16,
+          "y": 176,
+          "z": 9,
+          "width": 408,
+          "height": 258
+        },
+        {
+          "config": "{\"name\": \"a798dea8e5724f559c02\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 436, \"y\": 176, \"width\": 408, \"height\": 258, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Dim_Date.WeekStart\"}], \"Y\": [{\"queryRef\": \"Fact_SDLC_Flow.Deployments\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Date\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"Fact_SDLC_Flow\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"WeekStart\"}, \"Name\": \"Dim_Date.WeekStart\", \"NativeReferenceName\": \"WeekStart\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Deployments\"}, \"Name\": \"Fact_SDLC_Flow.Deployments\", \"NativeReferenceName\": \"Deployments\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"WeekStart\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Deployment Frequency by Week'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 436,
+          "y": 176,
+          "z": 10,
+          "width": 408,
+          "height": 258
+        },
+        {
+          "config": "{\"name\": \"5afde10ba9494c558b04\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 856, \"y\": 176, \"width\": 408, \"height\": 258, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Dim_Date.WeekStart\"}], \"Y\": [{\"queryRef\": \"Fact_SDLC_Flow.Lead Time to Change (hrs)\"}, {\"queryRef\": \"Fact_SDLC_Flow.PR Cycle Time (hrs)\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Date\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"Fact_SDLC_Flow\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"WeekStart\"}, \"Name\": \"Dim_Date.WeekStart\", \"NativeReferenceName\": \"WeekStart\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Lead Time to Change (hrs)\"}, \"Name\": \"Fact_SDLC_Flow.Lead Time to Change (hrs)\", \"NativeReferenceName\": \"Lead Time to Change (hrs)\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"PR Cycle Time (hrs)\"}, \"Name\": \"Fact_SDLC_Flow.PR Cycle Time (hrs)\", \"NativeReferenceName\": \"PR Cycle Time (hrs)\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"WeekStart\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Lead Time & PR Cycle (hrs)'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 856,
+          "y": 176,
+          "z": 11,
+          "width": 408,
+          "height": 258
+        },
+        {
+          "config": "{\"name\": \"992bba4c9a73429fb53c\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 446, \"width\": 618, \"height\": 258, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"clusteredColumnChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Dim_Date.Sprint\"}], \"Y\": [{\"queryRef\": \"Fact_Jira_Delivery.Commitment Ratio\"}, {\"queryRef\": \"Fact_Jira_Delivery.Spillover Rate\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Date\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"Fact_Jira_Delivery\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Sprint\"}, \"Name\": \"Dim_Date.Sprint\", \"NativeReferenceName\": \"Sprint\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Commitment Ratio\"}, \"Name\": \"Fact_Jira_Delivery.Commitment Ratio\", \"NativeReferenceName\": \"Commitment Ratio\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Spillover Rate\"}, \"Name\": \"Fact_Jira_Delivery.Spillover Rate\", \"NativeReferenceName\": \"Spillover Rate\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Sprint\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Commitment vs Spillover by Sprint'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 16,
+          "y": 446,
+          "z": 12,
+          "width": 618,
+          "height": 258
+        },
+        {
+          "config": "{\"name\": \"3a5237dd83114afbb443\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 646, \"y\": 446, \"width\": 618, \"height\": 258, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Dim_Team_POD.POD\"}], \"Y\": [{\"queryRef\": \"Fact_Adoption.Persona Adoption %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Team_POD\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"Fact_Adoption\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"POD\"}, \"Name\": \"Dim_Team_POD.POD\", \"NativeReferenceName\": \"POD\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Persona Adoption %\"}, \"Name\": \"Fact_Adoption.Persona Adoption %\", \"NativeReferenceName\": \"Persona Adoption %\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"POD\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'GenAI Adoption by POD (active \\u00f7 licensed)'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 646,
+          "y": 446,
+          "z": 13,
+          "width": 618,
+          "height": 258
+        }
+      ]
+    },
+    {
+      "config": "{}",
+      "displayName": "BA · Requirements Quality",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.0,
+      "width": 1280.0,
+      "name": "s2",
+      "ordinal": 2,
+      "visualContainers": [
+        {
+          "config": "{\"name\": \"c7277a8e0bd345a3986a\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 8, \"width\": 640, \"height\": 52, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Requirements Quality \\u2014 BA\", \"textStyle\": {\"fontSize\": \"15pt\", \"color\": \"#005587\", \"fontWeight\": \"bold\"}}]}, {\"textRuns\": [{\"value\": \"Are requirements clear, stable and well-formed?\", \"textStyle\": {\"fontSize\": \"9pt\", \"color\": \"#5A6B7A\"}}]}]}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 16,
+          "y": 8,
+          "z": 0,
+          "width": 640,
+          "height": 52
+        },
+        {
+          "config": "{\"name\": \"d47d00a814d04f11a7e3\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 960, \"y\": 10, \"width\": 148, \"height\": 46, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"Dim_Team_POD.POD\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Team_POD\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"POD\"}, \"Name\": \"Dim_Team_POD.POD\", \"NativeReferenceName\": \"POD\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Team / POD'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"Literal\": {\"Value\": \"'#5A6B7A'\"}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9D\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 960,
+          "y": 10,
+          "z": 1,
+          "width": 148,
+          "height": 46
+        },
+        {
+          "config": "{\"name\": \"a82272b6e7944b67bd13\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1116, \"y\": 10, \"width\": 148, \"height\": 46, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"Dim_Date.Sprint\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Date\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Sprint\"}, \"Name\": \"Dim_Date.Sprint\", \"NativeReferenceName\": \"Sprint\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Sprint'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"Literal\": {\"Value\": \"'#5A6B7A'\"}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9D\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 1116,
+          "y": 10,
+          "z": 2,
+          "width": 148,
+          "height": 46
+        },
+        {
+          "config": "{\"name\": \"960ab18abbaa499bad6d\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16.0, \"y\": 68, \"width\": 303, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_Jira_Delivery.Requirements Clarity Index\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_Jira_Delivery\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Requirements Clarity Index\"}, \"Name\": \"Fact_Jira_Delivery.Requirements Clarity Index\", \"NativeReferenceName\": \"Requirements Clarity Index\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Clarity Index (0\\u2013100)'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 16.0,
+          "y": 68,
+          "z": 3,
+          "width": 303,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"ccd86960ff4e439b8b8d\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 331.0, \"y\": 68, \"width\": 303, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_Jira_Delivery.Requirements Stability Index\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_Jira_Delivery\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Requirements Stability Index\"}, \"Name\": \"Fact_Jira_Delivery.Requirements Stability Index\", \"NativeReferenceName\": \"Requirements Stability Index\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Stability Index (0\\u20131)'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 331.0,
+          "y": 68,
+          "z": 4,
+          "width": 303,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"67fdb091d8b7496c81f3\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 646.0, \"y\": 68, \"width\": 303, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_Jira_Delivery.Story Point Health\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_Jira_Delivery\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Story Point Health\"}, \"Name\": \"Fact_Jira_Delivery.Story Point Health\", \"NativeReferenceName\": \"Story Point Health\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Story Point Health'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 646.0,
+          "y": 68,
+          "z": 5,
+          "width": 303,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"ce64b5faac2941469abe\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 961.0, \"y\": 68, \"width\": 303, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_Jira_Delivery.AI-Authored Story %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_Jira_Delivery\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"AI-Authored Story %\"}, \"Name\": \"Fact_Jira_Delivery.AI-Authored Story %\", \"NativeReferenceName\": \"AI-Authored Story %\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'AI-Authored Stories'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 961.0,
+          "y": 68,
+          "z": 6,
+          "width": 303,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"3d4e4b07167a40f1ad5d\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 176, \"width\": 618, \"height\": 258, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Dim_Date.Sprint\"}], \"Y\": [{\"queryRef\": \"Fact_Jira_Delivery.Requirements Clarity Index\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Date\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"Fact_Jira_Delivery\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Sprint\"}, \"Name\": \"Dim_Date.Sprint\", \"NativeReferenceName\": \"Sprint\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Requirements Clarity Index\"}, \"Name\": \"Fact_Jira_Delivery.Requirements Clarity Index\", \"NativeReferenceName\": \"Requirements Clarity Index\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Sprint\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Requirements Clarity Index by Sprint'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 16,
+          "y": 176,
+          "z": 7,
+          "width": 618,
+          "height": 258
+        },
+        {
+          "config": "{\"name\": \"6f11ef686031404bb924\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 646, \"y\": 176, \"width\": 618, \"height\": 258, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Dim_Date.Sprint\"}], \"Y\": [{\"queryRef\": \"Fact_Jira_Delivery.Requirements Stability Index\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Date\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"Fact_Jira_Delivery\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Sprint\"}, \"Name\": \"Dim_Date.Sprint\", \"NativeReferenceName\": \"Sprint\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Requirements Stability Index\"}, \"Name\": \"Fact_Jira_Delivery.Requirements Stability Index\", \"NativeReferenceName\": \"Requirements Stability Index\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Sprint\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Requirements Stability Index by Sprint'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 646,
+          "y": 176,
+          "z": 8,
+          "width": 618,
+          "height": 258
+        },
+        {
+          "config": "{\"name\": \"85bed2688a5b48ae9773\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 446, \"width\": 618, \"height\": 258, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"stackedBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Dim_Date.Sprint\"}], \"Y\": [{\"queryRef\": \"Fact_Jira_Delivery.Well-Sized Stories\"}, {\"queryRef\": \"Fact_Jira_Delivery.Needs-Grooming Stories\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Date\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"Fact_Jira_Delivery\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Sprint\"}, \"Name\": \"Dim_Date.Sprint\", \"NativeReferenceName\": \"Sprint\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Well-Sized Stories\"}, \"Name\": \"Fact_Jira_Delivery.Well-Sized Stories\", \"NativeReferenceName\": \"Well-Sized Stories\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Needs-Grooming Stories\"}, \"Name\": \"Fact_Jira_Delivery.Needs-Grooming Stories\", \"NativeReferenceName\": \"Needs-Grooming Stories\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Sprint\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Story Point Health by Sprint (well-sized vs needs grooming)'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 16,
+          "y": 446,
+          "z": 9,
+          "width": 618,
+          "height": 258
+        },
+        {
+          "config": "{\"name\": \"1832b0a434ff4e0a88cd\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 646, \"y\": 446, \"width\": 618, \"height\": 258, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"clusteredColumnChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Dim_Date.Sprint\"}], \"Y\": [{\"queryRef\": \"Fact_Jira_Delivery.AI-Authored Stories\"}, {\"queryRef\": \"Fact_Jira_Delivery.Manual Stories\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Date\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"Fact_Jira_Delivery\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Sprint\"}, \"Name\": \"Dim_Date.Sprint\", \"NativeReferenceName\": \"Sprint\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"AI-Authored Stories\"}, \"Name\": \"Fact_Jira_Delivery.AI-Authored Stories\", \"NativeReferenceName\": \"AI-Authored Stories\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Manual Stories\"}, \"Name\": \"Fact_Jira_Delivery.Manual Stories\", \"NativeReferenceName\": \"Manual Stories\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Sprint\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'AI-Authored vs Manual Stories by Sprint'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 646,
+          "y": 446,
+          "z": 10,
+          "width": 618,
+          "height": 258
+        }
+      ]
+    },
+    {
+      "config": "{}",
+      "displayName": "Dev · Engineering Throughput",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.0,
+      "width": 1280.0,
+      "name": "s3",
+      "ordinal": 3,
+      "visualContainers": [
+        {
+          "config": "{\"name\": \"ab78c28dba4f48bca783\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 8, \"width\": 640, \"height\": 52, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Engineering Throughput \\u2014 Developer\", \"textStyle\": {\"fontSize\": \"15pt\", \"color\": \"#005587\", \"fontWeight\": \"bold\"}}]}, {\"textRuns\": [{\"value\": \"How healthy is code flow and build quality?\", \"textStyle\": {\"fontSize\": \"9pt\", \"color\": \"#5A6B7A\"}}]}]}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 16,
+          "y": 8,
+          "z": 0,
+          "width": 640,
+          "height": 52
+        },
+        {
+          "config": "{\"name\": \"43d97d86442d42e6b104\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 960, \"y\": 10, \"width\": 148, \"height\": 46, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"Dim_Repo.Repo\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Repo\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Repo\"}, \"Name\": \"Dim_Repo.Repo\", \"NativeReferenceName\": \"Repo\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Repo'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"Literal\": {\"Value\": \"'#5A6B7A'\"}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9D\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 960,
+          "y": 10,
+          "z": 1,
+          "width": 148,
+          "height": 46
+        },
+        {
+          "config": "{\"name\": \"bf0c2d730d594f5d91e7\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1116, \"y\": 10, \"width\": 148, \"height\": 46, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"Dim_Date.Month\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Date\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Month\"}, \"Name\": \"Dim_Date.Month\", \"NativeReferenceName\": \"Month\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Month'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"Literal\": {\"Value\": \"'#5A6B7A'\"}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9D\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 1116,
+          "y": 10,
+          "z": 2,
+          "width": 148,
+          "height": 46
+        },
+        {
+          "config": "{\"name\": \"350cf1079f8b40b1b447\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16.0, \"y\": 68, \"width\": 303, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_SDLC_Flow.PR Cycle Time (hrs)\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_SDLC_Flow\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"PR Cycle Time (hrs)\"}, \"Name\": \"Fact_SDLC_Flow.PR Cycle Time (hrs)\", \"NativeReferenceName\": \"PR Cycle Time (hrs)\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'PR Cycle Time (hrs)'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 16.0,
+          "y": 68,
+          "z": 3,
+          "width": 303,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"2e32e951e2fc419ea3eb\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 331.0, \"y\": 68, \"width\": 303, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_SDLC_Flow.PR Closure Rate\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_SDLC_Flow\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"PR Closure Rate\"}, \"Name\": \"Fact_SDLC_Flow.PR Closure Rate\", \"NativeReferenceName\": \"PR Closure Rate\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'PR Closure Rate'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 331.0,
+          "y": 68,
+          "z": 4,
+          "width": 303,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"0e8d687706d34b4a97c8\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 646.0, \"y\": 68, \"width\": 303, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_SDLC_Flow.Code Review Coverage\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_SDLC_Flow\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Code Review Coverage\"}, \"Name\": \"Fact_SDLC_Flow.Code Review Coverage\", \"NativeReferenceName\": \"Code Review Coverage\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Review Coverage'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 646.0,
+          "y": 68,
+          "z": 5,
+          "width": 303,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"a4a1eb3db29c49769309\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 961.0, \"y\": 68, \"width\": 303, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_Quality.Build Success Rate\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_Quality\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Build Success Rate\"}, \"Name\": \"Fact_Quality.Build Success Rate\", \"NativeReferenceName\": \"Build Success Rate\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Build Success Rate'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 961.0,
+          "y": 68,
+          "z": 6,
+          "width": 303,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"5ca4286dfe4d41428c69\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 176, \"width\": 408, \"height\": 258, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"clusteredColumnChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Dim_Date.WeekStart\"}], \"Y\": [{\"queryRef\": \"Fact_SDLC_Flow.PRs Opened\"}, {\"queryRef\": \"Fact_SDLC_Flow.PRs Reviewed\"}, {\"queryRef\": \"Fact_SDLC_Flow.PRs Merged\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Date\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"Fact_SDLC_Flow\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"WeekStart\"}, \"Name\": \"Dim_Date.WeekStart\", \"NativeReferenceName\": \"WeekStart\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"PRs Opened\"}, \"Name\": \"Fact_SDLC_Flow.PRs Opened\", \"NativeReferenceName\": \"PRs Opened\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"PRs Reviewed\"}, \"Name\": \"Fact_SDLC_Flow.PRs Reviewed\", \"NativeReferenceName\": \"PRs Reviewed\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"PRs Merged\"}, \"Name\": \"Fact_SDLC_Flow.PRs Merged\", \"NativeReferenceName\": \"PRs Merged\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"WeekStart\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'PR Lifecycle by Week \\u2014 opened \\u00b7 reviewed \\u00b7 merged'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 16,
+          "y": 176,
+          "z": 7,
+          "width": 408,
+          "height": 258
+        },
+        {
+          "config": "{\"name\": \"f91b439a4304426ca0d0\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 436, \"y\": 176, \"width\": 408, \"height\": 258, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Dim_Date.WeekStart\"}], \"Y\": [{\"queryRef\": \"Fact_SDLC_Flow.PR Cycle Time (hrs)\"}, {\"queryRef\": \"Fact_SDLC_Flow.Lead Time to Change (hrs)\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Date\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"Fact_SDLC_Flow\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"WeekStart\"}, \"Name\": \"Dim_Date.WeekStart\", \"NativeReferenceName\": \"WeekStart\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"PR Cycle Time (hrs)\"}, \"Name\": \"Fact_SDLC_Flow.PR Cycle Time (hrs)\", \"NativeReferenceName\": \"PR Cycle Time (hrs)\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Lead Time to Change (hrs)\"}, \"Name\": \"Fact_SDLC_Flow.Lead Time to Change (hrs)\", \"NativeReferenceName\": \"Lead Time to Change (hrs)\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"WeekStart\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Cycle Time Trend (hrs) \\u2014 PR cycle & lead time'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 436,
+          "y": 176,
+          "z": 8,
+          "width": 408,
+          "height": 258
+        },
+        {
+          "config": "{\"name\": \"9d4888b9ddc34dbf8a36\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 856, \"y\": 176, \"width\": 408, \"height\": 258, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Dim_Date.WeekStart\"}], \"Y\": [{\"queryRef\": \"Fact_SDLC_Flow.Code Review Coverage\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Date\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"Fact_SDLC_Flow\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"WeekStart\"}, \"Name\": \"Dim_Date.WeekStart\", \"NativeReferenceName\": \"WeekStart\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Code Review Coverage\"}, \"Name\": \"Fact_SDLC_Flow.Code Review Coverage\", \"NativeReferenceName\": \"Code Review Coverage\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"WeekStart\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Code Review Coverage by Week'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 856,
+          "y": 176,
+          "z": 9,
+          "width": 408,
+          "height": 258
+        },
+        {
+          "config": "{\"name\": \"25995ae193ba4467a62a\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 446, \"width\": 618, \"height\": 258, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Dim_Date.WeekStart\"}], \"Y\": [{\"queryRef\": \"Fact_Quality.Build Success Rate\"}, {\"queryRef\": \"Fact_Quality.Pipeline Pass Rate\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Date\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"Fact_Quality\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"WeekStart\"}, \"Name\": \"Dim_Date.WeekStart\", \"NativeReferenceName\": \"WeekStart\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Build Success Rate\"}, \"Name\": \"Fact_Quality.Build Success Rate\", \"NativeReferenceName\": \"Build Success Rate\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Pipeline Pass Rate\"}, \"Name\": \"Fact_Quality.Pipeline Pass Rate\", \"NativeReferenceName\": \"Pipeline Pass Rate\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"WeekStart\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Build & Pipeline Success by Week'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 16,
+          "y": 446,
+          "z": 10,
+          "width": 618,
+          "height": 258
+        },
+        {
+          "config": "{\"name\": \"30bc5f8e3a084098b78f\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 646, \"y\": 446, \"width\": 618, \"height\": 258, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Dim_Repo.Repo\"}], \"Y\": [{\"queryRef\": \"Fact_Quality.Tech Debt %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Repo\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"Fact_Quality\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Repo\"}, \"Name\": \"Dim_Repo.Repo\", \"NativeReferenceName\": \"Repo\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Tech Debt %\"}, \"Name\": \"Fact_Quality.Tech Debt %\", \"NativeReferenceName\": \"Tech Debt %\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Repo\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Tech Debt % by Repo (static analysis)'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 646,
+          "y": 446,
+          "z": 11,
+          "width": 618,
+          "height": 258
+        }
+      ]
+    },
+    {
+      "config": "{}",
+      "displayName": "QA · Test & Quality",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.0,
+      "width": 1280.0,
+      "name": "s4",
+      "ordinal": 4,
+      "visualContainers": [
+        {
+          "config": "{\"name\": \"ca69d20ccb9447f4aa90\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 8, \"width\": 640, \"height\": 52, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Test & Quality \\u2014 QA\", \"textStyle\": {\"fontSize\": \"15pt\", \"color\": \"#005587\", \"fontWeight\": \"bold\"}}]}, {\"textRuns\": [{\"value\": \"Is coverage, automation and quality improving?\", \"textStyle\": {\"fontSize\": \"9pt\", \"color\": \"#5A6B7A\"}}]}]}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 16,
+          "y": 8,
+          "z": 0,
+          "width": 640,
+          "height": 52
+        },
+        {
+          "config": "{\"name\": \"cecc375af02442d0ad31\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 804, \"y\": 10, \"width\": 148, \"height\": 46, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"Dim_Team_POD.POD\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Team_POD\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"POD\"}, \"Name\": \"Dim_Team_POD.POD\", \"NativeReferenceName\": \"POD\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Team / POD'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"Literal\": {\"Value\": \"'#5A6B7A'\"}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9D\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 804,
+          "y": 10,
+          "z": 1,
+          "width": 148,
+          "height": 46
+        },
+        {
+          "config": "{\"name\": \"753cb6ea794843b4bc30\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 960, \"y\": 10, \"width\": 148, \"height\": 46, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"Dim_Repo.Repo\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Repo\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Repo\"}, \"Name\": \"Dim_Repo.Repo\", \"NativeReferenceName\": \"Repo\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Repo'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"Literal\": {\"Value\": \"'#5A6B7A'\"}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9D\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 960,
+          "y": 10,
+          "z": 2,
+          "width": 148,
+          "height": 46
+        },
+        {
+          "config": "{\"name\": \"fcb0b123f7364d3cb492\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1116, \"y\": 10, \"width\": 148, \"height\": 46, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"Dim_Date.Sprint\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Date\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Sprint\"}, \"Name\": \"Dim_Date.Sprint\", \"NativeReferenceName\": \"Sprint\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Sprint'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"Literal\": {\"Value\": \"'#5A6B7A'\"}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9D\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 1116,
+          "y": 10,
+          "z": 3,
+          "width": 148,
+          "height": 46
+        },
+        {
+          "config": "{\"name\": \"533b60d9439045de9b2f\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16.0, \"y\": 68, \"width\": 240, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_Quality.Unit Test Coverage\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_Quality\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Unit Test Coverage\"}, \"Name\": \"Fact_Quality.Unit Test Coverage\", \"NativeReferenceName\": \"Unit Test Coverage\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Unit Test Coverage'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 16.0,
+          "y": 68,
+          "z": 4,
+          "width": 240,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"9d9383714f8349489f7d\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 268.0, \"y\": 68, \"width\": 240, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_Jira_Delivery.QA Coverage\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_Jira_Delivery\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"QA Coverage\"}, \"Name\": \"Fact_Jira_Delivery.QA Coverage\", \"NativeReferenceName\": \"QA Coverage\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'QA Coverage'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 268.0,
+          "y": 68,
+          "z": 5,
+          "width": 240,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"271fe3f0ee4d454681b7\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 520.0, \"y\": 68, \"width\": 240, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_Quality.QA Test Pass Rate\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_Quality\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"QA Test Pass Rate\"}, \"Name\": \"Fact_Quality.QA Test Pass Rate\", \"NativeReferenceName\": \"QA Test Pass Rate\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'QA Pass Rate'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 520.0,
+          "y": 68,
+          "z": 6,
+          "width": 240,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"5a9e0f920f82418798cd\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 772.0, \"y\": 68, \"width\": 240, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_Quality.Automation % in QA\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_Quality\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Automation % in QA\"}, \"Name\": \"Fact_Quality.Automation % in QA\", \"NativeReferenceName\": \"Automation % in QA\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Automation in QA'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 772.0,
+          "y": 68,
+          "z": 7,
+          "width": 240,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"aa092ce1b093493b886d\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1024.0, \"y\": 68, \"width\": 240, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_Jira_Delivery.Defect Leakage\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_Jira_Delivery\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Defect Leakage\"}, \"Name\": \"Fact_Jira_Delivery.Defect Leakage\", \"NativeReferenceName\": \"Defect Leakage\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Defect Leakage'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 1024.0,
+          "y": 68,
+          "z": 8,
+          "width": 240,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"bdad6d1345b240338623\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 176, \"width\": 408, \"height\": 258, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Dim_Date.WeekStart\"}], \"Y\": [{\"queryRef\": \"Fact_Quality.Unit Test Coverage\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Date\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"Fact_Quality\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"WeekStart\"}, \"Name\": \"Dim_Date.WeekStart\", \"NativeReferenceName\": \"WeekStart\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Unit Test Coverage\"}, \"Name\": \"Fact_Quality.Unit Test Coverage\", \"NativeReferenceName\": \"Unit Test Coverage\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"WeekStart\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Unit Test Coverage by Week'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 16,
+          "y": 176,
+          "z": 9,
+          "width": 408,
+          "height": 258
+        },
+        {
+          "config": "{\"name\": \"15d73fd2a2f74e8bbaa0\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 436, \"y\": 176, \"width\": 408, \"height\": 258, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Dim_Date.WeekStart\"}], \"Y\": [{\"queryRef\": \"Fact_Quality.Unit Test Pass Rate\"}, {\"queryRef\": \"Fact_Quality.QA Test Pass Rate\"}, {\"queryRef\": \"Fact_Quality.Pipeline Pass Rate\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Date\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"Fact_Quality\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"WeekStart\"}, \"Name\": \"Dim_Date.WeekStart\", \"NativeReferenceName\": \"WeekStart\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Unit Test Pass Rate\"}, \"Name\": \"Fact_Quality.Unit Test Pass Rate\", \"NativeReferenceName\": \"Unit Test Pass Rate\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"QA Test Pass Rate\"}, \"Name\": \"Fact_Quality.QA Test Pass Rate\", \"NativeReferenceName\": \"QA Test Pass Rate\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Pipeline Pass Rate\"}, \"Name\": \"Fact_Quality.Pipeline Pass Rate\", \"NativeReferenceName\": \"Pipeline Pass Rate\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"WeekStart\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Pass Rate Trend \\u2014 unit \\u00b7 QA \\u00b7 pipeline'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 436,
+          "y": 176,
+          "z": 10,
+          "width": 408,
+          "height": 258
+        },
+        {
+          "config": "{\"name\": \"9aa1ba88a7b2400b9bf1\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 856, \"y\": 176, \"width\": 408, \"height\": 258, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"areaChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Dim_Date.WeekStart\"}], \"Y\": [{\"queryRef\": \"Fact_Quality.Automation % in QA\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Date\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"Fact_Quality\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"WeekStart\"}, \"Name\": \"Dim_Date.WeekStart\", \"NativeReferenceName\": \"WeekStart\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Automation % in QA\"}, \"Name\": \"Fact_Quality.Automation % in QA\", \"NativeReferenceName\": \"Automation % in QA\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"WeekStart\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Automation % in QA by Week'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 856,
+          "y": 176,
+          "z": 11,
+          "width": 408,
+          "height": 258
+        },
+        {
+          "config": "{\"name\": \"14a52606b97e4b04be9b\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 446, \"width\": 618, \"height\": 258, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"clusteredColumnChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Dim_Date.Sprint\"}], \"Y\": [{\"queryRef\": \"Fact_Jira_Delivery.Defect Leakage\"}, {\"queryRef\": \"Fact_Jira_Delivery.Defect Rejection Rate\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Date\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"Fact_Jira_Delivery\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Sprint\"}, \"Name\": \"Dim_Date.Sprint\", \"NativeReferenceName\": \"Sprint\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Defect Leakage\"}, \"Name\": \"Fact_Jira_Delivery.Defect Leakage\", \"NativeReferenceName\": \"Defect Leakage\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Defect Rejection Rate\"}, \"Name\": \"Fact_Jira_Delivery.Defect Rejection Rate\", \"NativeReferenceName\": \"Defect Rejection Rate\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Sprint\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Defect Leakage & Rejection by Sprint'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 16,
+          "y": 446,
+          "z": 12,
+          "width": 618,
+          "height": 258
+        },
+        {
+          "config": "{\"name\": \"d6b997c2fc30416db510\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 646, \"y\": 446, \"width\": 618, \"height\": 258, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Dim_Team_POD.POD\"}], \"Y\": [{\"queryRef\": \"Fact_Jira_Delivery.QA Authoring Productivity\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Team_POD\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"Fact_Jira_Delivery\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"POD\"}, \"Name\": \"Dim_Team_POD.POD\", \"NativeReferenceName\": \"POD\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"QA Authoring Productivity\"}, \"Name\": \"Fact_Jira_Delivery.QA Authoring Productivity\", \"NativeReferenceName\": \"QA Authoring Productivity\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"POD\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Test Scripts Authored per QA by POD'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 646,
+          "y": 446,
+          "z": 13,
+          "width": 618,
+          "height": 258
+        }
+      ]
+    },
+    {
+      "config": "{}",
+      "displayName": "Support · Reliability & Ops",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.0,
+      "width": 1280.0,
+      "name": "s5",
+      "ordinal": 5,
+      "visualContainers": [
+        {
+          "config": "{\"name\": \"f5ffd6d4a00b4bb5ad5e\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 8, \"width\": 640, \"height\": 52, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Reliability & Ops \\u2014 Support\", \"textStyle\": {\"fontSize\": \"15pt\", \"color\": \"#005587\", \"fontWeight\": \"bold\"}}]}, {\"textRuns\": [{\"value\": \"How stable is production and how fast do we recover?\", \"textStyle\": {\"fontSize\": \"9pt\", \"color\": \"#5A6B7A\"}}]}]}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 16,
+          "y": 8,
+          "z": 0,
+          "width": 640,
+          "height": 52
+        },
+        {
+          "config": "{\"name\": \"cf0fabf0500b43cdba4f\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 960, \"y\": 10, \"width\": 148, \"height\": 46, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_Incidents.Severity\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_Incidents\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Severity\"}, \"Name\": \"Fact_Incidents.Severity\", \"NativeReferenceName\": \"Severity\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Severity'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"Literal\": {\"Value\": \"'#5A6B7A'\"}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9D\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 960,
+          "y": 10,
+          "z": 1,
+          "width": 148,
+          "height": 46
+        },
+        {
+          "config": "{\"name\": \"3b921c26c3ec4572a8a7\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1116, \"y\": 10, \"width\": 148, \"height\": 46, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"Dim_Date.Month\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Date\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Month\"}, \"Name\": \"Dim_Date.Month\", \"NativeReferenceName\": \"Month\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Month'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"Literal\": {\"Value\": \"'#5A6B7A'\"}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9D\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 1116,
+          "y": 10,
+          "z": 2,
+          "width": 148,
+          "height": 46
+        },
+        {
+          "config": "{\"name\": \"0fa4b295d8144875b9db\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16.0, \"y\": 68, \"width\": 303, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_Incidents.MTTD (hrs)\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_Incidents\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"MTTD (hrs)\"}, \"Name\": \"Fact_Incidents.MTTD (hrs)\", \"NativeReferenceName\": \"MTTD (hrs)\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'MTTD (hrs)'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 16.0,
+          "y": 68,
+          "z": 3,
+          "width": 303,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"b6fbd2d428664d9c848c\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 331.0, \"y\": 68, \"width\": 303, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_Incidents.MTTR (hrs)\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_Incidents\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"MTTR (hrs)\"}, \"Name\": \"Fact_Incidents.MTTR (hrs)\", \"NativeReferenceName\": \"MTTR (hrs)\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'MTTR (hrs)'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 331.0,
+          "y": 68,
+          "z": 4,
+          "width": 303,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"74cd63c1a4044358bd33\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 646.0, \"y\": 68, \"width\": 303, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_Incidents.Change Failure Rate\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_Incidents\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Change Failure Rate\"}, \"Name\": \"Fact_Incidents.Change Failure Rate\", \"NativeReferenceName\": \"Change Failure Rate\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Change Failure Rate'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 646.0,
+          "y": 68,
+          "z": 5,
+          "width": 303,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"9adcfca283ac44e1a003\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 961.0, \"y\": 68, \"width\": 303, \"height\": 96, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact_Incidents.Vuln Remediation (days)\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_Incidents\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Vuln Remediation (days)\"}, \"Name\": \"Fact_Incidents.Vuln Remediation (days)\", \"NativeReferenceName\": \"Vuln Remediation (days)\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Vuln Fix Time (days)'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 961.0,
+          "y": 68,
+          "z": 6,
+          "width": 303,
+          "height": 96
+        },
+        {
+          "config": "{\"name\": \"ff72b3b4929748cbb3cd\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 176, \"width\": 618, \"height\": 258, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Dim_Date.WeekStart\"}], \"Y\": [{\"queryRef\": \"Fact_Incidents.MTTD (hrs)\"}, {\"queryRef\": \"Fact_Incidents.MTTR (hrs)\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Date\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"Fact_Incidents\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"WeekStart\"}, \"Name\": \"Dim_Date.WeekStart\", \"NativeReferenceName\": \"WeekStart\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"MTTD (hrs)\"}, \"Name\": \"Fact_Incidents.MTTD (hrs)\", \"NativeReferenceName\": \"MTTD (hrs)\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"MTTR (hrs)\"}, \"Name\": \"Fact_Incidents.MTTR (hrs)\", \"NativeReferenceName\": \"MTTR (hrs)\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"WeekStart\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'MTTD & MTTR (hrs) by Week'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 16,
+          "y": 176,
+          "z": 7,
+          "width": 618,
+          "height": 258
+        },
+        {
+          "config": "{\"name\": \"ab40e640c43b4c2dab5b\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 646, \"y\": 176, \"width\": 618, \"height\": 258, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Dim_Date.WeekStart\"}], \"Y\": [{\"queryRef\": \"Fact_Incidents.Change Failure Rate\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Date\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"Fact_Incidents\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"WeekStart\"}, \"Name\": \"Dim_Date.WeekStart\", \"NativeReferenceName\": \"WeekStart\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Change Failure Rate\"}, \"Name\": \"Fact_Incidents.Change Failure Rate\", \"NativeReferenceName\": \"Change Failure Rate\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"WeekStart\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Change Failure Rate by Week (DORA)'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 646,
+          "y": 176,
+          "z": 8,
+          "width": 618,
+          "height": 258
+        },
+        {
+          "config": "{\"name\": \"2ed0fdffff7c43fa8429\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 446, \"width\": 618, \"height\": 258, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"stackedColumnChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Dim_Date.WeekStart\"}], \"Series\": [{\"queryRef\": \"Fact_Incidents.Severity\"}], \"Y\": [{\"queryRef\": \"Fact_Incidents.Incidents\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Dim_Date\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"Fact_Incidents\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"WeekStart\"}, \"Name\": \"Dim_Date.WeekStart\", \"NativeReferenceName\": \"WeekStart\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Severity\"}, \"Name\": \"Fact_Incidents.Severity\", \"NativeReferenceName\": \"Severity\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Incidents\"}, \"Name\": \"Fact_Incidents.Incidents\", \"NativeReferenceName\": \"Incidents\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"WeekStart\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Incident Volume by Severity'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 16,
+          "y": 446,
+          "z": 9,
+          "width": 618,
+          "height": 258
+        },
+        {
+          "config": "{\"name\": \"14060253edd64bc19f1f\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 646, \"y\": 446, \"width\": 618, \"height\": 258, \"z\": 0}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Fact_Incidents.Severity\"}], \"Y\": [{\"queryRef\": \"Fact_Incidents.Vuln Remediation (days)\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t1\", \"Entity\": \"Fact_Incidents\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Severity\"}, \"Name\": \"Fact_Incidents.Severity\", \"NativeReferenceName\": \"Severity\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Vuln Remediation (days)\"}, \"Name\": \"Fact_Incidents.Vuln Remediation (days)\", \"NativeReferenceName\": \"Vuln Remediation (days)\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Severity\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Vulnerability Remediation (days) by Severity'\"}}}}}]}}}",
+          "filters": "[]",
+          "x": 646,
+          "y": 446,
+          "z": 10,
+          "width": 618,
+          "height": 258
+        }
+      ]
+    }
+  ],
+  "publicCustomVisuals": []
+}
